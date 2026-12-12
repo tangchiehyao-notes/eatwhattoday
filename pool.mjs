@@ -1,0 +1,83 @@
+// 今日吃什麼 — 共用優惠池邏輯（A 抽籤 / B 條件 / C 滑卡 / 店家刊登共用同一池與同一篩選規則）
+// 純函式模組：瀏覽器 app.js 與 Node 測試共用。
+
+export function taipeiToday(now = new Date()) {
+  // Asia/Taipei 當地日期 YYYY-MM-DD
+  return new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Asia/Taipei', year: 'numeric', month: '2-digit', day: '2-digit',
+  }).format(now);
+}
+
+export function isActive(deal, today) {
+  if (!deal || !deal.expiresAt) return false; // 到期日必填，缺者不入推薦
+  if (deal.startsAt && today < deal.startsAt) return false; // 未開始
+  if (today > deal.expiresAt) return false; // 已過期（到期日當天仍可用，次日排除）
+  return true;
+}
+
+export function activeDeals(deals, today = taipeiToday()) {
+  return deals.filter((d) => isActive(d, today));
+}
+
+// 條件篩選：地區 / 預算（每人上限）/ 類型 / 人數
+// 預算只比含費每人價；價格需確認（pricePerPerson=null）不混入預算結果，另列 unpriced。
+export function filterDeals(deals, { city = '全部', budget = null, type = '全部', people = 1, today = taipeiToday() } = {}) {
+  const active = activeDeals(deals, today);
+  const base = active.filter((d) =>
+    (city === '全部' || d.city === city) &&
+    (type === '全部' || (d.types || []).includes(type)) &&
+    people >= (d.minPeople || 1));
+  if (budget == null || budget === '' || Number.isNaN(Number(budget))) {
+    return { priced: base.filter((d) => d.pricePerPerson != null), unpriced: base.filter((d) => d.pricePerPerson == null) };
+  }
+  const cap = Number(budget);
+  return {
+    priced: base.filter((d) => d.pricePerPerson != null && d.pricePerPerson <= cap),
+    unpriced: base.filter((d) => d.pricePerPerson == null),
+  };
+}
+
+// 隨機抽最多 n 家不同店／分店（同店不同方案不重複佔位）
+export function drawTop(deals, n = 3, rand = Math.random) {
+  const pool = [...deals];
+  const picked = [];
+  const usedShops = new Set();
+  while (pool.length && picked.length < n) {
+    const i = Math.floor(rand() * pool.length);
+    const [d] = pool.splice(i, 1);
+    const key = `${d.shop}|${d.branch || ''}`;
+    if (usedShops.has(key)) continue;
+    usedShops.add(key);
+    picked.push(d);
+  }
+  return picked;
+}
+
+// B 條件挑選排序：預算內價格由低到高（同價以到期日近者優先），取前 n
+export function rankTop(deals, n = 3) {
+  return [...deals]
+    .sort((a, b) => (a.pricePerPerson - b.pricePerPerson) || String(a.expiresAt).localeCompare(String(b.expiresAt)))
+    .slice(0, n);
+}
+
+export function reasonsFor(deal, { city = '全部', budget = null, type = '全部', people = 1 } = {}) {
+  const r = [];
+  if (city !== '全部' && deal.city === city) r.push(`在${city}`);
+  if (budget != null && deal.pricePerPerson != null && deal.pricePerPerson <= Number(budget)) {
+    r.push(`每人約 NT$${deal.pricePerPerson}，在預算 NT$${budget} 內`);
+  }
+  if (type !== '全部' && (deal.types || []).includes(type)) r.push(`符合「${type}」`);
+  if ((deal.minPeople || 1) > 1 && people >= deal.minPeople) r.push(`${people} 人符合 ${deal.minPeople} 人起條件`);
+  r.push(`優惠到 ${deal.expiresAt}`);
+  return r;
+}
+
+export function allTypes(deals) {
+  const s = new Set();
+  for (const d of deals) for (const t of d.types || []) s.add(t);
+  return [...s].sort();
+}
+
+export function allCities(deals) {
+  return [...new Set(deals.map((d) => d.city).filter(Boolean))].sort();
+}
