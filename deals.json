@@ -1961,9 +1961,55 @@
       "sourceName": "桃園市民卡官方優惠頁",
       "sourceUrl": "https://typass.tycg.gov.tw/store/view/4ff84731-fefe-4248-b4b3-42f31eae624c?index=true",
       "verifiedAt": "2026-12-12"
+    },
+    {
+      "id": "hunt-20261212-1630-03",
+      "shop": "高雄洲際酒店 BL.T33 大廳酒吧",
+      "title": "Sole Ocean聯名雙人下午茶1,680元贈修復贈禮",
+      "detail": "燦金映海聖誕饗茶聯名雙人下午茶，每組贈Sole Ocean限量精選修復贈禮乙份，贈完為止。",
+      "cuisine": "下午茶",
+      "city": "高雄市",
+      "district": "前鎮區",
+      "branch": "高雄洲際酒店 BL.T33",
+      "conditions": "提前預訂，每日限量；贈品送完為止。",
+      "priceNote": "雙人 NT$1,680＋10%",
+      "pricePerPerson": null,
+      "minPeople": 2,
+      "types": [
+        "下午茶"
+      ],
+      "startsAt": "2026-12-01",
+      "expiresAt": "2026-12-31",
+      "sourceName": "高雄洲際酒店官方公告",
+      "sourceUrl": "https://ickaohsiung.com/news/december-dining-feast-2026/",
+      "origin": "official",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "id": "hunt-20261212-1630-04",
+      "shop": "高雄洲際酒店 HAWKER 南洋餐廳",
+      "title": "舌尖漫遊越泰風情：雙人任選4道2,180元",
+      "detail": "秋冬午間限定，經典越泰料理任選4道自由搭配，雙人優惠價2,180元+10%。",
+      "cuisine": "東南亞",
+      "city": "高雄市",
+      "district": "前鎮區",
+      "branch": "高雄洲際酒店 HAWKER",
+      "conditions": "每週三至一 11:30–14:30，國定假日及特殊節日不適用。",
+      "priceNote": "雙人 NT$2,180＋10%",
+      "pricePerPerson": null,
+      "minPeople": 2,
+      "types": [
+        "折扣"
+      ],
+      "startsAt": "2026-09-16",
+      "expiresAt": "2026-12-20",
+      "sourceName": "高雄洲際酒店官方公告",
+      "sourceUrl": "https://ickaohsiung.com/news/december-dining-feast-2026/",
+      "origin": "official",
+      "verifiedAt": "2026-12-12"
     }
   ],
-  "generatedAt": "2026-12-12T15:48:22+08:00",
+  "generatedAt": "2026-12-12T18:48:00+08:00",
   "note": "真實優惠池：首批23筆（2026-12-12核實）＋第二批35筆（2026-12-12來源擴充獵集，逐筆核對官方/銀行/百貨活動頁）。pricePerPerson為每人參考價（單品/寄杯價於priceNote註明，非一餐總價）；null表示價格需確認，不列入預算篩選前三名。cuisine為料理類別欄位（2026-12-12新增，既有23筆一併補標）。範例資料不混入本池。",
   "version": "2.1.0"
 }
