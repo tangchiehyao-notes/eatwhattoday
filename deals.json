@@ -1726,9 +1726,33 @@
       "sourceName": "OpenTable（餐廳頁面）",
       "sourceUrl": "https://www.opentable.com/restaurant/profile/267395",
       "verifiedAt": "2026-12-12"
+    },
+    {
+      "branch": "田園西餐廳",
+      "city": "嘉義市",
+      "conditions": "須加入福容家會員；早餐時段及國定假日、連續假日不適用；另加原價10%服務費",
+      "cuisine": "吃到飽",
+      "detail": "樂齡長者憑附照片身分證件，本人餐費8折，含平日晚餐、假日早午餐及假日全自助晚餐",
+      "district": "西區",
+      "expiresAt": "2026-12-30",
+      "id": "hunt-20261212-1400-10",
+      "minPeople": 1,
+      "origin": "official",
+      "priceNote": "本人餐費8折，另加原價10%服務費",
+      "pricePerPerson": null,
+      "shop": "嘉義福容voco酒店 田園西餐廳",
+      "sourceName": "OpenTable（餐廳頁面）",
+      "sourceUrl": "https://www.opentable.com/restaurant/profile/267395",
+      "startsAt": null,
+      "title": "樂齡優惠：民國50年（含）前出生本人餐費8折",
+      "types": [
+        "折扣",
+        "在地限定"
+      ],
+      "verifiedAt": "2026-12-12"
     }
   ],
-  "generatedAt": "2026-12-12T13:45:00+08:00",
+  "generatedAt": "2026-12-12T14:41:00+08:00",
   "note": "真實優惠池：首批23筆（2026-12-12核實）＋第二批35筆（2026-12-12來源擴充獵集，逐筆核對官方/銀行/百貨活動頁）。pricePerPerson為每人參考價（單品/寄杯價於priceNote註明，非一餐總價）；null表示價格需確認，不列入預算篩選前三名。cuisine為料理類別欄位（2026-12-12新增，既有23筆一併補標）。範例資料不混入本池。",
   "version": "2.1.0"
 }
