@@ -2031,9 +2031,34 @@
       "startsAt": "2026-12-11",
       "sourceName": "肯德基官方菜單；檔期由 WalkerLand 補證",
       "sourceUrl": "https://im1.kfcclub.com.tw/menu?menuId=182"
+    },
+    {
+      "branch": "foodpanda 外送適用門市",
+      "city": "全台",
+      "district": "",
+      "minPeople": 1,
+      "types": [
+        "咖啡",
+        "第二杯半價",
+        "外送平台"
+      ],
+      "pricePerPerson": null,
+      "priceNote": "實付不確定，不列預算前三",
+      "origin": "official",
+      "verifiedAt": "2026-12-13",
+      "id": "hunt-20261213-1400-05",
+      "shop": "星巴克",
+      "cuisine": "咖啡",
+      "title": "foodpanda太妃核果那堤等3款大杯以上第2杯半價",
+      "detail": "兩杯大杯以上指定飲品第二杯半價：太妃核果風味那堤、奶香臻果風味摩卡、蜜柚紅茶。",
+      "conditions": "限 foodpanda 適用門市；現場點購不適用、不得併用，運費依平台，售完為止。",
+      "expiresAt": "2026-12-14",
+      "startsAt": "2026-12-01",
+      "sourceName": "星巴克台灣",
+      "sourceUrl": "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=5523"
     }
   ],
-  "generatedAt": "2026-12-13T13:45:00+08:00",
+  "generatedAt": "2026-12-13T14:45:00+08:00",
   "note": "真實優惠池：首批23筆（2026-12-12核實）＋第二批35筆（2026-12-12來源擴充獵集，逐筆核對官方/銀行/百貨活動頁）。pricePerPerson為每人參考價（單品/寄杯價於priceNote註明，非一餐總價）；null表示價格需確認，不列入預算篩選前三名。cuisine為料理類別欄位（2026-12-12新增，既有23筆一併補標）。範例資料不混入本池。",
   "version": "2.1.0"
 }
