@@ -2007,9 +2007,33 @@
       "sourceUrl": "https://ickaohsiung.com/news/december-dining-feast-2026/",
       "origin": "official",
       "verifiedAt": "2026-12-12"
+    },
+    {
+      "branch": "適用門市依肯德基公告",
+      "city": "全台",
+      "district": "",
+      "minPeople": 1,
+      "types": [
+        "買一送一",
+        "限時優惠"
+      ],
+      "pricePerPerson": null,
+      "priceNote": "12顆294元",
+      "origin": "official",
+      "verifiedAt": "2026-12-13",
+      "id": "hunt-20261213-1300-03",
+      "shop": "肯德基",
+      "cuisine": "速食",
+      "title": "原味蛋撻買6送6：12顆294元（代碼50541）",
+      "detail": "12/11–12/14使用優惠代碼50541，原味蛋撻12顆特價294元（原價588元，5折）。",
+      "conditions": "限時代碼50541；供應門市與點購方式依肯德基官方公告為準",
+      "expiresAt": "2026-12-14",
+      "startsAt": "2026-12-11",
+      "sourceName": "肯德基官方菜單；檔期由 WalkerLand 補證",
+      "sourceUrl": "https://im1.kfcclub.com.tw/menu?menuId=182"
     }
   ],
-  "generatedAt": "2026-12-12T18:48:00+08:00",
+  "generatedAt": "2026-12-13T13:45:00+08:00",
   "note": "真實優惠池：首批23筆（2026-12-12核實）＋第二批35筆（2026-12-12來源擴充獵集，逐筆核對官方/銀行/百貨活動頁）。pricePerPerson為每人參考價（單品/寄杯價於priceNote註明，非一餐總價）；null表示價格需確認，不列入預算篩選前三名。cuisine為料理類別欄位（2026-12-12新增，既有23筆一併補標）。範例資料不混入本池。",
   "version": "2.1.0"
 }
