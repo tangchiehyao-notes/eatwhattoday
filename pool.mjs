@@ -24,7 +24,7 @@ export function activeDeals(deals, today = taipeiToday()) {
 export function filterDeals(deals, { city = '全部', budget = null, type = '全部', people = 1, today = taipeiToday() } = {}) {
   const active = activeDeals(deals, today);
   const base = active.filter((d) =>
-    (city === '全部' || d.city === city) &&
+    (city === '全部' || d.city === city || d.city === '全台') &&
     (type === '全部' || (d.types || []).includes(type)) &&
     people >= (d.minPeople || 1));
   if (budget == null || budget === '' || Number.isNaN(Number(budget))) {
