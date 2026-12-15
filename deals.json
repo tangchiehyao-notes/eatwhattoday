@@ -2238,9 +2238,32 @@
       "pricePerPerson": null,
       "minPeople": 4,
       "priceNote": "壽星及四人條件，無無條件單人價"
+    },
+    {
+      "id": "starbucks-tw-christmas-second-half-20261215",
+      "shop": "星巴克",
+      "title": "歡慶聖誕｜指定同款飲品第二杯半價",
+      "city": "全台",
+      "district": "",
+      "branch": "",
+      "startsAt": "2026-12-15",
+      "expiresAt": "2026-12-17",
+      "types": [
+        "咖啡"
+      ],
+      "cuisine": "咖啡",
+      "minPeople": 1,
+      "pricePerPerson": null,
+      "origin": "official",
+      "priceNote": "須同筆買兩杯；第二杯半價，實付依品項及加料而定。",
+      "conditions": "兩杯須同容量且大杯以上、同冰熱、同口味。單筆最多四杯、現場一次領取。限適用門市現貨；排除機場管制區門市及典藏 DREAM PLAZA 台北店，不適用車道、外送外賣、預訂、行動預點，不併用其他優惠。",
+      "detail": "適用冷萃、太妃核果那堤、焦糖瑪奇朵、福吉茶那堤、經典紅茶那堤、經典巧克力、巧克力可可碎片星冰樂、雙果果汁星冰樂、草莓蜜桃茶；依門市現貨及供應冰熱為準。",
+      "sourceUrl": "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=5551",
+      "sourceName": "星巴克台灣",
+      "verifiedAt": "2026-12-15T12:45:54+08:00"
     }
   ],
-  "generatedAt": "2026-12-15T07:47:24+08:00",
+  "generatedAt": "2026-12-15T12:45:54+08:00",
   "note": "真實優惠池：首批23筆（2026-12-12核實）＋第二批35筆（2026-12-12來源擴充獵集，逐筆核對官方/銀行/百貨活動頁）。pricePerPerson為每人參考價（單品/寄杯價於priceNote註明，非一餐總價）；null表示價格需確認，不列入預算篩選前三名。cuisine為料理類別欄位（2026-12-12新增，既有23筆一併補標）。範例資料不混入本池。",
   "version": "2.1.0"
 }
