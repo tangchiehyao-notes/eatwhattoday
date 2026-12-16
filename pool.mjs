@@ -19,6 +19,15 @@ export function isActive(deal, today, now = new Date()) {
     if (!/^(?:[01][0-9]|2[0-3]):[0-5][0-9]$/.test(deal.startTime)) return false;
     if (taipeiClock.format(now) < deal.startTime) return false;
   }
+  // Meal windows recur on each eligible day. Closing time is exclusive.
+  if (deal.mealWindow != null) {
+    const { start, end } = deal.mealWindow;
+    const validTime = /^(?:[01][0-9]|2[0-3]):[0-5][0-9]$/;
+    if (typeof start !== 'string' || typeof end !== 'string' ||
+        !validTime.test(start) || !validTime.test(end) || start >= end) return false;
+    const clock = taipeiClock.format(now);
+    if (clock < start || clock >= end) return false;
+  }
   if (deal.weekdays?.length) {
     const weekday = new Date(today + 'T00:00:00Z').getUTCDay();
     if (!deal.weekdays.includes(weekday)) return false;
