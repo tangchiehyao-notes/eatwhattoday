@@ -2306,9 +2306,49 @@
       "verifiedAt": "2026-12-16T08:46:08+08:00",
       "priceNote": "指定三款漢堡均單點 NT$149、經典套餐 NT$219；地瓜球單點 NT$59、套餐加購 NT$50。",
       "conditions": "12/16 上午 10:30 起至 2027/1/19 或售完為止。供應請依門市。"
+    },
+    {
+      "id": "hilife-ole-same-pair-202612",
+      "shop": "萊爾富",
+      "title": "台茶18或黃金蕎麥歐蕾同品項兩杯 NT$80",
+      "city": "全台",
+      "cuisine": "手搖飲",
+      "types": [
+        "手搖飲"
+      ],
+      "startsAt": "2026-12-19",
+      "expiresAt": "2027-01-05",
+      "sourceUrl": "https://media.nownews.com/nn_media/thumbnail/2026/12/1796781144355-9d4f554512b54bf8be7b90599c19b730-500x282.webp?unShow=false&waterMark=false",
+      "conditions": "適用門市冰熱同品項；單杯 NT$45，兩杯合計 NT$80。數量有限；排除不適用門市。12/19 為海報與報導共同可確認起日。",
+      "detail": "適用門市冰熱同品項；單杯 NT$45，兩杯合計 NT$80。數量有限；排除不適用門市。12/19 為海報與報導共同可確認起日。",
+      "priceNote": "適用門市冰熱同品項；單杯 NT$45，兩杯合計 NT$80。數量有限；排除不適用門市。12/19 為海報與報導共同可確認起日。",
+      "pricePerPerson": null,
+      "minPeople": 1,
+      "verifiedAt": "2026-12-16",
+      "origin": "official"
+    },
+    {
+      "id": "mos-delivery-499-202612",
+      "shop": "摩斯漢堡",
+      "title": "摩斯外送餐點滿 NT$499 免外送費",
+      "city": "全台",
+      "startsAt": "2026-12-17",
+      "expiresAt": "2026-12-30",
+      "cuisine": "速食",
+      "types": [
+        "速食"
+      ],
+      "sourceUrl": "https://www.mos.com.tw/shop/mosdelivery.html",
+      "origin": "official",
+      "conditions": "限有外送服務的門市與配送範圍；非早餐，餐點滿 NT$499 免外送費。現金或摩斯卡線上支付，不併其他優惠券。官網寫 12/31 前，資料保守列至 12/30。",
+      "detail": "限有外送服務的門市與配送範圍；非早餐，餐點滿 NT$499 免外送費。現金或摩斯卡線上支付，不併其他優惠券。官網寫 12/31 前，資料保守列至 12/30。",
+      "priceNote": "限有外送服務的門市與配送範圍；非早餐，餐點滿 NT$499 免外送費。現金或摩斯卡線上支付，不併其他優惠券。官網寫 12/31 前，資料保守列至 12/30。",
+      "pricePerPerson": null,
+      "minPeople": 1,
+      "verifiedAt": "2026-12-17"
     }
   ],
-  "generatedAt": "2026-12-16T08:46:08+08:00",
+  "generatedAt": "2026-12-17T02:48:30+08:00",
   "note": "真實優惠池：首批23筆（2026-12-12核實）＋第二批35筆（2026-12-12來源擴充獵集，逐筆核對官方/銀行/百貨活動頁）。pricePerPerson為每人參考價（單品/寄杯價於priceNote註明，非一餐總價）；null表示價格需確認，不列入預算篩選前三名。cuisine為料理類別欄位（2026-12-12新增，既有23筆一併補標）。範例資料不混入本池。",
   "version": "2.1.0"
 }
