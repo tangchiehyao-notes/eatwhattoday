@@ -8,21 +8,33 @@ export function taipeiToday(now = new Date()) {
   }).format(now);
 }
 
-export function isActive(deal, today) {
+const taipeiClock = new Intl.DateTimeFormat('en-GB', {
+  timeZone: 'Asia/Taipei', hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
+});
+
+export function isActive(deal, today, now = new Date()) {
   if (!deal || !deal.expiresAt) return false; // 到期日必填，缺者不入推薦
   if (deal.startsAt && today < deal.startsAt) return false; // 未開始
+  if (deal.startsAt === today && deal.startTime) {
+    if (!/^(?:[01][0-9]|2[0-3]):[0-5][0-9]$/.test(deal.startTime)) return false;
+    if (taipeiClock.format(now) < deal.startTime) return false;
+  }
+  if (deal.weekdays?.length) {
+    const weekday = new Date(today + 'T00:00:00Z').getUTCDay();
+    if (!deal.weekdays.includes(weekday)) return false;
+  }
   if (today > deal.expiresAt) return false; // 已過期（到期日當天仍可用，次日排除）
   return true;
 }
 
-export function activeDeals(deals, today = taipeiToday()) {
-  return deals.filter((d) => isActive(d, today));
+export function activeDeals(deals, today = taipeiToday(), now = new Date()) {
+  return deals.filter((d) => isActive(d, today, now));
 }
 
 // 條件篩選：地區 / 預算（每人上限）/ 類型 / 人數
 // 預算只比含費每人價；價格需確認（pricePerPerson=null）不混入預算結果，另列 unpriced。
-export function filterDeals(deals, { city = '全部', budget = null, type = '全部', people = 1, today = taipeiToday() } = {}) {
-  const active = activeDeals(deals, today);
+export function filterDeals(deals, { city = '全部', budget = null, type = '全部', people = 1, today = taipeiToday(), now = new Date() } = {}) {
+  const active = activeDeals(deals, today, now);
   const base = active.filter((d) =>
     (city === '全部' || d.city === city || d.city === '全台') &&
     (type === '全部' || (d.types || []).includes(type)) &&
