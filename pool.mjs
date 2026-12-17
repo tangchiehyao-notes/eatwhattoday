@@ -19,14 +19,16 @@ export function isActive(deal, today, now = new Date()) {
     if (!/^(?:[01][0-9]|2[0-3]):[0-5][0-9]$/.test(deal.startTime)) return false;
     if (taipeiClock.format(now) < deal.startTime) return false;
   }
-  // Meal windows recur on each eligible day. Closing time is exclusive.
-  if (deal.mealWindow != null) {
-    const { start, end } = deal.mealWindow;
+  // Each window belongs to the local calendar day; 24:00 is an exclusive end.
+  const windows = deal.mealWindows ?? (deal.mealWindow == null ? null : [deal.mealWindow]);
+  if (windows != null) {
     const validTime = /^(?:[01][0-9]|2[0-3]):[0-5][0-9]$/;
-    if (typeof start !== 'string' || typeof end !== 'string' ||
-        !validTime.test(start) || !validTime.test(end) || start >= end) return false;
+    const validWindow = (window) => window && typeof window.start === 'string' &&
+      typeof window.end === 'string' && validTime.test(window.start) &&
+      (validTime.test(window.end) || window.end === '24:00') && window.start < window.end;
+    if (!Array.isArray(windows) || !windows.length || !windows.every(validWindow)) return false;
     const clock = taipeiClock.format(now);
-    if (clock < start || clock >= end) return false;
+    if (!windows.some(({start,end}) => start <= clock && clock < end)) return false;
   }
   if (deal.weekdays?.length) {
     const weekday = new Date(today + 'T00:00:00Z').getUTCDay();
