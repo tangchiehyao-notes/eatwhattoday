@@ -2577,9 +2577,49 @@
       "pricePerPerson": null,
       "minPeople": 1,
       "verifiedAt": "2026-12-17"
+    },
+    {
+      "id": "new-mala-clam-20261201-standard",
+      "shop": "新馬辣",
+      "title": "IG 打卡全桌升級大蛤",
+      "city": "全台",
+      "cuisine": "鍋物",
+      "types": [
+        "鍋物"
+      ],
+      "origin": "official",
+      "sourceUrl": "https://www.mala.com.tw/Home/DiscountActivity/462?categoryType=1&verificationCode=FA682CE7001CAEB712933D9685E5F21E",
+      "startsAt": "2026-12-01",
+      "expiresAt": "2026-12-31",
+      "conditions": "新馬辣 須至少 2 位成人。平日午餐須達每位 NT$798，晚餐及假日須達每位 NT$898，均另計 10% 清潔費。拍攝店內餐點，上傳 IG 並標記品牌帳號，結帳前出示。每桌每次限一份，每個 IG 帳號每日限一次，不可併折扣或其他行銷活動，壽星禮依公告例外。供應以門市現場為準。",
+      "detail": "新馬辣 須至少 2 位成人。平日午餐須達每位 NT$798，晚餐及假日須達每位 NT$898，均另計 10% 清潔費。拍攝店內餐點，上傳 IG 並標記品牌帳號，結帳前出示。每桌每次限一份，每個 IG 帳號每日限一次，不可併折扣或其他行銷活動，壽星禮依公告例外。供應以門市現場為準。",
+      "priceNote": "新馬辣 須至少 2 位成人。平日午餐須達每位 NT$798，晚餐及假日須達每位 NT$898，均另計 10% 清潔費。拍攝店內餐點，上傳 IG 並標記品牌帳號，結帳前出示。每桌每次限一份，每個 IG 帳號每日限一次，不可併折扣或其他行銷活動，壽星禮依公告例外。供應以門市現場為準。",
+      "pricePerPerson": null,
+      "minPeople": 2,
+      "verifiedAt": "2026-12-17"
+    },
+    {
+      "id": "new-mala-clam-20261201-plus",
+      "shop": "新馬辣 PLUS+",
+      "title": "IG 打卡全桌升級大蛤",
+      "city": "全台",
+      "cuisine": "鍋物",
+      "types": [
+        "鍋物"
+      ],
+      "origin": "official",
+      "sourceUrl": "https://www.mala.com.tw/Home/DiscountActivity/462?categoryType=1&verificationCode=FA682CE7001CAEB712933D9685E5F21E",
+      "startsAt": "2026-12-01",
+      "expiresAt": "2026-12-31",
+      "conditions": "新馬辣 PLUS+ 須至少 2 位成人。平日午餐須達每位 NT$898，晚餐及假日須達每位 NT$998，均另計 10% 清潔費。拍攝店內餐點，上傳 IG 並標記品牌帳號，結帳前出示。每桌每次限一份，每個 IG 帳號每日限一次，不可併折扣或其他行銷活動，壽星禮依公告例外。供應以門市現場為準。",
+      "detail": "新馬辣 PLUS+ 須至少 2 位成人。平日午餐須達每位 NT$898，晚餐及假日須達每位 NT$998，均另計 10% 清潔費。拍攝店內餐點，上傳 IG 並標記品牌帳號，結帳前出示。每桌每次限一份，每個 IG 帳號每日限一次，不可併折扣或其他行銷活動，壽星禮依公告例外。供應以門市現場為準。",
+      "priceNote": "新馬辣 PLUS+ 須至少 2 位成人。平日午餐須達每位 NT$898，晚餐及假日須達每位 NT$998，均另計 10% 清潔費。拍攝店內餐點，上傳 IG 並標記品牌帳號，結帳前出示。每桌每次限一份，每個 IG 帳號每日限一次，不可併折扣或其他行銷活動，壽星禮依公告例外。供應以門市現場為準。",
+      "pricePerPerson": null,
+      "minPeople": 2,
+      "verifiedAt": "2026-12-17"
     }
   ],
-  "generatedAt": "2026-12-17T17:51:00+08:00",
+  "generatedAt": "2026-12-17T20:42:00+08:00",
   "note": "真實優惠池：首批23筆（2026-12-12核實）＋第二批35筆（2026-12-12來源擴充獵集，逐筆核對官方/銀行/百貨活動頁）。pricePerPerson為每人參考價（單品/寄杯價於priceNote註明，非一餐總價）；null表示價格需確認，不列入預算篩選前三名。cuisine為料理類別欄位（2026-12-12新增，既有23筆一併補標）。範例資料不混入本池。",
   "version": "2.1.0"
 }
