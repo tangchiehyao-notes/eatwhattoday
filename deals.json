@@ -2458,9 +2458,49 @@
       "pricePerPerson": null,
       "minPeople": 1,
       "verifiedAt": "2026-12-17"
+    },
+    {
+      "id": "laojing-christmas-desserts-20261214",
+      "shop": "老井極上燒肉",
+      "title": "聖誕限定甜點",
+      "city": "全台",
+      "cuisine": "燒肉",
+      "types": [
+        "燒肉"
+      ],
+      "startsAt": "2026-12-14",
+      "expiresAt": "2027-01-03",
+      "sourceUrl": "https://www.lao-jing.com/news.php?act=view&id=267",
+      "origin": "official",
+      "conditions": "老井極上燒肉全門市。雪花小煤炭套餐價 NT$119、單點 NT$139。金萱雪樹套餐價 NT$89、單點 NT$109。金額為甜點價格。",
+      "detail": "老井極上燒肉全門市。雪花小煤炭套餐價 NT$119、單點 NT$139。金萱雪樹套餐價 NT$89、單點 NT$109。金額為甜點價格。",
+      "priceNote": "老井極上燒肉全門市。雪花小煤炭套餐價 NT$119、單點 NT$139。金萱雪樹套餐價 NT$89、單點 NT$109。金額為甜點價格。",
+      "pricePerPerson": null,
+      "minPeople": 1,
+      "verifiedAt": "2026-12-17"
+    },
+    {
+      "id": "laojing-red-envelope-20261209",
+      "shop": "老井極上燒肉",
+      "title": "內用套餐贈感恩紅包袋",
+      "city": "全台",
+      "cuisine": "燒肉",
+      "types": [
+        "燒肉"
+      ],
+      "startsAt": "2026-12-09",
+      "expiresAt": "2027-02-03",
+      "sourceUrl": "https://www.lao-jing.com/news.php?act=view&id=266",
+      "origin": "official",
+      "conditions": "老井極上燒肉內用點任一套餐贈一份，數量有限，贈完為止。",
+      "detail": "老井極上燒肉內用點任一套餐贈一份，數量有限，贈完為止。",
+      "priceNote": "老井極上燒肉內用點任一套餐贈一份，數量有限，贈完為止。",
+      "pricePerPerson": null,
+      "minPeople": 1,
+      "verifiedAt": "2026-12-17"
     }
   ],
-  "generatedAt": "2026-12-17T12:50:00+08:00",
+  "generatedAt": "2026-12-17T13:50:00+08:00",
   "note": "真實優惠池：首批23筆（2026-12-12核實）＋第二批35筆（2026-12-12來源擴充獵集，逐筆核對官方/銀行/百貨活動頁）。pricePerPerson為每人參考價（單品/寄杯價於priceNote註明，非一餐總價）；null表示價格需確認，不列入預算篩選前三名。cuisine為料理類別欄位（2026-12-12新增，既有23筆一併補標）。範例資料不混入本池。",
   "version": "2.1.0"
 }
