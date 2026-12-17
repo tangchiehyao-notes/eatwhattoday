@@ -2370,9 +2370,49 @@
       "minPeople": 1,
       "verifiedAt": "2026-12-17",
       "origin": "official"
+    },
+    {
+      "id": "wagyu-wow-hotpot-202612",
+      "title": "和牛涮 王品強鍋季",
+      "shop": "和牛涮",
+      "city": "全台",
+      "cuisine": "鍋物",
+      "types": [
+        "鍋物"
+      ],
+      "startsAt": "2026-12-01",
+      "expiresAt": "2027-01-31",
+      "sourceUrl": "https://www.wowfms.com/content/2026Hotpot",
+      "conditions": "單筆內用發票滿千可參加抽立鍋卡；一元鍋為抽獎資格。贈菜禮包另領券並受品項消費門檻。",
+      "priceNote": "單筆內用發票滿千可參加抽立鍋卡；一元鍋為抽獎資格。贈菜禮包另領券並受品項消費門檻。",
+      "detail": "單筆內用發票滿千可參加抽立鍋卡；一元鍋為抽獎資格。贈菜禮包另領券並受品項消費門檻。",
+      "pricePerPerson": null,
+      "minPeople": 1,
+      "verifiedAt": "2026-12-17",
+      "origin": "official"
+    },
+    {
+      "id": "zhanlu-martell-winter",
+      "title": "湛露 × Martell 冬季套餐",
+      "shop": "高雄洲際酒店 湛露",
+      "city": "高雄市",
+      "cuisine": "中式",
+      "types": [
+        "中式"
+      ],
+      "startsAt": "2026-12-21",
+      "expiresAt": "2027-02-28",
+      "sourceUrl": "https://ickaohsiung.com/news/december-dining-feast-2026/",
+      "conditions": "期間限定套餐，公告 NT$3,800 另加 10% 服務費，訂位與供應條件依館方公告。",
+      "priceNote": "期間限定套餐，公告 NT$3,800 另加 10% 服務費，訂位與供應條件依館方公告。",
+      "detail": "期間限定套餐，公告 NT$3,800 另加 10% 服務費，訂位與供應條件依館方公告。",
+      "pricePerPerson": null,
+      "minPeople": 1,
+      "verifiedAt": "2026-12-17",
+      "origin": "official"
     }
   ],
-  "generatedAt": "2026-12-17T05:42:10+08:00",
+  "generatedAt": "2026-12-17T09:47:00+08:00",
   "note": "真實優惠池：首批23筆（2026-12-12核實）＋第二批35筆（2026-12-12來源擴充獵集，逐筆核對官方/銀行/百貨活動頁）。pricePerPerson為每人參考價（單品/寄杯價於priceNote註明，非一餐總價）；null表示價格需確認，不列入預算篩選前三名。cuisine為料理類別欄位（2026-12-12新增，既有23筆一併補標）。範例資料不混入本池。",
   "version": "2.1.0"
 }
