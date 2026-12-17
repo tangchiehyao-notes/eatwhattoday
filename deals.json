@@ -2498,9 +2498,68 @@
       "pricePerPerson": null,
       "minPeople": 1,
       "verifiedAt": "2026-12-17"
+    },
+    {
+      "id": "voco-chiayi-christmas-20261221-weekday",
+      "shop": "嘉義福容 voco 田園西餐廳",
+      "title": "聖誕星光盛宴（週一至四）",
+      "city": "嘉義市",
+      "cuisine": "西式",
+      "types": [
+        "西式"
+      ],
+      "startsAt": "2026-12-21",
+      "expiresAt": "2026-12-27",
+      "weekdays": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "mealWindow": {
+        "start": "17:30",
+        "end": "21:00"
+      },
+      "sourceUrl": "https://www.fullon-hotels.com.tw/voco/cy/tw/news-detail/voco-christmas-feast-2026/",
+      "origin": "official",
+      "conditions": "週一至四半自助餐＋主餐；依主餐 NT$1,280–1,780，NT$1,780 為限定主餐價。 另加原價 10% 服務費。",
+      "detail": "週一至四半自助餐＋主餐；依主餐 NT$1,280–1,780，NT$1,780 為限定主餐價。 另加原價 10% 服務費。",
+      "priceNote": "週一至四半自助餐＋主餐；依主餐 NT$1,280–1,780，NT$1,780 為限定主餐價。 另加原價 10% 服務費。",
+      "pricePerPerson": null,
+      "minPeople": 1,
+      "verifiedAt": "2026-12-17"
+    },
+    {
+      "id": "voco-chiayi-christmas-20261221-weekend",
+      "shop": "嘉義福容 voco 田園西餐廳",
+      "title": "聖誕星光盛宴（週五至日）",
+      "city": "嘉義市",
+      "cuisine": "西式",
+      "types": [
+        "西式"
+      ],
+      "startsAt": "2026-12-21",
+      "expiresAt": "2026-12-27",
+      "weekdays": [
+        5,
+        6,
+        0
+      ],
+      "mealWindow": {
+        "start": "17:30",
+        "end": "21:00"
+      },
+      "sourceUrl": "https://www.fullon-hotels.com.tw/voco/cy/tw/news-detail/voco-christmas-feast-2026/",
+      "origin": "official",
+      "conditions": "週五至日全自助餐；成人 NT$1,280，6–11 歲 NT$680，未滿 6 歲免費。 另加原價 10% 服務費。",
+      "detail": "週五至日全自助餐；成人 NT$1,280，6–11 歲 NT$680，未滿 6 歲免費。 另加原價 10% 服務費。",
+      "priceNote": "週五至日全自助餐；成人 NT$1,280，6–11 歲 NT$680，未滿 6 歲免費。 另加原價 10% 服務費。",
+      "pricePerPerson": null,
+      "minPeople": 1,
+      "verifiedAt": "2026-12-17"
     }
   ],
-  "generatedAt": "2026-12-17T13:50:00+08:00",
+  "generatedAt": "2026-12-17T15:43:00+08:00",
   "note": "真實優惠池：首批23筆（2026-12-12核實）＋第二批35筆（2026-12-12來源擴充獵集，逐筆核對官方/銀行/百貨活動頁）。pricePerPerson為每人參考價（單品/寄杯價於priceNote註明，非一餐總價）；null表示價格需確認，不列入預算篩選前三名。cuisine為料理類別欄位（2026-12-12新增，既有23筆一併補標）。範例資料不混入本池。",
   "version": "2.1.0"
 }
