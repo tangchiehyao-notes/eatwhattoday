@@ -2434,9 +2434,33 @@
       "pricePerPerson": null,
       "minPeople": 1,
       "verifiedAt": "2026-12-17"
+    },
+    {
+      "id": "seeds-new-year-dinner-20261231",
+      "shop": "高雄洲際酒店 SEEDS",
+      "title": "跨年夜自助晚宴",
+      "city": "高雄市",
+      "cuisine": "西式",
+      "types": [
+        "西式"
+      ],
+      "startsAt": "2026-12-31",
+      "expiresAt": "2026-12-31",
+      "mealWindow": {
+        "start": "18:00",
+        "end": "21:00"
+      },
+      "sourceUrl": "https://ickaohsiung.com/news/december-dining-feast-2026/",
+      "origin": "official",
+      "conditions": "12/31 18:00–21:00；成人每位 NT$2,880，成人服務費請向館方確認；6–11 歲 NT$1,190 另加 10%。",
+      "detail": "12/31 18:00–21:00；成人每位 NT$2,880，成人服務費請向館方確認；6–11 歲 NT$1,190 另加 10%。",
+      "priceNote": "12/31 18:00–21:00；成人每位 NT$2,880，成人服務費請向館方確認；6–11 歲 NT$1,190 另加 10%。",
+      "pricePerPerson": null,
+      "minPeople": 1,
+      "verifiedAt": "2026-12-17"
     }
   ],
-  "generatedAt": "2026-12-17T10:50:00+08:00",
+  "generatedAt": "2026-12-17T11:49:30+08:00",
   "note": "真實優惠池：首批23筆（2026-12-12核實）＋第二批35筆（2026-12-12來源擴充獵集，逐筆核對官方/銀行/百貨活動頁）。pricePerPerson為每人參考價（單品/寄杯價於priceNote註明，非一餐總價）；null表示價格需確認，不列入預算篩選前三名。cuisine為料理類別欄位（2026-12-12新增，既有23筆一併補標）。範例資料不混入本池。",
   "version": "2.1.0"
 }
