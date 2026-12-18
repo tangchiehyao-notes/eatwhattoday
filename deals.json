@@ -2611,9 +2611,30 @@
       "sourceName": "茶湯會官方公告",
       "origin": "official",
       "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "pec21c-christmas-chicken-2026",
+      "title": "21風味館聖誕烤雞分享組",
+      "shop": "21風味館",
+      "city": "全台",
+      "branch": "適用門市",
+      "detail": "每組 NT$530，含香草烤雞一隻、香脆炸雞兩塊及中薯霸。",
+      "conditions": "21TOGO、竹科台積門市與 Uber Eats、foodpanda、foodomo 不適用。依門市供應，缺貨可能等值更換。",
+      "pricePerPerson": null,
+      "minPeople": 1,
+      "startsAt": "2026-11-18",
+      "expiresAt": "2026-12-23",
+      "cuisine": "速食",
+      "types": [
+        "速食"
+      ],
+      "sourceUrl": "https://www.pec21c.com.tw/ContentDetail/【檔期活動】聖誕節就要吃烤雞-251112001-203",
+      "sourceName": "21風味館官方公告",
+      "origin": "official",
+      "verifiedAt": "2026-12-18"
     }
   ],
-  "generatedAt": "2026-12-18T15:45:00+08:00",
+  "generatedAt": "2026-12-18T16:45:00+08:00",
   "note": "真實優惠池：首批23筆（2026-12-12核實）＋第二批35筆（2026-12-12來源擴充獵集，逐筆核對官方/銀行/百貨活動頁）。pricePerPerson為每人參考價（單品/寄杯價於priceNote註明，非一餐總價）；null表示價格需確認，不列入預算篩選前三名。cuisine為料理類別欄位（2026-12-12新增，既有23筆一併補標）。範例資料不混入本池。",
   "version": "2.1.0"
 }
