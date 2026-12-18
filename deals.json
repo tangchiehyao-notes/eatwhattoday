@@ -2217,29 +2217,6 @@
       "priceNote": "壽星及四人條件，無無條件單人價"
     },
     {
-      "id": "starbucks-christmas-shopping-20261218",
-      "shop": "星巴克",
-      "title": "耶誕購物派對｜折後滿500元贈好友分享券",
-      "city": "全台",
-      "district": "",
-      "branch": "",
-      "startsAt": "2026-12-18",
-      "expiresAt": "2026-12-18",
-      "types": [
-        "咖啡"
-      ],
-      "cuisine": "咖啡",
-      "minPeople": 1,
-      "pricePerPerson": null,
-      "origin": "official",
-      "sourceName": "星巴克台灣",
-      "sourceUrl": "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=5540",
-      "verifiedAt": "2026-12-15T14:42:40+08:00",
-      "priceNote": "折後單筆消費門檻 NT$500，非每人餐飲價格。",
-      "conditions": "12/18 折後單筆滿500元贈大杯以上好友分享券，可累贈，券 12/19–25 兌換。限適用門市；排除二航廈 D3、二航管制4F、三航廈 D15 與典藏 DREAM PLAZA 台北門市。不適用外送外賣、預訂、行動預點，不併用。",
-      "detail": "指定商品 85 折，飲料、服務性商品、DINOTAENG 聯名、飲料券、隨行卡及儲值除外。"
-    },
-    {
       "id": "mcd-mentaiko-salmon-20261216",
       "shop": "麥當勞",
       "title": "明太子鮭魚系列限期販售",
@@ -2654,7 +2631,7 @@
       "origin": "official"
     }
   ],
-  "generatedAt": "2026-12-18T19:45:00+08:00",
+  "generatedAt": "2026-12-19T01:45:00+08:00",
   "note": "真實優惠池：首批23筆（2026-12-12核實）＋第二批35筆（2026-12-12來源擴充獵集，逐筆核對官方/銀行/百貨活動頁）。pricePerPerson為每人參考價（單品/寄杯價於priceNote註明，非一餐總價）；null表示價格需確認，不列入預算篩選前三名。cuisine為料理類別欄位（2026-12-12新增，既有23筆一併補標）。範例資料不混入本池。",
   "version": "2.1.0"
 }
