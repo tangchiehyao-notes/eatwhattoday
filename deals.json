@@ -2632,9 +2632,29 @@
       "sourceName": "21風味館官方公告",
       "origin": "official",
       "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "yang-beihui-tonghua-app-coupon-20261219",
+      "title": "楊嘉明烘焙×北回木瓜牛奶通化旗艦店滿額贈",
+      "shop": "楊嘉明烘焙所×北回木瓜牛奶",
+      "branch": "通化旗艦店",
+      "city": "台北市",
+      "detail": "食尚玩家 APP 會員，甜點或麵包消費滿 NT$200 贈木瓜牛奶一杯。",
+      "conditions": "券於12/19至1/8推出，限量1000張；1/20前兌換，每人每帳號限一組，依兌換順序，不與其他優惠並用。1/9起僅限已領券者兌換。",
+      "pricePerPerson": null,
+      "minPeople": 1,
+      "startsAt": "2026-12-19",
+      "expiresAt": "2027-01-20",
+      "cuisine": "烘焙",
+      "types": [
+        "烘焙"
+      ],
+      "sourceUrl": "https://supertaste.tvbs.com.tw/offers/14674",
+      "sourceName": "食尚玩家品牌合作領券頁",
+      "origin": "official"
     }
   ],
-  "generatedAt": "2026-12-18T16:45:00+08:00",
+  "generatedAt": "2026-12-18T18:45:00+08:00",
   "note": "真實優惠池：首批23筆（2026-12-12核實）＋第二批35筆（2026-12-12來源擴充獵集，逐筆核對官方/銀行/百貨活動頁）。pricePerPerson為每人參考價（單品/寄杯價於priceNote註明，非一餐總價）；null表示價格需確認，不列入預算篩選前三名。cuisine為料理類別欄位（2026-12-12新增，既有23筆一併補標）。範例資料不混入本池。",
   "version": "2.1.0"
 }
