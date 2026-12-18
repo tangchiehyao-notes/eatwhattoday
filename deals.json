@@ -2571,9 +2571,28 @@
       "pricePerPerson": null,
       "minPeople": 2,
       "verifiedAt": "2026-12-17"
+    },
+    {
+      "id": "ick-culinary-journey-2026",
+      "title": "洲遊味蕾旅遊地圖",
+      "shop": "高雄洲際酒店",
+      "branch": "高雄",
+      "city": "高雄市",
+      "district": "前鎮區",
+      "detail": "指定餐廳午、晚餐單筆每滿 NT$2,000 可擲骰一次，集滿 15 點可兌換指定主菜。",
+      "conditions": "限 SEEDS、HAWKER、湛露、WA-RA。須綁定 LINE，同桌限一人集點、不可拆單，點數限本人使用且不可合併或轉贈。包廂專案及特定餐期不適用。獎項依擲骰及集點結果。",
+      "pricePerPerson": null,
+      "minPeople": 1,
+      "startsAt": "2026-06-08",
+      "expiresAt": "2026-12-31",
+      "types": [],
+      "origin": "official",
+      "sourceName": "高雄洲際酒店",
+      "sourceUrl": "https://ickaohsiung.com/news/2026_culinary_journey_map/",
+      "verifiedAt": "2026-12-18"
     }
   ],
-  "generatedAt": "2026-12-18T07:50:00+08:00",
+  "generatedAt": "2026-12-18T09:45:00+08:00",
   "note": "真實優惠池：首批23筆（2026-12-12核實）＋第二批35筆（2026-12-12來源擴充獵集，逐筆核對官方/銀行/百貨活動頁）。pricePerPerson為每人參考價（單品/寄杯價於priceNote註明，非一餐總價）；null表示價格需確認，不列入預算篩選前三名。cuisine為料理類別欄位（2026-12-12新增，既有23筆一併補標）。範例資料不混入本池。",
   "version": "2.1.0"
 }
