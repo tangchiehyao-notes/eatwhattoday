@@ -2636,9 +2636,53 @@
       "sourceUrl": "https://supertaste.tvbs.com.tw/offers/14674",
       "sourceName": "食尚玩家品牌合作領券頁",
       "origin": "official"
+    },
+    {
+      "id": "hunt-20261219-1410-01",
+      "shop": "必勝客",
+      "branch": "依門市供應",
+      "city": "全台",
+      "cuisine": "速食",
+      "title": "聖誕花圈嫩雞芝心比薩單點優惠",
+      "detail": "整顆單點429元起。",
+      "conditions": "供應依門市，售完為止，優惠不可併用。",
+      "startsAt": "2026-12-07",
+      "expiresAt": "2026-12-28",
+      "pricePerPerson": null,
+      "priceNote": "整顆價格，依門市點餐頁為準。",
+      "minPeople": 1,
+      "types": [
+        "比薩"
+      ],
+      "origin": "official",
+      "sourceName": "必勝客官方點餐",
+      "sourceUrl": "https://www.pizzahut.com.tw/order/?cu=1690&mode=step_2&p_id=19701",
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "hunt-20261219-1440-01",
+      "shop": "麵匡匡／老先覺／潮味決",
+      "branch": "依品牌活動規則",
+      "city": "全台",
+      "cuisine": "台式",
+      "title": "三味回甘週年慶｜指定品牌滿額領券",
+      "detail": "發券至1/3，持券折抵至1/10。",
+      "conditions": "單筆領券門檻：麵匡匡250元、老先覺500元、潮味決200元。持券各品牌折抵門檻依官方表列，優惠券限量。",
+      "startsAt": "2026-12-02",
+      "expiresAt": "2027-01-03",
+      "pricePerPerson": null,
+      "priceNote": "滿額贈券，各品牌折抵不同。",
+      "minPeople": 1,
+      "types": [
+        "滿額贈券"
+      ],
+      "origin": "official",
+      "sourceName": "麵匡匡官方公告",
+      "sourceUrl": "https://www.mkkramen.com/news_detail/61",
+      "verifiedAt": "2026-12-19"
     }
   ],
-  "generatedAt": "2026-12-19T07:45:00+08:00",
+  "generatedAt": "2026-12-19T14:45:00+08:00",
   "note": "真實優惠池：首批23筆（2026-12-12核實）＋第二批35筆（2026-12-12來源擴充獵集，逐筆核對官方/銀行/百貨活動頁）。pricePerPerson為每人參考價（單品/寄杯價於priceNote註明，非一餐總價）；null表示價格需確認，不列入預算篩選前三名。cuisine為料理類別欄位（2026-12-12新增，既有23筆一併補標）。範例資料不混入本池。",
   "version": "2.1.0"
 }
