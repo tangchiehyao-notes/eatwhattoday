@@ -407,29 +407,6 @@
       "cuisine": "下午茶"
     },
     {
-      "branch": "三峽北大",
-      "city": "新北市",
-      "conditions": "每桌限贈一份；不得與其他活動併用；僅適用三峽北大店",
-      "detail": "12/16–12/20 內用消費套餐，出示品牌 FB 指定貼文、瘋美食票券或 LINE 票券，贈白蝦一份。",
-      "district": "三峽區",
-      "expiresAt": "2026-12-20",
-      "id": "shierguo-sanxia-shrimp",
-      "minPeople": 1,
-      "origin": "official",
-      "priceNote": "贈菜優惠，套餐價格依門市，需確認",
-      "pricePerPerson": null,
-      "shop": "石二鍋 三峽北大店",
-      "sourceName": "石二鍋官方公告",
-      "sourceUrl": "https://www.12hotpot.com.tw/news.php?url_name=sanxia-1",
-      "startsAt": "2026-12-16",
-      "title": "開幕獻禮：內用套餐贈白蝦（12/16 起）",
-      "types": [
-        "火鍋"
-      ],
-      "verifiedAt": "2026-12-12",
-      "cuisine": "鍋物"
-    },
-    {
       "branch": "小巨蛋",
       "city": "台北市",
       "conditions": "12/1–12/31 週間一至五，國定假日不販售；僅限台北城市店",
@@ -830,52 +807,6 @@
       "origin": "official",
       "sourceName": "爭鮮官方網站",
       "sourceUrl": "https://www.sushiexpress.com.tw/news_article/0/4063",
-      "verifiedAt": "2026-12-12"
-    },
-    {
-      "id": "sushiexpress-taiping-month",
-      "shop": "爭鮮迴轉壽司",
-      "branch": "太平店",
-      "city": "台中市",
-      "district": "東區",
-      "title": "太平店加量滿滿整月優惠",
-      "detail": "12/07-12/13草莓霜淇淋1+1優惠價50元；12/14-12/20極鮮鮭魚生魚片2+1優惠價60元。",
-      "conditions": "限太平店內用；加入會員APP現領滿300折30券。",
-      "pricePerPerson": null,
-      "priceNote": "單品優惠價50-60元，非一餐總價",
-      "minPeople": 1,
-      "startsAt": "2026-12-07",
-      "expiresAt": "2026-12-20",
-      "cuisine": "日式",
-      "types": [
-        "日式"
-      ],
-      "origin": "official",
-      "sourceName": "爭鮮官方網站",
-      "sourceUrl": "https://www.sushiexpress.com.tw/news_article/0/4033",
-      "verifiedAt": "2026-12-12"
-    },
-    {
-      "id": "sushiexpress-scallop-80",
-      "shop": "爭鮮迴轉壽司",
-      "branch": "全台門市及爭鮮PLUS",
-      "city": "全台",
-      "district": "",
-      "title": "北海道干貝握壽司年末限時回饋2貫80元",
-      "detail": "原價2貫100元的北海道干貝握壽司限時2貫80元。",
-      "conditions": "僅限門市內用，不適用外帶、線上訂餐及外送；每日限量售完為止。",
-      "pricePerPerson": null,
-      "priceNote": "干貝握壽司2貫單盤價80元，非一餐總價",
-      "minPeople": 1,
-      "startsAt": "2026-12-07",
-      "expiresAt": "2026-12-20",
-      "cuisine": "日式",
-      "types": [
-        "日式"
-      ],
-      "origin": "official",
-      "sourceName": "爭鮮官方網站",
-      "sourceUrl": "https://www.sushiexpress.com.tw/news_article/1/4058",
       "verifiedAt": "2026-12-12"
     },
     {
@@ -1293,29 +1224,6 @@
       "verifiedAt": "2026-12-12"
     },
     {
-      "id": "burgerking-whopper-day",
-      "shop": "漢堡王",
-      "branch": "全台門市",
-      "city": "全台",
-      "district": "",
-      "title": "華堡日華堡套餐179元、加1元購雞薯條8入",
-      "detail": "12/18-12/20華堡套餐179元、每份現折52元；購買華堡日套餐可加1元加購原價69元雞薯條8入。",
-      "conditions": "限活動三天；加購通路/排除門市依門市公告為準。",
-      "pricePerPerson": 179,
-      "priceNote": "官方頁套餐價179元/份；加購雞薯條另加1元",
-      "minPeople": 1,
-      "startsAt": "2026-12-18",
-      "expiresAt": "2026-12-20",
-      "cuisine": "速食",
-      "types": [
-        "速食"
-      ],
-      "origin": "official",
-      "sourceName": "漢堡王台灣官網",
-      "sourceUrl": "https://burgerking.com.tw/news",
-      "verifiedAt": "2026-12-12"
-    },
-    {
       "id": "hilife-americano-6",
       "shop": "萊爾富",
       "branch": "全台門市來送禮/寄杯",
@@ -1360,29 +1268,6 @@
       "sourceName": "萊爾富官方來送禮活動頁",
       "sourceUrl": "https://hievent.hilife.com.tw/HiShare/Menu/?listid=A02",
       "verifiedAt": "2026-12-12"
-    },
-    {
-      "branch": "全台門市（西湖店不適用）",
-      "city": "全台",
-      "conditions": "限來店外帶／內用，外送不適用",
-      "detail": "大披薩不限口味特價 199 元（原價 390 元），加價 100 元可升級新品口味。；六塊炸雞或烤雞特價 209 元（原價 390 元），可換整桶烤雞或加價 30 元升級雞腿桶。；經典原味蛋塔 6 入特價 199 元（原價 270 元）。",
-      "district": "",
-      "expiresAt": "2026-12-20",
-      "id": "napoli-pizza-199-202612",
-      "minPeople": 1,
-      "origin": "official",
-      "priceNote": "各品項為整份或組合價，不入每人預算排名。",
-      "pricePerPerson": null,
-      "shop": "拿坡里披薩・炸雞",
-      "sourceName": "拿坡里官方活動頁",
-      "sourceUrl": "https://www.0800076666.com.tw/Info/InfoNewsDetail/074b83e7b2594b8b86b853ad1d5e71ba",
-      "startsAt": "2026-12-11",
-      "title": "同檔優惠：大披薩不限口味 199 元／6 塊炸雞／烤雞 209 元／經典原味蛋塔 6 入 199 元",
-      "types": [
-        "速食"
-      ],
-      "verifiedAt": "2026-12-12",
-      "cuisine": "速食"
     },
     {
       "branch": "全台門市",
@@ -1947,29 +1832,6 @@
       "verifiedAt": "2026-12-12"
     },
     {
-      "id": "hunt-20261212-1630-04",
-      "shop": "高雄洲際酒店 HAWKER 南洋餐廳",
-      "title": "舌尖漫遊越泰風情：雙人任選4道2,180元",
-      "detail": "秋冬午間限定，經典越泰料理任選4道自由搭配，雙人優惠價2,180元+10%。",
-      "cuisine": "東南亞",
-      "city": "高雄市",
-      "district": "前鎮區",
-      "branch": "高雄洲際酒店 HAWKER",
-      "conditions": "每週三至一 11:30–14:30，國定假日及特殊節日不適用。",
-      "priceNote": "雙人 NT$2,180＋10%",
-      "pricePerPerson": null,
-      "minPeople": 2,
-      "types": [
-        "折扣"
-      ],
-      "startsAt": "2026-09-16",
-      "expiresAt": "2026-12-20",
-      "sourceName": "高雄洲際酒店官方公告",
-      "sourceUrl": "https://ickaohsiung.com/news/december-dining-feast-2026/",
-      "origin": "official",
-      "verifiedAt": "2026-12-12"
-    },
-    {
       "branch": "茹曦酒店1樓",
       "city": "台北市",
       "district": "松山區",
@@ -2015,30 +1877,6 @@
       "minPeople": 2,
       "id": "hunt-20261213-1030-02",
       "verifiedAt": "2026-12-13"
-    },
-    {
-      "branch": "全台136家門市（西湖店除外）",
-      "city": "全台",
-      "district": "",
-      "minPeople": 1,
-      "types": [
-        "速食",
-        "限定價"
-      ],
-      "pricePerPerson": null,
-      "priceNote": "6入盒裝價，不列預算前三",
-      "origin": "official",
-      "verifiedAt": "2026-12-13",
-      "id": "hunt-20261213-1500-01",
-      "shop": "拿坡里披薩・炸雞",
-      "cuisine": "速食",
-      "title": "月月慶：檸檬果漾蛋塔6入229元",
-      "detail": "檸檬果漾蛋塔6入原價300元、特價229元。",
-      "conditions": "限門市內用及外帶，外送不適用，西湖店除外。",
-      "expiresAt": "2026-12-20",
-      "startsAt": "2026-12-11",
-      "sourceName": "拿坡里官網；檔期另核經濟日報",
-      "sourceUrl": "https://www.0800076666.com.tw/Info/InfoNewsDetail/3eba8022458e4e62977e8fb7b573ee50"
     },
     {
       "branch": "前鎮區新光路33號",
@@ -2681,7 +2519,7 @@
       "verifiedAt": "2026-12-20"
     }
   ],
-  "generatedAt": "2026-12-20T09:45:00+08:00",
+  "generatedAt": "2026-12-21T00:50:00+08:00",
   "note": "真實優惠池：首批23筆（2026-12-12核實）＋第二批35筆（2026-12-12來源擴充獵集，逐筆核對官方/銀行/百貨活動頁）。pricePerPerson為每人參考價（單品/寄杯價於priceNote註明，非一餐總價）；null表示價格需確認，不列入預算篩選前三名。cuisine為料理類別欄位（2026-12-12新增，既有23筆一併補標）。範例資料不混入本池。",
   "version": "2.1.0"
 }
