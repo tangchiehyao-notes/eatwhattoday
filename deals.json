@@ -1408,29 +1408,6 @@
       "cuisine": "下午茶"
     },
     {
-      "branch": "金華總店",
-      "city": "台南市",
-      "conditions": "限金華總店櫃檯現場點餐；自助／電話／外送／線上點餐不適用；送完為止",
-      "detail": "買 6 杯安妞柚子綠茶或 9 杯「@綠＋紅」，贈限量媽祖加持開運袋 1 個，每日限量 66 組。",
-      "district": "南區",
-      "expiresAt": "2026-12-19",
-      "id": "chingshin-tainan-mazu-202612",
-      "minPeople": 1,
-      "origin": "official",
-      "priceNote": "贈品活動，官方頁未列飲品價格",
-      "pricePerPerson": null,
-      "shop": "清心福全",
-      "sourceName": "清心福全官網活動頁",
-      "sourceUrl": "https://www.chingshin.tw/news/event00232",
-      "startsAt": "2026-12-12",
-      "title": "台南金華總店：買指定杯數送媽祖開運袋",
-      "types": [
-        "手搖飲"
-      ],
-      "verifiedAt": "2026-12-12",
-      "cuisine": "手搖飲"
-    },
-    {
       "branch": "全台門市（官方頁未限定）",
       "city": "全台",
       "conditions": "限現場點餐（含線上自取）；外送／外送平台不適用；送完為止",
@@ -2680,9 +2657,31 @@
       "sourceName": "麵匡匡官方公告",
       "sourceUrl": "https://www.mkkramen.com/news_detail/61",
       "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "hunt-20261220-0940-01",
+      "shop": "二月牌沙茶爐",
+      "branch": "新莊中華店",
+      "city": "新北市",
+      "cuisine": "鍋物",
+      "title": "新年雙人套餐贈海鮮盤",
+      "detail": "食尚玩家會員合作券，消費新年雙人套餐贈海鮮盤一份。",
+      "conditions": "12/21至1/10領券，兌換至1/25。限量1000張，每人每帳號限一組；限新莊中華店。",
+      "startsAt": "2026-12-21",
+      "expiresAt": "2027-01-10",
+      "pricePerPerson": null,
+      "priceNote": "需購買指定雙人套餐並出示會員券。",
+      "minPeople": 2,
+      "types": [
+        "會員限定"
+      ],
+      "origin": "official",
+      "sourceName": "食尚玩家官方合作優惠券",
+      "sourceUrl": "https://supertaste.tvbs.com.tw/offers/14684",
+      "verifiedAt": "2026-12-20"
     }
   ],
-  "generatedAt": "2026-12-19T14:45:00+08:00",
+  "generatedAt": "2026-12-20T09:45:00+08:00",
   "note": "真實優惠池：首批23筆（2026-12-12核實）＋第二批35筆（2026-12-12來源擴充獵集，逐筆核對官方/銀行/百貨活動頁）。pricePerPerson為每人參考價（單品/寄杯價於priceNote註明，非一餐總價）；null表示價格需確認，不列入預算篩選前三名。cuisine為料理類別欄位（2026-12-12新增，既有23筆一併補標）。範例資料不混入本池。",
   "version": "2.1.0"
 }
