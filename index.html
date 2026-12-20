@@ -29,7 +29,7 @@
         <select id="drawCity"></select>
       </label>
       <label>每人預算（NT$）
-        <input id="drawBudget" type="number" inputmode="numeric" min="0" step="50" value="800">
+        <input id="drawBudget" type="number" inputmode="numeric" min="0" step="50" placeholder="不限預算">
       </label>
       <label>人數
         <input id="drawPeople" type="number" inputmode="numeric" min="1" max="20" value="2">
@@ -44,12 +44,12 @@
   <!-- B 條件挑選 -->
   <section id="view-filter" class="view" aria-label="條件挑選">
     <h1>條件挑選</h1>
-    <p class="sub">用地區、預算、類型、人數挑出最合適的前三名。</p>
+    <p class="sub">用地區、預算、料理、人數挑出最合適的前三名。</p>
     <div class="controls card">
       <label>地區
         <select id="filterCity"></select>
       </label>
-      <label>類型
+      <label>料理
         <select id="filterType"></select>
       </label>
       <label>每人預算上限 <span id="filterBudgetVal" class="val">NT$1,000</span>
@@ -66,7 +66,7 @@
   <!-- C 滑卡探索 -->
   <section id="view-swipe" class="view" aria-label="滑卡探索">
     <h1>滑卡探索</h1>
-    <p class="sub">一張一張看，喜歡就收藏，湊滿前三名。</p>
+    <p class="sub">逐張探索，最多收藏三筆。填入預算時只顯示可比較的單人價。</p>
     <div class="controls card">
       <label>地區
         <select id="swipeCity"></select>
@@ -103,7 +103,7 @@
       <label>適用條件<input name="conditions" placeholder="例：週一至週五、須訂位"></label>
       <label>每人價格（NT$，含服務費）<input name="pricePerPerson" type="number" inputmode="numeric" min="0" placeholder="留空表示價格需確認"></label>
       <label>最少人數<input name="minPeople" type="number" inputmode="numeric" min="1" value="1"></label>
-      <label>類型（逗號分隔）<input name="types" placeholder="例：吃到飽, 早餐"></label>
+      <label>料理<input name="cuisine" placeholder="例：中式"></label>
       <label>到期日 *<input name="expiresAt" type="date" required></label>
       <label>官方連結<input name="sourceUrl" type="url" placeholder="https://…"></label>
       <button class="big-btn" type="submit">刊登並加入推薦池</button>
@@ -121,10 +121,10 @@
 </main>
 
 <nav class="tabbar" aria-label="主要功能">
-  <button data-view="view-draw" class="tab active" type="button">🎲<span>抽籤</span></button>
-  <button data-view="view-filter" class="tab" type="button">🔍<span>挑選</span></button>
-  <button data-view="view-swipe" class="tab" type="button">🃏<span>滑卡</span></button>
-  <button data-view="view-merchant" class="tab" type="button">🏪<span>店家刊登</span></button>
+  <a href="#draw" data-view="view-draw" class="tab active">🎲<span>抽籤</span></a>
+  <a href="#filter" data-view="view-filter" class="tab">🔍<span>挑選</span></a>
+  <a href="#swipe" data-view="view-swipe" class="tab">🃏<span>滑卡</span></a>
+  <a href="#merchant" data-view="view-merchant" class="tab">🏪<span>店家刊登</span></a>
 </nav>
 
 <script type="module" src="app.js"></script>

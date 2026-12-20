@@ -1,5 +1,5 @@
 import {
-  taipeiToday, activeDeals, filterDeals, drawTop, rankTop, reasonsFor, allTypes, allCities,
+  taipeiToday, activeDeals, filterDeals, drawTop, rankTop, reasonsFor, allCuisines, allCities, hasComparablePrice, cuisinesFor,
 } from './pool.mjs';
 
 const LS_KEY = 'jinri-merchant-deals-v1';
@@ -22,15 +22,16 @@ function pool() {
 }
 
 function dealCard(deal, { rank = null, reasons = null } = {}) {
-  const price = deal.pricePerPerson != null
+  const price = hasComparablePrice(deal)
     ? `<div class="price">每人約 NT$${deal.pricePerPerson.toLocaleString()} <small>含服務費參考價</small></div>
        ${deal.priceNote ? `<div class="price-note">${esc(deal.priceNote)}</div>` : ''}`
-    : `<div class="price">價格需確認</div>
+    : `<div class="price">${deal.priceKind === 'conditional' ? '條件價，依優惠說明' : '價格需確認'}</div>
        ${deal.priceNote ? `<div class="price-note">${esc(deal.priceNote)}</div>` : ''}`;
   const rankBadge = rank != null
     ? `<span class="rank">No.${rank}</span>`
     : (deal.origin === 'merchant' ? '<span class="rank merchant">店家提供</span>' : '');
-  const tags = (deal.types || []).map((t) => `<span class="tag">${esc(t)}</span>`).join('');
+  const cuisineTags = cuisinesFor(deal).map(cuisine => `<span class="tag">${esc(cuisine)}</span>`).join('');
+  const cuisine = cuisineTags ? `<div class="tags">${cuisineTags}</div>` : '';
   const reasonList = reasons && reasons.length
     ? `<ul class="reasons">${reasons.map((r) => `<li>${esc(r)}</li>`).join('')}</ul>` : '';
   const source = deal.sourceUrl
@@ -42,8 +43,8 @@ function dealCard(deal, { rank = null, reasons = null } = {}) {
     <div class="where">${esc(deal.city)}${deal.district ? '・' + esc(deal.district) : ''}${deal.branch ? '・' + esc(deal.branch) : ''}</div>
     <div class="title">${esc(deal.title)}</div>
     ${deal.detail ? `<div class="detail">${esc(deal.detail)}</div>` : ''}
-    ${deal.conditions ? `<div class="cond">條件：${esc(deal.conditions)}</div>` : ''}
-    ${tags ? `<div class="tags">${tags}</div>` : ''}
+    ${deal.conditions ? `<div class="cond">適用條件：${esc(deal.conditions)}</div>` : ''}
+    ${cuisine}
     ${price}
     ${reasonList}
     <div class="meta"><span>優惠到 ${esc(deal.expiresAt)}</span>${source}</div>
@@ -68,13 +69,16 @@ async function onDraw() {
   const budget = $('drawBudget').value === '' ? null : Number($('drawBudget').value);
   const people = Math.max(1, Number($('drawPeople').value) || 1);
   const { priced, unpriced } = filterDeals(pool(), { city, budget, people });
+  const explore = budget === null;
+  const candidates = explore ? [...priced, ...unpriced] : priced;
   const hint = $('drawHint');
   const results = $('drawResults');
   const slot = $('slot');
-  if (!priced.length) {
+  if (!candidates.length) {
     slot.hidden = true;
-    results.innerHTML = `<div class="empty">這個條件下目前沒有符合預算的優惠。<br>試著提高預算、換地區，或減少人數看看。${unpriced.length ? `<br>另有 ${unpriced.length} 筆價格需確認的優惠，可到「挑選」查看。` : ''}</div>`;
+    results.innerHTML = `<div class="empty">這個條件下目前沒有符合預算的優惠。<br>試著提高預算、換地區，或減少人數看看。${unpriced.length ? `<br>另有 ${unpriced.length} 筆條件價或價格需確認的優惠。<button id="drawExplore" type="button">不限預算抽籤</button>` : ''}</div>`;
     hint.textContent = '';
+    $('drawExplore')?.addEventListener('click', () => { $('drawBudget').value = ''; onDraw(); });
     return;
   }
   drawing = true;
@@ -85,7 +89,7 @@ async function onDraw() {
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (!reduced) {
     slot.hidden = false;
-    const names = priced.map((d) => d.shop);
+    const names = candidates.map((d) => d.shop);
     const started = Date.now();
     await new Promise((resolve) => {
       const tick = () => {
@@ -99,11 +103,11 @@ async function onDraw() {
     slot.hidden = true;
     slot.onclick = null;
   }
-  const picked = drawTop(priced, 3);
-  results.innerHTML = picked.map((d, i) => dealCard(d, { rank: i + 1 })).join('');
-  hint.textContent = priced.length > 3
-    ? `符合條件共 ${priced.length} 筆，再按一次換一批。`
-    : `符合條件共 ${priced.length} 筆，全部列出。`;
+  const picked = drawTop(candidates, 3, Math.random, { explore });
+  results.innerHTML = picked.map((d, i) => dealCard(d, { rank: explore ? null : i + 1 })).join('');
+  hint.textContent = explore
+    ? '不限預算探索。條件與價格請看各卡片。'
+    : `符合預算 ${candidates.length} 筆。`;
   drawing = false;
   $('drawBtn').disabled = false;
 }
@@ -111,17 +115,17 @@ async function onDraw() {
 // ---------- B 條件挑選 ----------
 function onFilter() {
   const city = $('filterCity').value;
-  const type = $('filterType').value;
+  const cuisine = $('filterType').value;
   const budget = Number($('filterBudget').value);
   const people = Math.max(1, Number($('filterPeople').value) || 1);
   $('filterBudgetVal').textContent = `NT$${budget.toLocaleString()}`;
-  const { priced, unpriced } = filterDeals(pool(), { city, budget, type, people });
+  const { priced, unpriced } = filterDeals(pool(), { city, budget, cuisine, people });
   const top = rankTop(priced, 3);
   $('filterResults').innerHTML = top.length
-    ? top.map((d, i) => dealCard(d, { rank: i + 1, reasons: reasonsFor(d, { city, budget, type, people }) })).join('')
+    ? top.map((d, i) => dealCard(d, { rank: i + 1, reasons: reasonsFor(d, { city, budget, cuisine, people }) })).join('')
     : '<div class="empty">這個條件下目前沒有符合預算的優惠，試著放寬預算或換類型。</div>';
   $('filterUnpriced').innerHTML = unpriced.length
-    ? `<h2 class="section-title">價格需確認（不列入預算排名）</h2><div class="results">${unpriced.map((d) => dealCard(d)).join('')}</div>`
+    ? `<h2 class="section-title">條件價或價格需確認（不列入預算排名）</h2><div class="results">${unpriced.map((d) => dealCard(d)).join('')}</div>`
     : '';
 }
 
@@ -132,7 +136,7 @@ function resetSwipe() {
   const city = $('swipeCity').value;
   const budget = $('swipeBudget').value === '' ? null : Number($('swipeBudget').value);
   const { priced, unpriced } = filterDeals(pool(), { city, budget });
-  const all = [...priced, ...unpriced];
+  const all = budget === null ? [...priced, ...unpriced] : priced;
   // 洗牌
   for (let i = all.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
@@ -145,7 +149,7 @@ function renderSwipe() {
   const area = $('swipeArea');
   const cur = swipeQueue[0];
   if (!cur) {
-    area.innerHTML = '<div class="empty">這一輪看完了。換個地區或預算，或看看你收藏的前三名。</div>';
+    area.innerHTML = '<div class="empty">這一輪看完了。換個地區或預算，或看看你已收藏的優惠。</div>';
   } else {
     area.innerHTML = dealCard(cur);
   }
@@ -153,12 +157,14 @@ function renderSwipe() {
   $('swipeLike').disabled = !cur || favorites.length >= 3;
   $('favCount').textContent = `${favorites.length} / 3`;
   $('favResults').innerHTML = favorites.length
-    ? favorites.map((d, i) => dealCard(d, { rank: i + 1 })).join('')
+    ? favorites.map((d) => dealCard(d)).join('')
     : '<div class="empty">還沒收藏，看到喜歡的按「收藏」。</div>';
 }
 function swipeNext(like) {
-  const cur = swipeQueue.shift();
-  if (like && cur && favorites.length < 3) favorites.push(cur);
+  const cur = swipeQueue[0];
+  if (!cur || (like && favorites.length >= 3)) return;
+  swipeQueue.shift();
+  if (like) favorites.push(cur);
   renderSwipe();
 }
 
@@ -178,7 +184,7 @@ function formDeal() {
     pricePerPerson: priceRaw === '' || priceRaw == null ? null : Number(priceRaw),
     priceNote: priceRaw === '' || priceRaw == null ? '店家未提供價格，需確認' : '店家提供價格，以店家現場為準',
     minPeople: Math.max(1, Number(f.get('minPeople')) || 1),
-    types: String(f.get('types') || '').split(/[,，]/).map((s) => s.trim()).filter(Boolean),
+    cuisine: String(f.get('cuisine') || '').trim(),
     startsAt: null,
     expiresAt: String(f.get('expiresAt') || ''),
     sourceUrl: String(f.get('sourceUrl') || '').trim(),
@@ -215,12 +221,31 @@ function onMerchantSubmit(e) {
     return;
   }
   merchantDeals.unshift(d);
+  const cuisineSelect = $('filterType');
+  const selectedCuisine = cuisineSelect.value;
+  fillSelect(cuisineSelect, allCuisines(pool()), '全部');
+  cuisineSelect.value = selectedCuisine || '全部';
+  onFilter();
   saveMerchant();
   msg.textContent = '刊登成功！已加入推薦池，抽籤、挑選、滑卡都抽得到。';
   e.target.reset();
   refreshPoolCount();
   renderMerchant();
   resetSwipe();
+}
+
+function syncView() {
+  const active = ['#swipe', '#filter', '#merchant'].includes(location.hash)
+    ? location.hash.slice(1)
+    : 'draw';
+  document.querySelectorAll('.tab').forEach((tab) => {
+    const selected = tab.dataset.view === 'view-' + active;
+    tab.classList.toggle('active', selected);
+    if (selected) tab.setAttribute('aria-current', 'page');
+    else tab.removeAttribute('aria-current');
+  });
+  document.querySelectorAll('.view').forEach((view) => view.classList.toggle('active', view.id === 'view-' + active));
+  window.scrollTo({ top: 0 });
 }
 
 // ---------- 初始化 ----------
@@ -234,11 +259,11 @@ async function init() {
     $('poolCount').textContent = '優惠載入失敗，請重新整理';
   }
   const cities = allCities(pool());
-  const types = allTypes(pool());
+  const cuisines = allCuisines(pool());
   fillSelect($('drawCity'), cities, '全部');
   fillSelect($('filterCity'), cities, '全部');
   fillSelect($('swipeCity'), cities, '全部');
-  fillSelect($('filterType'), types, '全部');
+  fillSelect($('filterType'), cuisines, '全部');
   refreshPoolCount();
   onFilter();
   resetSwipe();
@@ -265,17 +290,12 @@ async function init() {
   $('merchantForm').addEventListener('input', renderMerchant);
   $('merchantForm').addEventListener('submit', onMerchantSubmit);
 
-  document.querySelectorAll('.tab').forEach((tab) => {
-    tab.addEventListener('click', () => {
-      document.querySelectorAll('.tab').forEach((t) => t.classList.toggle('active', t === tab));
-      document.querySelectorAll('.view').forEach((v) => v.classList.toggle('active', v.id === tab.dataset.view));
-      window.scrollTo({ top: 0 });
-    });
-  });
+  window.addEventListener('hashchange', syncView);
 
   if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
     navigator.serviceWorker.register('sw.js').catch(() => {});
   }
 }
 
+syncView();
 init();

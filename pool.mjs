@@ -42,27 +42,39 @@ export function activeDeals(deals, today = taipeiToday(), now = new Date()) {
   return deals.filter((d) => isActive(d, today, now));
 }
 
+// Conditional prices remain visible as references outside the recommendation ranking.
+export function hasComparablePrice(deal) {
+  return (deal.priceKind == null || deal.priceKind === 'perPerson') &&
+    Number.isFinite(deal.pricePerPerson) && deal.pricePerPerson >= 0;
+}
+
 // 條件篩選：地區 / 預算（每人上限）/ 類型 / 人數
 // 預算只比含費每人價；價格需確認（pricePerPerson=null）不混入預算結果，另列 unpriced。
-export function filterDeals(deals, { city = '全部', budget = null, type = '全部', people = 1, today = taipeiToday(), now = new Date() } = {}) {
+export function cuisinesFor(deal) {
+  if (deal.cuisine) return [deal.cuisine];
+  return deal.origin === 'merchant' && Array.isArray(deal.types) ? deal.types : [];
+}
+
+export function filterDeals(deals, { city = '全部', budget = null, type = '全部', cuisine = '全部', people = 1, today = taipeiToday(), now = new Date() } = {}) {
   const active = activeDeals(deals, today, now);
   const base = active.filter((d) =>
     (city === '全部' || d.city === city || d.city === '全台') &&
     (type === '全部' || (d.types || []).includes(type)) &&
+    (cuisine === '全部' || cuisinesFor(d).includes(cuisine)) &&
     people >= (d.minPeople || 1));
   if (budget == null || budget === '' || Number.isNaN(Number(budget))) {
-    return { priced: base.filter((d) => d.pricePerPerson != null), unpriced: base.filter((d) => d.pricePerPerson == null) };
+    return { priced: base.filter((d) => hasComparablePrice(d)), unpriced: base.filter((d) => !hasComparablePrice(d)) };
   }
   const cap = Number(budget);
   return {
-    priced: base.filter((d) => d.pricePerPerson != null && d.pricePerPerson <= cap),
-    unpriced: base.filter((d) => d.pricePerPerson == null),
+    priced: base.filter((d) => hasComparablePrice(d) && d.pricePerPerson <= cap),
+    unpriced: base.filter((d) => !hasComparablePrice(d)),
   };
 }
 
 // 隨機抽最多 n 家不同店／分店（同店不同方案不重複佔位）
-export function drawTop(deals, n = 3, rand = Math.random) {
-  const pool = [...deals];
+export function drawTop(deals, n = 3, rand = Math.random, { explore = false } = {}) {
+  const pool = explore ? [...deals] : deals.filter(hasComparablePrice);
   const picked = [];
   const usedShops = new Set();
   while (pool.length && picked.length < n) {
@@ -78,7 +90,7 @@ export function drawTop(deals, n = 3, rand = Math.random) {
 
 // B 條件挑選排序：預算內價格由低到高（同價以到期日近者優先），取前 n
 export function rankTop(deals, n = 3) {
-  return [...deals]
+  return deals.filter(hasComparablePrice)
     .sort((a, b) => (a.pricePerPerson - b.pricePerPerson) || String(a.expiresAt).localeCompare(String(b.expiresAt)))
     .slice(0, n);
 }
@@ -86,7 +98,7 @@ export function rankTop(deals, n = 3) {
 export function reasonsFor(deal, { city = '全部', budget = null, type = '全部', people = 1 } = {}) {
   const r = [];
   if (city !== '全部' && deal.city === city) r.push(`在${city}`);
-  if (budget != null && deal.pricePerPerson != null && deal.pricePerPerson <= Number(budget)) {
+  if (budget != null && hasComparablePrice(deal) && deal.pricePerPerson <= Number(budget)) {
     r.push(`每人約 NT$${deal.pricePerPerson}，在預算 NT$${budget} 內`);
   }
   if (type !== '全部' && (deal.types || []).includes(type)) r.push(`符合「${type}」`);
@@ -99,6 +111,10 @@ export function allTypes(deals) {
   const s = new Set();
   for (const d of deals) for (const t of d.types || []) s.add(t);
   return [...s].sort();
+}
+
+export function allCuisines(deals) {
+  return [...new Set(deals.flatMap(cuisinesFor).filter(Boolean))].sort();
 }
 
 export function allCities(deals) {
