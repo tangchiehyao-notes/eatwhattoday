@@ -2567,9 +2567,29 @@
       "origin": "official",
       "sourceUrl": "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=5520",
       "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "hunt-20261221-1040-01",
+      "shop": "星巴克",
+      "city": "全台",
+      "title": "OPENPOINT 115點兌換指定大杯冰蛋白雲朵美式",
+      "startsAt": "2026-12-18",
+      "expiresAt": "2026-12-28",
+      "minPeople": 1,
+      "priceKind": "conditional",
+      "pricePerPerson": null,
+      "priceNote": "每杯115點，差額依品牌付款規則，非現金單杯價。",
+      "conditions": "限冰香草風味或冰可可。星禮程帳號需於星巴克APP綁定uniopen，APP感應結帳或出示uniopen會員條碼。原價品項，不與其他優惠併用。外送外賣、預訂、行動預點與品牌列明的例外門市不適用，完整門市名單見公告。",
+      "cuisine": "咖啡",
+      "types": [
+        "咖啡"
+      ],
+      "origin": "official",
+      "sourceUrl": "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=5557",
+      "verifiedAt": "2026-12-21"
     }
   ],
-  "generatedAt": "2026-12-21T09:45:00+08:00",
+  "generatedAt": "2026-12-21T10:45:00+08:00",
   "note": "真實優惠池：首批23筆（2026-12-12核實）＋第二批35筆（2026-12-12來源擴充獵集，逐筆核對官方/銀行/百貨活動頁）。pricePerPerson為每人參考價（單品/寄杯價於priceNote註明，非一餐總價）；null表示價格需確認，不列入預算篩選前三名。cuisine為料理類別欄位（2026-12-12新增，既有23筆一併補標）。範例資料不混入本池。",
   "version": "2.1.0"
 }
