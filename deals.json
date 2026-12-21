@@ -2713,9 +2713,30 @@
       "origin": "official",
       "sourceUrl": "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=5557",
       "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "hunt-20261221-1910-01",
+      "shop": "愛買量販",
+      "city": "全台",
+      "title": "桂冠指定湯圓任選兩盒 92 元",
+      "startsAt": "2026-12-18",
+      "expiresAt": "2026-12-22",
+      "minPeople": 1,
+      "priceKind": "conditional",
+      "pricePerPerson": null,
+      "priceNote": "兩盒組合 NT$92",
+      "conditions": "限愛買量販指定桂冠芝麻、花生、鮮肉三款任選兩盒。實際庫存依門市。",
+      "cuisine": "台式",
+      "types": [
+        "期間限定",
+        "件數優惠"
+      ],
+      "origin": "official",
+      "sourceUrl": "https://www.fe-amart.com.tw/index.php/about-amart/news-center/dec-news-20261217",
+      "verifiedAt": "2026-12-21"
     }
   ],
-  "generatedAt": "2026-12-21T16:45:00+08:00",
+  "generatedAt": "2026-12-21T19:45:00+08:00",
   "note": "真實優惠池：首批23筆（2026-12-12核實）＋第二批35筆（2026-12-12來源擴充獵集，逐筆核對官方/銀行/百貨活動頁）。pricePerPerson為每人參考價（單品/寄杯價於priceNote註明，非一餐總價）；null表示價格需確認，不列入預算篩選前三名。cuisine為料理類別欄位（2026-12-12新增，既有23筆一併補標）。範例資料不混入本池。",
   "version": "2.1.0"
 }
