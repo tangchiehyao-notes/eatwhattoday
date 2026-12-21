@@ -2524,9 +2524,32 @@
       "sourceName": "食尚玩家官方合作優惠券",
       "sourceUrl": "https://supertaste.tvbs.com.tw/offers/14684",
       "verifiedAt": "2026-12-20"
+    },
+    {
+      "id": "hunt-20261221-0840-01",
+      "shop": "台北萬豪酒店 Mark's Teppanyaki",
+      "branch": "台北萬豪酒店二樓",
+      "city": "台北市",
+      "district": "中山區",
+      "title": "三國和牛宴午間套餐兩人同行買一送一",
+      "startsAt": "2026-12-21",
+      "expiresAt": "2027-01-31",
+      "conditions": "限午間、兩人同行點指定套餐，訂位及細則依酒店公告。",
+      "minPeople": 2,
+      "priceKind": "conditional",
+      "pricePerPerson": null,
+      "priceNote": "指定午間套餐兩人同行買一送一，結帳金額依酒店公告。",
+      "cuisine": "日式",
+      "types": [
+        "鐵板燒"
+      ],
+      "origin": "official",
+      "sourceName": "台北萬豪酒店",
+      "sourceUrl": "https://taipeimarriott.com.tw/websev?cat=news&id=1096",
+      "verifiedAt": "2026-12-21"
     }
   ],
-  "generatedAt": "2026-12-21T00:50:00+08:00",
+  "generatedAt": "2026-12-21T08:45:00+08:00",
   "note": "真實優惠池：首批23筆（2026-12-12核實）＋第二批35筆（2026-12-12來源擴充獵集，逐筆核對官方/銀行/百貨活動頁）。pricePerPerson為每人參考價（單品/寄杯價於priceNote註明，非一餐總價）；null表示價格需確認，不列入預算篩選前三名。cuisine為料理類別欄位（2026-12-12新增，既有23筆一併補標）。範例資料不混入本池。",
   "version": "2.1.0"
 }
