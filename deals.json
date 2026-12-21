@@ -2524,27 +2524,6 @@
       "verifiedAt": "2026-12-18"
     },
     {
-      "id": "tp-tea-winter-two-20261218",
-      "title": "茶湯會奇趣大集合｜指定飲品任兩杯88折",
-      "shop": "茶湯會",
-      "branch": "指定街邊門市",
-      "city": "全台",
-      "detail": "可可及指定季節飲品任兩杯88折，品項以店內供應為準。",
-      "conditions": "每人限兩組。百貨、商場、車站門市及外送、點餐平台不適用，不可併用其他折扣。薑汁及桂圓紅棗茶南區無售。",
-      "pricePerPerson": null,
-      "minPeople": 1,
-      "startsAt": "2026-12-18",
-      "expiresAt": "2026-12-21",
-      "cuisine": "飲品",
-      "types": [
-        "飲品"
-      ],
-      "sourceUrl": "https://tw.tp-tea.com/news/ins.php?index_id=570",
-      "sourceName": "茶湯會官方公告",
-      "origin": "official",
-      "verifiedAt": "2026-12-18"
-    },
-    {
       "id": "pec21c-christmas-chicken-2026",
       "title": "21風味館聖誕烤雞分享組",
       "shop": "21風味館",
@@ -2757,7 +2736,7 @@
       "verifiedAt": "2026-12-21"
     }
   ],
-  "generatedAt": "2026-12-21T21:45:00+08:00",
+  "generatedAt": "2026-12-22T00:45:00+08:00",
   "note": "真實優惠池：首批23筆（2026-12-12核實）＋第二批35筆（2026-12-12來源擴充獵集，逐筆核對官方/銀行/百貨活動頁）。pricePerPerson為每人參考價（單品/寄杯價於priceNote註明，非一餐總價）；null表示價格需確認，不列入預算篩選前三名。cuisine為料理類別欄位（2026-12-12新增，既有23筆一併補標）。範例資料不混入本池。",
   "version": "2.1.0"
 }
