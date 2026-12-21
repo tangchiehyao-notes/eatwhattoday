@@ -2734,9 +2734,30 @@
       "origin": "official",
       "sourceUrl": "https://www.fe-amart.com.tw/index.php/about-amart/news-center/dec-news-20261217",
       "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "work-20261221-tkk-chicken-awakening",
+      "shop": "頂呱呱",
+      "city": "全台",
+      "title": "雞力覺醒餐",
+      "startsAt": "2026-11-20",
+      "expiresAt": "2026-12-27",
+      "minPeople": 1,
+      "priceKind": "conditional",
+      "pricePerPerson": null,
+      "priceNote": "套餐 NT$229",
+      "conditions": "限參與門市現場購買，不接受電話預約，不與優惠、會員卡或抵用券合併。桃園機場、松山機場及板橋環球門市除外；每日每店限量。",
+      "cuisine": "速食",
+      "types": [
+        "期間限定",
+        "套餐折扣"
+      ],
+      "origin": "official",
+      "sourceUrl": "https://www.tkkinc.com.tw/eventContent_621_%E6%9C%80%E5%BC%B7%E5%85%AC%E9%9B%9E%E3%80%8C%E9%9B%9E%E5%BF%97%E3%80%8D%E7%8F%BE%E8%BA%AB%E9%A0%82%E5%91%B1%E5%91%B1%EF%BC%81%E3%80%8A%E9%9B%9E%E9%AC%A5%E5%A3%AB%E3%80%8B%E8%81%AF%E5%90%8D%E9%A4%90%E9%BB%9E%E3%80%81%E9%99%90%E5%AE%9A%E5%8C%85%E8%A3%9D%E8%88%87%E8%A7%92%E8%89%B2%E9%80%8F%E5%8D%A11120%E7%99%BB%E5%A0%B4%EF%BC%81.html",
+      "verifiedAt": "2026-12-21"
     }
   ],
-  "generatedAt": "2026-12-21T19:45:00+08:00",
+  "generatedAt": "2026-12-21T21:45:00+08:00",
   "note": "真實優惠池：首批23筆（2026-12-12核實）＋第二批35筆（2026-12-12來源擴充獵集，逐筆核對官方/銀行/百貨活動頁）。pricePerPerson為每人參考價（單品/寄杯價於priceNote註明，非一餐總價）；null表示價格需確認，不列入預算篩選前三名。cuisine為料理類別欄位（2026-12-12新增，既有23筆一併補標）。範例資料不混入本池。",
   "version": "2.1.0"
 }
