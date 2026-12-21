@@ -2547,9 +2547,29 @@
       "sourceName": "台北萬豪酒店",
       "sourceUrl": "https://taipeimarriott.com.tw/websev?cat=news&id=1096",
       "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "hunt-20261221-0910-01",
+      "shop": "星巴克",
+      "city": "全台",
+      "title": "指定大杯星冰樂贈比利時巧克力棉花糖餅乾",
+      "startsAt": "2026-12-02",
+      "expiresAt": "2026-12-28",
+      "conditions": "指定大杯焦糖／巧克力／摩卡可可碎片星冰樂。贈品依門市現貨、不累贈、不併優惠；車道、外送外賣、預訂、行動預點、機場管制區及典藏 DREAM PLAZA 台北門市不適用。",
+      "minPeople": 1,
+      "priceKind": "conditional",
+      "pricePerPerson": null,
+      "priceNote": "飲品依門市售價，客製可能另計。",
+      "cuisine": "咖啡",
+      "types": [
+        "咖啡"
+      ],
+      "origin": "official",
+      "sourceUrl": "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=5520",
+      "verifiedAt": "2026-12-21"
     }
   ],
-  "generatedAt": "2026-12-21T08:45:00+08:00",
+  "generatedAt": "2026-12-21T09:45:00+08:00",
   "note": "真實優惠池：首批23筆（2026-12-12核實）＋第二批35筆（2026-12-12來源擴充獵集，逐筆核對官方/銀行/百貨活動頁）。pricePerPerson為每人參考價（單品/寄杯價於priceNote註明，非一餐總價）；null表示價格需確認，不列入預算篩選前三名。cuisine為料理類別欄位（2026-12-12新增，既有23筆一併補標）。範例資料不混入本池。",
   "version": "2.1.0"
 }
