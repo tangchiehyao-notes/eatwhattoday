@@ -2761,9 +2761,30 @@
       "origin": "official",
       "sourceUrl": "https://www.starbucks.com.tw/stores/allevent/show.jspx?n=5558",
       "verifiedAt": "2026-12-22"
+    },
+    {
+      "id": "hunt-20261222-1040-01",
+      "shop": "台北凱達大飯店家宴中餐廳",
+      "city": "台北市",
+      "title": "福羊迎春新春年菜組 8 人份早鳥",
+      "startsAt": "2026-11-01",
+      "expiresAt": "2026-12-31",
+      "minPeople": 1,
+      "priceKind": "conditional",
+      "pricePerPerson": null,
+      "priceNote": "8 人份整組 NT$10,105",
+      "conditions": "早鳥須於 2026/12/31 前完成預訂。外帶整組價；2027/2/5 13:00 或 15:00 於 3 樓宴會廳提貨。",
+      "cuisine": "中式",
+      "types": [
+        "早鳥",
+        "外帶"
+      ],
+      "origin": "official",
+      "sourceUrl": "https://www.caesarmetro.com/news-detail/2027NormalNewYearDishes/",
+      "verifiedAt": "2026-12-22"
     }
   ],
-  "generatedAt": "2026-12-22T08:45:00+08:00",
+  "generatedAt": "2026-12-22T10:45:00+08:00",
   "note": "真實優惠池：首批23筆（2026-12-12核實）＋第二批35筆（2026-12-12來源擴充獵集，逐筆核對官方/銀行/百貨活動頁）。pricePerPerson為每人參考價（單品/寄杯價於priceNote註明，非一餐總價）；null表示價格需確認，不列入預算篩選前三名。cuisine為料理類別欄位（2026-12-12新增，既有23筆一併補標）。範例資料不混入本池。",
   "version": "2.1.0"
 }
