@@ -2803,9 +2803,69 @@
       "origin": "official",
       "sourceUrl": "https://mail.milkshoptea.com/news_detail.php?Key=435&cID=1",
       "verifiedAt": "2026-12-22"
+    },
+    {
+      "id": "hunt-20261222-1310-01",
+      "shop": "高雄萬豪酒店豪享自助餐廳",
+      "city": "高雄市",
+      "title": "義大利聖誕美食節",
+      "startsAt": "2026-12-01",
+      "expiresAt": "2026-12-31",
+      "minPeople": 1,
+      "priceKind": "conditional",
+      "pricePerPerson": null,
+      "priceNote": "平日午餐成人 NT$950＋10%；假日午餐及平日晚餐 NT$1,280＋10%",
+      "conditions": "依餐期、平假日與館方特殊節日定價；各餐期詳品牌公告。",
+      "cuisine": "自助餐",
+      "types": [
+        "期間限定"
+      ],
+      "origin": "official",
+      "sourceUrl": "https://www.khhmarriott.com/News/Content/c7606b44-6b22-4e94-a0cb-53525ecc6a01",
+      "verifiedAt": "2026-12-22"
+    },
+    {
+      "id": "hunt-20261222-1340-01",
+      "shop": "21風味館",
+      "city": "全台",
+      "title": "21 熟客券指定品項買一送一",
+      "startsAt": "2026-07-24",
+      "expiresAt": "2026-12-23",
+      "minPeople": 1,
+      "priceKind": "conditional",
+      "pricePerPerson": null,
+      "priceNote": "指定品項買一送一，依券面",
+      "conditions": "須出示熟客券，竹科台積與 togo 門市及外送平台除外。12/24、25 不適用。",
+      "cuisine": "速食",
+      "types": [
+        "買一送一"
+      ],
+      "origin": "official",
+      "sourceUrl": "https://www.pec21c.com.tw/ContentDetail/%E3%80%9021%E7%86%9F%E5%AE%A2%E5%88%B8%E3%80%91-231218001-203",
+      "verifiedAt": "2026-12-22"
+    },
+    {
+      "id": "hunt-20261222-1340-01-resume",
+      "shop": "21風味館",
+      "city": "全台",
+      "title": "21 熟客券指定品項買一送一（12/26 起）",
+      "startsAt": "2026-12-26",
+      "expiresAt": "2026-12-30",
+      "minPeople": 1,
+      "priceKind": "conditional",
+      "pricePerPerson": null,
+      "priceNote": "指定品項買一送一，依券面",
+      "conditions": "須出示熟客券，竹科台積與 togo 門市及外送平台除外。12/24、25 不適用。",
+      "cuisine": "速食",
+      "types": [
+        "買一送一"
+      ],
+      "origin": "official",
+      "sourceUrl": "https://www.pec21c.com.tw/ContentDetail/%E3%80%9021%E7%86%9F%E5%AE%A2%E5%88%B8%E3%80%91-231218001-203",
+      "verifiedAt": "2026-12-22"
     }
   ],
-  "generatedAt": "2026-12-22T12:45:00+08:00",
+  "generatedAt": "2026-12-22T13:45:00+08:00",
   "note": "真實優惠池：首批23筆（2026-12-12核實）＋第二批35筆（2026-12-12來源擴充獵集，逐筆核對官方/銀行/百貨活動頁）。pricePerPerson為每人參考價（單品/寄杯價於priceNote註明，非一餐總價）；null表示價格需確認，不列入預算篩選前三名。cuisine為料理類別欄位（2026-12-12新增，既有23筆一併補標）。範例資料不混入本池。",
   "version": "2.1.0"
 }
