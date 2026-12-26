@@ -55,10 +55,14 @@ export function cuisinesFor(deal) {
   return deal.origin === 'merchant' && Array.isArray(deal.types) ? deal.types : [];
 }
 
+function citiesFor(deal) {
+  return (deal.city || '').split(/[／/、]/u).map((city) => city.trim()).filter(Boolean);
+}
+
 export function filterDeals(deals, { city = '全部', budget = null, type = '全部', cuisine = '全部', people = 1, today = taipeiToday(), now = new Date() } = {}) {
   const active = activeDeals(deals, today, now);
   const base = active.filter((d) =>
-    (city === '全部' || d.city === city || d.city === '全台') &&
+    (city === '全部' || d.city === city || citiesFor(d).includes(city) || d.city === '全台') &&
     (type === '全部' || (d.types || []).includes(type)) &&
     (cuisine === '全部' || cuisinesFor(d).includes(cuisine)) &&
     people >= (d.minPeople || 1));
@@ -97,7 +101,7 @@ export function rankTop(deals, n = 3) {
 
 export function reasonsFor(deal, { city = '全部', budget = null, type = '全部', people = 1 } = {}) {
   const r = [];
-  if (city !== '全部' && deal.city === city) r.push(`在${city}`);
+  if (city !== '全部' && citiesFor(deal).includes(city)) r.push(`在${city}`);
   if (budget != null && hasComparablePrice(deal) && deal.pricePerPerson <= Number(budget)) {
     r.push(`每人約 NT$${deal.pricePerPerson}，在預算 NT$${budget} 內`);
   }
@@ -118,5 +122,5 @@ export function allCuisines(deals) {
 }
 
 export function allCities(deals) {
-  return [...new Set(deals.map((d) => d.city).filter(Boolean))].sort();
+  return [...new Set(deals.flatMap(citiesFor))].sort();
 }
