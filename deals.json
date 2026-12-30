@@ -49,30 +49,6 @@
       "cuisine": "中式"
     },
     {
-      "branch": "中正",
-      "city": "台北市",
-      "conditions": "兩位皆須滿 55 歲並出示證件；限量、建議事先訂位；另收原價 10% 服務費",
-      "detail": "兩位皆年滿 55 歲，週一至週五午、晚餐自助百匯，第二位 55 折。",
-      "district": "中正區",
-      "expiresAt": "2026-12-30",
-      "id": "taipei-garden-xiangju-senior55",
-      "minPeople": 2,
-      "origin": "official",
-      "priceNote": "推算：原價每位 NT$899、第二位 NT$495，兩人含原價一成服務費約 NT$1,574，平均約 NT$787／人",
-      "pricePerPerson": null,
-      "shop": "台北花園大酒店 饗聚廚房",
-      "sourceName": "台北花園大酒店官方公告",
-      "sourceUrl": "https://www.taipeigarden.com.tw/news-events/%E4%B8%AD%E6%AD%A3%E8%90%AC%E8%8F%AF%E9%84%B0%E9%87%8C%E7%8D%A8%E4%BA%AB85%E6%8A%98-%E5%A3%BD%E6%98%9F%E6%88%91%E6%9C%80%E5%A4%A7%E7%95%B6%E6%9C%88%E5%A3%BD%E6%98%9F%E4%BA%AB7%E6%8A%98%E5%B0%88/",
-      "startsAt": "2026-01-01",
-      "title": "樂齡專案：55 歲以上第二位 55 折",
-      "types": [
-        "吃到飽",
-        "樂齡"
-      ],
-      "verifiedAt": "2026-12-12",
-      "cuisine": "吃到飽"
-    },
-    {
       "branch": "板橋",
       "city": "新北市",
       "conditions": "折扣金額與券效期公告未列；越式小泡芙限 12 月週五至週日兌換",
@@ -121,30 +97,6 @@
       "cuisine": "吃到飽"
     },
     {
-      "branch": "中山",
-      "city": "台北市",
-      "conditions": "12/24–27 除外；人數以收費成人與兒童計，免費孩童不列入；不得與其他優惠併用",
-      "detail": "午餐與晚餐四人（含）同行，當月一位壽星免餐價，仍付原價一成服務費。",
-      "district": "中山區",
-      "expiresAt": "2026-12-30",
-      "id": "jr-metropolitan-brilliant-birthday",
-      "minPeople": 4,
-      "origin": "official",
-      "priceNote": "推算：平日午餐成人原價 NT$1,580+10%，四人含費約 NT$5,372，平均約 NT$1,343／人",
-      "pricePerPerson": null,
-      "shop": "JR 東日本大飯店台北 Brilliant 鉑麗安全日餐廳",
-      "sourceName": "JR 東日本大飯店台北官方公告",
-      "sourceUrl": "https://taipei.metropolitan.tw/whatsnew/2026brilliantpromotion_cn.html",
-      "startsAt": null,
-      "title": "壽星優惠：四人同行當月壽星免費",
-      "types": [
-        "吃到飽",
-        "壽星"
-      ],
-      "verifiedAt": "2026-12-12",
-      "cuisine": "吃到飽"
-    },
-    {
       "branch": "中正",
       "city": "台北市",
       "conditions": "12/1–12/31；12/25 視同平日；10 人以上不適用；不得與其他優惠併用",
@@ -169,30 +121,6 @@
       "cuisine": "吃到飽"
     },
     {
-      "branch": "南港",
-      "city": "台北市",
-      "conditions": "平、假日午晚餐；每筆訂位最多 4 組、每餐期限量 20 組；建議提前訂位",
-      "detail": "兩位成人與主題或當季餐點拍照打卡，平日午晚餐雙人 NT$2,499、假日雙人 NT$3,299，免服務費。",
-      "district": "南港區",
-      "expiresAt": "2026-12-30",
-      "id": "courtyard-sunrise-checkin-duo",
-      "minPeople": 2,
-      "origin": "official",
-      "priceNote": "平日雙人 NT$2,499 平均約 NT$1,250／人；假日雙人 NT$3,299（皆免服務費）",
-      "pricePerPerson": null,
-      "shop": "台北六福萬怡酒店 敘日全日餐廳",
-      "sourceName": "台北六福萬怡官方公告",
-      "sourceUrl": "https://courtyardtaipei.com.tw/newsPage/206",
-      "startsAt": "2026-11-01",
-      "title": "異國海味・鮮饗敘日：打卡雙人優惠",
-      "types": [
-        "吃到飽",
-        "海鮮"
-      ],
-      "verifiedAt": "2026-12-12",
-      "cuisine": "吃到飽"
-    },
-    {
       "branch": "中正",
       "city": "台北市",
       "conditions": "須事先訂位並出示證件；另加原價 10% 服務費；12/24、12/25、12/31 不適用",
@@ -212,30 +140,6 @@
       "types": [
         "吃到飽",
         "敬老"
-      ],
-      "verifiedAt": "2026-12-12",
-      "cuisine": "吃到飽"
-    },
-    {
-      "branch": "南港",
-      "city": "台北市",
-      "conditions": "須提前訂位告知並出示地址證明或公司名片；早餐、酒水不適用；一般與國定假日不適用；另收原價服務費",
-      "detail": "居住、工作或就學於基隆市、南港、汐止、內湖、信義、松山，敘日等指定餐廳用餐享 9 折。",
-      "district": "南港區",
-      "expiresAt": "2026-12-30",
-      "id": "courtyard-sunrise-neighbor",
-      "minPeople": 1,
-      "origin": "official",
-      "priceNote": "9 折另加原價服務費，含費總額依餐期原價，需確認",
-      "pricePerPerson": null,
-      "shop": "台北六福萬怡酒店 敘日全日餐廳",
-      "sourceName": "台北六福萬怡官方公告",
-      "sourceUrl": "https://courtyardtaipei.com.tw/newsPage/53",
-      "startsAt": "2026-01-02",
-      "title": "有鄰真好：周邊居民／上班族 9 折",
-      "types": [
-        "吃到飽",
-        "鄰里"
       ],
       "verifiedAt": "2026-12-12",
       "cuisine": "吃到飽"
@@ -386,30 +290,6 @@
       "cuisine": "吃到飽"
     },
     {
-      "branch": "淡水",
-      "city": "新北市",
-      "conditions": "專案期間每日供應，精確供應時段以館內營業時間為準；春節期間不適用",
-      "detail": "淡水特色下午茶：魚丸、阿給、肉包、鐵蛋、酸梅湯、魚酥，每日限量供應。",
-      "district": "淡水區",
-      "expiresAt": "2026-12-30",
-      "id": "fullon-tamsui-afternoon-tea",
-      "minPeople": 1,
-      "origin": "official",
-      "priceNote": "每人 NT$350+10%，含服務費 NT$385",
-      "priceKind": "conditional",
-      "pricePerPerson": 385,
-      "shop": "福容大飯店淡水漁人碼頭店 大廳咖啡廳",
-      "sourceName": "福容大飯店官方公告",
-      "sourceUrl": "https://www.fullon-hotels.com.tw/fw/tw/news-detail/2239__2/",
-      "startsAt": "2026-09-01",
-      "title": "舢舨船下午茶（秋冬限定）",
-      "types": [
-        "下午茶"
-      ],
-      "verifiedAt": "2026-12-12",
-      "cuisine": "下午茶"
-    },
-    {
       "branch": "小巨蛋",
       "city": "台北市",
       "conditions": "12/1–12/31 週間一至五，國定假日不販售；僅限台北城市店",
@@ -440,56 +320,6 @@
         4,
         5
       ]
-    },
-    {
-      "branch": "八里",
-      "city": "新北市",
-      "conditions": "兩人同行適用；建議預約；12/31 為週四不適用",
-      "detail": "12 月每週二、三 08:00–10:30 自助早餐買一送一，第二位僅付原價 10% 服務費。",
-      "district": "八里區",
-      "expiresAt": "2026-12-30",
-      "id": "fourpoints-bali-breakfast-bogo",
-      "minPeople": 2,
-      "origin": "official",
-      "priceNote": "成人原價 NT$700+10%，兩人含費合計 NT$840，平均 NT$420／人",
-      "pricePerPerson": null,
-      "shop": "八里福朋喜來登酒店 The Mesh Kitchen",
-      "sourceName": "八里福朋喜來登官方公告",
-      "sourceUrl": "https://www.fptpe.com/news-detail/558/",
-      "startsAt": "2026-12-01",
-      "title": "12 月週二、三自助早餐買一送一",
-      "types": [
-        "早餐",
-        "吃到飽",
-        "買一送一"
-      ],
-      "verifiedAt": "2026-12-12",
-      "cuisine": "早餐"
-    },
-    {
-      "branch": "八里",
-      "city": "新北市",
-      "conditions": "僅內用；國定假日、連假及特殊節日不適用；不得與其他優惠併用",
-      "detail": "週一至週四 20:00 後入場，享當日餐檯尚餘自助百匯，餐檯供應至 20:30、用餐至 21:00，取完不補菜。",
-      "district": "八里區",
-      "expiresAt": "2026-12-30",
-      "id": "fourpoints-bali-late-night",
-      "minPeople": 1,
-      "origin": "official",
-      "priceNote": "成人原價 NT$1,180 半價 NT$590，另加原價一成服務費，實付 NT$708／人",
-      "priceKind": "conditional",
-      "pricePerPerson": 708,
-      "shop": "八里福朋喜來登酒店 The Mesh Kitchen",
-      "sourceName": "八里福朋喜來登官方公告",
-      "sourceUrl": "https://www.fptpe.com/news-detail/548/",
-      "startsAt": "2026-09-21",
-      "title": "晚鳥惜食：20:00 後進場半價",
-      "types": [
-        "晚餐",
-        "吃到飽"
-      ],
-      "verifiedAt": "2026-12-12",
-      "cuisine": "吃到飽"
     },
     {
       "branch": "八里",
@@ -1070,29 +900,6 @@
       "verifiedAt": "2026-12-12"
     },
     {
-      "id": "oldsichuan-yearend-member",
-      "shop": "老四川巴蜀麻辣燙",
-      "branch": "會員適用門市",
-      "city": "全台",
-      "district": "",
-      "title": "歲末歡聚平日加菜禮",
-      "detail": "會員依等級贈加菜：五花牛肉/豬肉、雪花牛肉/大草蝦、安格斯黑牛無骨牛小排等。",
-      "conditions": "平日週一至週五限定，12/25不適用；須滿足低消、單筆限用乙張；派券至12/28；每位會員每券限領乙次、贈完為止。",
-      "pricePerPerson": null,
-      "priceNote": "贈菜活動，原文未標餐價/低消金額",
-      "minPeople": 1,
-      "startsAt": "2026-11-02",
-      "expiresAt": "2026-12-30",
-      "cuisine": "鍋物",
-      "types": [
-        "鍋物"
-      ],
-      "origin": "official",
-      "sourceName": "老四川官方",
-      "sourceUrl": "https://www.oldsichuan.com.tw/official/news/news/193",
-      "verifiedAt": "2026-12-12"
-    },
-    {
       "id": "powerofmeat-tainan-scallop",
       "shop": "肉次方燒肉放題",
       "branch": "台南府前店",
@@ -1229,28 +1036,6 @@
       ],
       "verifiedAt": "2026-12-12",
       "cuisine": "手搖飲"
-    },
-    {
-      "id": "grandhotel-kaohsiung-wanfu-85",
-      "shop": "高雄圓山大飯店",
-      "branch": "萬福中餐廳",
-      "city": "高雄市",
-      "title": "指定新菜桌菜優惠",
-      "detail": "週一至五點至少一道指定新菜，全桌餐費 85 折。",
-      "conditions": "限 12 人以下；服務費依原價 10%；12/31 是否包含待核，保守至 12/30。",
-      "expiresAt": "2026-12-30",
-      "startsAt": null,
-      "cuisine": "中式",
-      "types": [
-        "中式"
-      ],
-      "sourceUrl": "https://www.grand-hotel.org/TW/official/news-detail.aspx?gh=KH&id=2862",
-      "sourceName": "高雄圓山大飯店官方公告",
-      "origin": "official",
-      "verifiedAt": "2026-12-12",
-      "pricePerPerson": null,
-      "minPeople": 1,
-      "priceNote": "非固定每人實付，不入預算排名"
     },
     {
       "id": "yakiyan-taichung-f1-gift",
@@ -1544,54 +1329,6 @@
       "origin": "official",
       "sourceName": "桃園市民卡（桃園市政府）",
       "sourceUrl": "https://typass.tycg.gov.tw/store/view/13680754-de97-460e-8199-0c558b408554",
-      "verifiedAt": "2026-12-12"
-    },
-    {
-      "id": "hunt-20261212-1330-12",
-      "shop": "嘉義福容voco酒店 田園西餐廳",
-      "branch": "田園西餐廳",
-      "city": "嘉義市",
-      "district": "西區",
-      "title": "嘉義縣市民本人餐費88折",
-      "detail": "戶籍嘉義縣市民出示證件，本人餐費88折，含假日早午餐及平假日晚餐",
-      "conditions": "須加入福容家會員；早餐及國定假日、連續假日不適用",
-      "priceNote": "本人餐費88折，另加原價10%服務費",
-      "pricePerPerson": null,
-      "minPeople": 1,
-      "startsAt": null,
-      "expiresAt": "2026-12-30",
-      "cuisine": "吃到飽",
-      "types": [
-        "折扣",
-        "在地限定"
-      ],
-      "origin": "official",
-      "sourceName": "OpenTable（餐廳頁面）",
-      "sourceUrl": "https://www.opentable.com/restaurant/profile/267395",
-      "verifiedAt": "2026-12-12"
-    },
-    {
-      "branch": "田園西餐廳",
-      "city": "嘉義市",
-      "conditions": "須加入福容家會員；早餐時段及國定假日、連續假日不適用；另加原價10%服務費",
-      "cuisine": "吃到飽",
-      "detail": "樂齡長者憑附照片身分證件，本人餐費8折，含平日晚餐、假日早午餐及假日全自助晚餐",
-      "district": "西區",
-      "expiresAt": "2026-12-30",
-      "id": "hunt-20261212-1400-10",
-      "minPeople": 1,
-      "origin": "official",
-      "priceNote": "本人餐費8折，另加原價10%服務費",
-      "pricePerPerson": null,
-      "shop": "嘉義福容voco酒店 田園西餐廳",
-      "sourceName": "OpenTable（餐廳頁面）",
-      "sourceUrl": "https://www.opentable.com/restaurant/profile/267395",
-      "startsAt": null,
-      "title": "樂齡優惠：民國50年（含）前出生本人餐費8折",
-      "types": [
-        "折扣",
-        "在地限定"
-      ],
       "verifiedAt": "2026-12-12"
     },
     {
@@ -1969,27 +1706,6 @@
       "priceNote": "適用條件或餐期限制，不入無條件單人價排名"
     },
     {
-      "id": "renaissance-shihlin-birthday-2026",
-      "shop": "士林廚房",
-      "branch": "台北士林萬麗酒店",
-      "city": "台北市",
-      "title": "四人同行壽星優惠：平日一人免費、假日一人半價",
-      "detail": "生日當月四人同行，平日一人免費，假日一人半價。服務費按原價計。",
-      "conditions": "13歲以上成人，提前3天預約並說明優惠，入場前出示按讚頁及國曆生日證件。不可拆單或併用。12/31、國定假日與特殊活動日不適用。",
-      "expiresAt": "2026-12-30",
-      "cuisine": "吃到飽",
-      "types": [
-        "吃到飽"
-      ],
-      "sourceUrl": "https://www.renaissancetaipei.com/my-post8efcf463",
-      "sourceName": "品牌官方公告",
-      "origin": "official",
-      "verifiedAt": "2026-12-14",
-      "pricePerPerson": null,
-      "minPeople": 4,
-      "priceNote": "壽星及四人條件，無無條件單人價"
-    },
-    {
       "id": "mcd-mentaiko-salmon-20261216",
       "shop": "麥當勞",
       "title": "明太子鮭魚系列限期販售",
@@ -2030,26 +1746,6 @@
       "minPeople": 1,
       "verifiedAt": "2026-12-16",
       "origin": "official"
-    },
-    {
-      "id": "mos-delivery-499-202612",
-      "shop": "摩斯漢堡",
-      "title": "摩斯外送餐點滿 NT$499 免外送費",
-      "city": "全台",
-      "startsAt": "2026-12-17",
-      "expiresAt": "2026-12-30",
-      "cuisine": "速食",
-      "types": [
-        "速食"
-      ],
-      "sourceUrl": "https://www.mos.com.tw/shop/mosdelivery.html",
-      "origin": "official",
-      "conditions": "限有外送服務的門市與配送範圍；非早餐，餐點滿 NT$499 免外送費。現金或摩斯卡線上支付，不併其他優惠券。官網寫 12/31 前，資料保守列至 12/30。",
-      "detail": "限有外送服務的門市與配送範圍；非早餐，餐點滿 NT$499 免外送費。現金或摩斯卡線上支付，不併其他優惠券。官網寫 12/31 前，資料保守列至 12/30。",
-      "priceNote": "限有外送服務的門市與配送範圍；非早餐，餐點滿 NT$499 免外送費。現金或摩斯卡線上支付，不併其他優惠券。官網寫 12/31 前，資料保守列至 12/30。",
-      "pricePerPerson": null,
-      "minPeople": 1,
-      "verifiedAt": "2026-12-17"
     },
     {
       "id": "mcd-jkopay-thu-fri-2026q4",
@@ -2388,26 +2084,6 @@
       "verifiedAt": "2026-12-22"
     },
     {
-      "id": "hunt-20261222-1340-01-resume",
-      "shop": "21風味館",
-      "city": "全台",
-      "title": "21 熟客券指定品項買一送一（12/26 起）",
-      "startsAt": "2026-12-26",
-      "expiresAt": "2026-12-30",
-      "minPeople": 1,
-      "priceKind": "conditional",
-      "pricePerPerson": null,
-      "priceNote": "指定品項買一送一，依券面",
-      "conditions": "須出示熟客券，竹科台積與 togo 門市及外送平台除外。12/24、25 不適用。",
-      "cuisine": "速食",
-      "types": [
-        "買一送一"
-      ],
-      "origin": "official",
-      "sourceUrl": "https://www.pec21c.com.tw/ContentDetail/%E3%80%9021%E7%86%9F%E5%AE%A2%E5%88%B8%E3%80%91-231218001-203",
-      "verifiedAt": "2026-12-22"
-    },
-    {
       "branch": "全台門市",
       "city": "全台",
       "conditions": "限門市臨櫃、都可訂線上點餐；外送平台與門市外送不適用；商場、外島及部分門市不適用；優惠不併用",
@@ -2534,31 +2210,6 @@
     {
       "branch": "全台門市",
       "city": "全台",
-      "conditions": "須食尚玩家會員出示優惠卡；限量1,000張，領券至2026-12-17，每人限兌換1組，兌換至2026-12-30",
-      "cuisine": "手搖飲",
-      "detail": "食尚玩家會員出示優惠卡，購買桃桃烏龍 1 杯，免費送價值 35 元起的老賴紅茶 1 杯",
-      "district": "",
-      "expiresAt": "2026-12-30",
-      "id": "hunt-20261212-1230-05",
-      "minPeople": 1,
-      "origin": "media",
-      "priceNote": "桃桃烏龍依門市牌價；贈老賴紅茶 1 杯",
-      "pricePerPerson": null,
-      "shop": "老賴茶棧",
-      "sourceName": "食尚玩家（轉載品牌公告）",
-      "sourceUrl": "https://supertaste.tvbs.com.tw/pack/362655",
-      "startsAt": "2026-11-27",
-      "title": "買桃桃烏龍送老賴紅茶",
-      "types": [
-        "買一送一",
-        "會員限定"
-      ],
-      "verifiedAt": "2026-12-12",
-      "priceKind": "conditional"
-    },
-    {
-      "branch": "全台門市",
-      "city": "全台",
       "conditions": "限經典系列手拍大披薩，可加價升級；優惠代碼以品牌公告為準",
       "cuisine": "速食",
       "detail": "經典系列手拍大披薩買一送一，加贈大瓶飲料，590 元起",
@@ -2577,30 +2228,6 @@
       "types": [
         "買一送一",
         "分享餐"
-      ],
-      "verifiedAt": "2026-12-12",
-      "priceKind": "conditional"
-    },
-    {
-      "branch": "全台門市",
-      "city": "全台",
-      "conditions": "須出示指定活動優惠畫面；適用門市及商品依官方規定",
-      "cuisine": "速食",
-      "detail": "時蔬雞汁飯、中薯霸、黃金飯捲、西西里肉醬起司派、豆腐布丁醇紅茶等 12 款指定品項買一送一，最低 55 元起",
-      "district": "",
-      "expiresAt": "2026-12-30",
-      "id": "hunt-20261212-1230-07",
-      "minPeople": 1,
-      "origin": "media",
-      "priceNote": "指定品項最低 55 元起享買一送一",
-      "pricePerPerson": null,
-      "shop": "21風味館",
-      "sourceName": "食尚玩家（轉載品牌公告）",
-      "sourceUrl": "https://supertaste.tvbs.com.tw/food/362495",
-      "startsAt": "2026-12-12",
-      "title": "21熟客券 12 款人氣餐點買一送一",
-      "types": [
-        "買一送一"
       ],
       "verifiedAt": "2026-12-12",
       "priceKind": "conditional"
@@ -2651,30 +2278,6 @@
       "types": [
         "贈品",
         "限定價"
-      ],
-      "verifiedAt": "2026-12-12",
-      "priceKind": "conditional"
-    },
-    {
-      "branch": "3樓覓舍",
-      "city": "台中市",
-      "conditions": "31週年慶平日餐飲優惠",
-      "cuisine": "西式",
-      "detail": "法式油封鴨腿買一送一，每份原價680元加一成，可加價200元加一成升級套餐",
-      "district": "",
-      "expiresAt": "2026-12-30",
-      "id": "hunt-20261212-1300-03",
-      "minPeople": 2,
-      "origin": "media",
-      "priceNote": "680元+10%買一送一，約374元/人",
-      "pricePerPerson": null,
-      "shop": "台中福華大飯店 覓舍",
-      "sourceName": "經濟日報（轉載品牌公告）",
-      "sourceUrl": "https://money.udn.com/money/story/5612/9933181",
-      "startsAt": "2026-12-10",
-      "title": "31週年法式油封鴨腿買一送一",
-      "types": [
-        "買一送一"
       ],
       "verifiedAt": "2026-12-12",
       "priceKind": "conditional"
@@ -3296,31 +2899,6 @@
       "priceKind": "conditional"
     },
     {
-      "branch": "foodpanda合作門市",
-      "city": "全台",
-      "conditions": "限同品項、僅foodpanda外送，外帶自取不適用；數量有限售完為止，部分門市不參與，依foodpanda結帳頁為準",
-      "cuisine": "手搖飲",
-      "detail": "foodpanda外送日式焙茶、日焙珍珠奶茶、葡萄柚果粒茶、粉角奶茶（L杯）同品項買一送一",
-      "district": "",
-      "expiresAt": "2026-12-30",
-      "id": "hunt-20261212-1430-06",
-      "minPeople": 1,
-      "origin": "media",
-      "priceNote": "買一送一，單杯價格依foodpanda顯示",
-      "pricePerPerson": null,
-      "shop": "CoCo都可",
-      "sourceName": "NOWnews今日新聞",
-      "sourceUrl": "https://www.nownews.com/news/6898991",
-      "startsAt": "2026-11-12",
-      "title": "foodpanda指定4款飲品買一送一",
-      "types": [
-        "買一送一",
-        "外送"
-      ],
-      "verifiedAt": "2026-12-12",
-      "priceKind": "conditional"
-    },
-    {
       "branch": "全台門市",
       "city": "全台",
       "conditions": "每人每張聯名登機證限兌換一次；可兌換品項及注意事項依一沐日官方公告與門市規範",
@@ -3541,31 +3119,6 @@
       "priceKind": "conditional"
     },
     {
-      "branch": "高雄福華大飯店",
-      "city": "高雄市",
-      "conditions": "不適用餐券及團體，不得與其他優惠專案合併；需另加原價一成服務費，特殊節慶日不適用",
-      "cuisine": "吃到飽",
-      "detail": "12/1-12/30當月壽星用餐享9折（12/25-27不適用）",
-      "district": "",
-      "expiresAt": "2026-12-30",
-      "id": "hunt-20261212-1430-24",
-      "minPeople": 1,
-      "origin": "media",
-      "priceNote": "壽星9折，餐價依餐期",
-      "pricePerPerson": null,
-      "shop": "高雄福華大飯店 麗香苑自助餐廳",
-      "sourceName": "工商時報（高雄福華提供資訊）",
-      "sourceUrl": "https://www.ctee.com.tw/news/20261201701874-431401",
-      "startsAt": "2026-12-01",
-      "title": "12月當月壽星用餐9折",
-      "types": [
-        "壽星",
-        "折扣"
-      ],
-      "verifiedAt": "2026-12-12",
-      "priceKind": "conditional"
-    },
-    {
       "branch": "高雄福華大飯店1樓",
       "city": "高雄市",
       "conditions": "平日限定，需另加原價一成服務費（依飯店公告），特殊節慶日不適用，不得與其他優惠合併",
@@ -3635,31 +3188,6 @@
       "types": [
         "手搖飲",
         "甜湯"
-      ],
-      "verifiedAt": "2026-12-12",
-      "priceKind": "conditional"
-    },
-    {
-      "branch": "台北延平店、台北伊通店、三峽北大店",
-      "city": "全台",
-      "conditions": "食尚玩家APP會員領券（限量1000張，依門市兌換順序）；11/28～12/18領券，兌換期限到12/30，每人每帳號限兌換乙組；限台北延平、台北伊通、三峽北大3店",
-      "cuisine": "台式",
-      "detail": "購買任一餐盒，冰糖銀耳露或黑糖紅豆湯第2份半價，2份原價110元、優惠價80元。",
-      "district": "",
-      "expiresAt": "2026-12-30",
-      "id": "hunt-20261212-1500-03",
-      "minPeople": 1,
-      "origin": "media",
-      "priceNote": "甜湯2份80元（原價110元），餐盒另計",
-      "pricePerPerson": null,
-      "shop": "京簡康",
-      "sourceName": "食尚玩家（TVBS）",
-      "sourceUrl": "https://supertaste.tvbs.com.tw/pack/362754",
-      "startsAt": "2026-11-28",
-      "title": "買餐盒享甜湯第2份半價",
-      "types": [
-        "台式",
-        "餐盒"
       ],
       "verifiedAt": "2026-12-12",
       "priceKind": "conditional"
@@ -3855,30 +3383,6 @@
       "types": [
         "速食",
         "日式"
-      ],
-      "verifiedAt": "2026-12-12",
-      "priceKind": "conditional"
-    },
-    {
-      "branch": "江南村（3樓）／海華樓（16樓）",
-      "city": "台中市",
-      "conditions": "限週一至週四午、晚餐；單筆滿3,100元；贈料理限內用",
-      "cuisine": "中式",
-      "detail": "週一至週四午、晚餐單筆滿3,100元，任選500元加一成以內內用料理一份，或價值420元堅果花椒醬一罐。",
-      "district": "西屯區",
-      "expiresAt": "2026-12-30",
-      "id": "hunt-20261212-1530-13",
-      "minPeople": 1,
-      "origin": "media",
-      "priceNote": "滿額贈禮，整桌門檻3,100元",
-      "pricePerPerson": null,
-      "shop": "台中福華大飯店 江南村／海華樓",
-      "sourceName": "聯合新聞網（經濟日報）",
-      "sourceUrl": "https://udn.com/news/story/7241/9933181?from=udn-referralnews_ch1013artbottom",
-      "startsAt": "2026-12-10",
-      "title": "31週年平日有請：單筆滿3,100元贈料理或主廚私房醬",
-      "types": [
-        "中式"
       ],
       "verifiedAt": "2026-12-12",
       "priceKind": "conditional"
@@ -4100,30 +3604,6 @@
       "types": [
         "吃到飽",
         "折扣"
-      ],
-      "verifiedAt": "2026-12-12",
-      "priceKind": "conditional"
-    },
-    {
-      "branch": "嘉義遠百店",
-      "city": "嘉義市",
-      "conditions": "限週一至週四平日晚餐",
-      "cuisine": "鍋物",
-      "detail": "嘉義遠百店週一至週四平日晚餐不限時用餐，成人晚餐490元起方案、晚餐及假日530元起，另加10%服務費。",
-      "district": "",
-      "expiresAt": "2026-12-30",
-      "id": "hunt-20261212-1600-12",
-      "minPeople": 1,
-      "origin": "media",
-      "priceNote": "成人晚餐530元起，另加10%服務費",
-      "pricePerPerson": null,
-      "shop": "涮乃葉",
-      "sourceName": "方格子・時空旅人 Time Traveler Lab",
-      "sourceUrl": "https://vocus.cc/article/6b082815fd89780001f23379",
-      "startsAt": "2026-11-26",
-      "title": "嘉義遠百店週一至週四平日晚餐不限時",
-      "types": [
-        "吃到飽"
       ],
       "verifiedAt": "2026-12-12",
       "priceKind": "conditional"
@@ -4394,30 +3874,6 @@
       "sourceUrl": "https://ickaohsiung.com/news/december-dining-feast-2026/",
       "startsAt": "2026-12-12",
       "title": "Golden Hour雙饗時刻：指定調酒買一送一",
-      "types": [
-        "買一送一"
-      ],
-      "verifiedAt": "2026-12-12",
-      "priceKind": "conditional"
-    },
-    {
-      "branch": "台中福華大飯店1樓豪吧",
-      "city": "台中市",
-      "conditions": "平日限定，依現場公告品項為準",
-      "cuisine": "咖啡",
-      "detail": "台中福華1212周年慶平日餐飲優惠，1樓豪吧平日咖啡服務買一送一、精選麵包買二送一。",
-      "district": "",
-      "expiresAt": "2026-12-30",
-      "id": "hunt-20261212-1630-06",
-      "minPeople": 1,
-      "origin": "media",
-      "priceNote": "咖啡買一送一、麵包買二送一，單價依現場",
-      "pricePerPerson": null,
-      "shop": "台中福華大飯店 豪吧",
-      "sourceName": "聯合新聞網",
-      "sourceUrl": "https://udn.com/news/story/7241/9933181?utm_source=pnn&utm_medium=referral",
-      "startsAt": "2026-12-10",
-      "title": "31週年平日有請：咖啡買一送一、精選麵包買二送一",
       "types": [
         "買一送一"
       ],
@@ -4788,32 +4244,6 @@
         "中式",
         "年菜",
         "外帶"
-      ],
-      "verifiedAt": "2026-12-12",
-      "priceKind": "conditional"
-    },
-    {
-      "branch": "澎湖福朋喜來登（新店路197號）",
-      "city": "澎湖縣",
-      "conditions": "生日當天前後一週內、須3天前訂位並出示證件，套餐桌菜不適用，特殊節慶不適用",
-      "cuisine": "中式",
-      "detail": "成人壽星同桌小吃區單點消費滿2,000元，贈四吋精選蛋糕乙顆。",
-      "district": "馬公市",
-      "expiresAt": "2026-12-30",
-      "id": "hunt-20261212-1700-06",
-      "minPeople": 1,
-      "origin": "media",
-      "priceNote": "同桌小吃區單點滿2,000元贈蛋糕",
-      "pricePerPerson": null,
-      "shop": "聚味軒 ChinaSpice",
-      "sourceName": "OpenTable餐廳頁面",
-      "sourceUrl": "https://www.opentable.com/restaurant/profile/188153?dateTime=2026-09-29T17%3A30%3A00&partySize=2",
-      "startsAt": "2026-01-02",
-      "title": "壽星小吃區單點滿2,000元贈四吋蛋糕",
-      "types": [
-        "中式",
-        "壽星",
-        "飯店餐廳"
       ],
       "verifiedAt": "2026-12-12",
       "priceKind": "conditional"
@@ -5318,31 +4748,6 @@
       "types": [
         "吃到飽",
         "壽星"
-      ],
-      "verifiedAt": "2026-12-12",
-      "priceKind": "conditional"
-    },
-    {
-      "branch": "知味西餐廳",
-      "city": "桃園市",
-      "conditions": "限成人、2 天前訂位，服務費依原價計。",
-      "cuisine": "吃到飽",
-      "detail": "「好鄰饗樂季」基隆、雙北、桃園、新竹居民出示證件並加入萬豪旅享家，週日至週四晚餐買一送一。",
-      "district": "大溪區",
-      "expiresAt": "2026-12-30",
-      "id": "hunt-20261212-1730-14",
-      "minPeople": 2,
-      "origin": "media",
-      "priceNote": "晚餐週一至週四 1,480 元、週五至週日 1,680 元，另加 10% 服務費；買一送一",
-      "pricePerPerson": null,
-      "shop": "大溪笠復威斯汀度假酒店",
-      "sourceName": "台灣吃到飽優惠 TW Buffet Deals",
-      "sourceUrl": "https://www.taiwanbuffet.com/吃到飽買一送一/",
-      "startsAt": "2026-12-12",
-      "title": "知味西餐廳北北基桃竹居民週日至週四晚餐買一送一",
-      "types": [
-        "吃到飽",
-        "買一送一"
       ],
       "verifiedAt": "2026-12-12",
       "priceKind": "conditional"
@@ -6903,31 +6308,6 @@
       "priceKind": "conditional"
     },
     {
-      "branch": "敘日全日餐廳",
-      "city": "台北市",
-      "conditions": "55歲以上；出示證件；服務費依原價計，不列預算前三",
-      "cuisine": "吃到飽",
-      "detail": "至12/30，55歲以上出示身分證明，平日午晚餐本人75折、同行者8折；假日本人及同行者皆8折，另依原價收10%服務費。",
-      "district": "南港區",
-      "expiresAt": "2026-12-30",
-      "id": "hunt-20261213-1800-01",
-      "minPeople": 1,
-      "origin": "media",
-      "priceNote": "含服務費實付依餐期，不列預算前三",
-      "pricePerPerson": null,
-      "shop": "台北六福萬怡酒店 敘日全日餐廳",
-      "sourceName": "NOWnews／三立（圖／台北六福萬怡酒店提供）雙來源",
-      "sourceUrl": "https://www.nownews.com/news/6897651?utm_source=recommend&utm_medium=RWD&utm_content=6900448",
-      "startsAt": "2026-12-13",
-      "title": "55歲以上樂齡優惠：平日本人75折、同行者8折",
-      "types": [
-        "吃到飽",
-        "樂齡"
-      ],
-      "verifiedAt": "2026-12-13",
-      "priceKind": "conditional"
-    },
-    {
       "branch": "全台門市",
       "city": "全台",
       "conditions": "限正卡持卡人首年生日當月平日；服務費另計，不列預算前三",
@@ -8159,31 +7539,6 @@
       "priceKind": "conditional"
     },
     {
-      "branch": "飯店餐廳（遠東CAFÉ等）",
-      "city": "台北市",
-      "conditions": "限2–10位成人同行；午餐／下午茶／晚餐適用、早餐不適用；酒水、服務費、兒童優惠及特殊菜單不列入折扣；須提前3天訂位；12/24、12/31不適用",
-      "cuisine": "吃到飽",
-      "detail": "持有效證件於飯店餐廳用餐，生日當天同桌餐費8折、生日當月同桌85折；提前3天預訂並註明生日可獲驚喜蛋糕或點心；當月不限使用次數。",
-      "district": "大安區",
-      "expiresAt": "2026-12-30",
-      "id": "hunt-20261214-1200-d01",
-      "minPeople": 2,
-      "origin": "media",
-      "priceNote": "資格限定型，實付依餐期原價與服務費而定，不列預算前三",
-      "pricePerPerson": null,
-      "shop": "台北遠東香格里拉",
-      "sourceName": "果仁生活＋壽星查證整理（兩來源一致，2026/1/1–12/30）",
-      "sourceUrl": "https://life.applealmond.com/posts/3539/",
-      "startsAt": "2026-01-01",
-      "title": "壽星同桌折扣：生日當天8折、生日當月85折",
-      "types": [
-        "吃到飽",
-        "壽星"
-      ],
-      "verifiedAt": "2026-12-14",
-      "priceKind": "conditional"
-    },
-    {
       "branch": "全台門市（供應門市依官方公告）",
       "city": "全台",
       "conditions": "12/15才開始；供應門市、點購方式依肯德基官方公告",
@@ -8233,31 +7588,6 @@
       "priceKind": "conditional"
     },
     {
-      "branch": "3樓覓舍",
-      "city": "台中市",
-      "conditions": "平日優惠（週一至週四，時段依餐廳公告）；服務費另計與否依現場",
-      "cuisine": "西式",
-      "detail": "即日起至12/30，覓舍法式油封鴨腿買一送一，每份原價680元；可加價200元升級套餐（麵包、沙拉、湯品）。",
-      "district": "西屯區",
-      "expiresAt": "2026-12-30",
-      "id": "hunt-20261214-1300-04",
-      "minPeople": 2,
-      "origin": "media",
-      "priceNote": "買一送一以原價680元計人均約340元，未含服務費確認，不列預算前三",
-      "pricePerPerson": null,
-      "shop": "台中福華大飯店 覓舍",
-      "sourceName": "工商時報（圖／台中福華提供，完整條件刊出）",
-      "sourceUrl": "https://www.ctee.com.tw/news/20261209701765-431401",
-      "startsAt": "2026-12-14",
-      "title": "31週年平日有請：法式油封鴨腿買一送一（至12/30）",
-      "types": [
-        "西式",
-        "飯店"
-      ],
-      "verifiedAt": "2026-12-14",
-      "priceKind": "conditional"
-    },
-    {
       "branch": "OKmall雲端商城（OKCAFE門市兌換）",
       "city": "全台",
       "conditions": "須為OKmart會員並透過OKmall雲端商城購買；兌換須至提供OKCAFE的門市；限量組數依公告",
@@ -8299,30 +7629,6 @@
       "sourceUrl": "https://travel.ettoday.net/article/3283267.htm",
       "startsAt": "2026-12-01",
       "title": "歲末年終感恩回饋：平日午餐799元、晚餐899元免服務費",
-      "types": [
-        "吃到飽"
-      ],
-      "verifiedAt": "2026-12-14",
-      "priceKind": "conditional"
-    },
-    {
-      "branch": "兄弟大飯店13樓",
-      "city": "台北市",
-      "conditions": "限週一至週四晚餐；國定假日與12/24不適用；另收原價10%服務費；不得與其他優惠併用，團體不適用",
-      "cuisine": "吃到飽",
-      "detail": "當月壽星週一至週四晚餐，4人（含）以上同行1人免費，或2人同行1人半價（二選一，折同行最低餐價）；須提前一天訂位並出示生日證件。",
-      "district": "松山區",
-      "expiresAt": "2026-12-30",
-      "id": "hunt-20261214-1700-02",
-      "minPeople": 2,
-      "origin": "media",
-      "priceNote": "平日午餐720元、晚餐780元，另加10%服務費；壽星折扣後實付依同行最低餐價計算，不列無條件預算前三",
-      "pricePerPerson": null,
-      "shop": "兄弟大飯店 薔薇廳",
-      "sourceName": "台灣吃到飽優惠／省錢情報室（雙來源）",
-      "sourceUrl": "https://www.taiwanbuffet.com/壽星吃到飽優惠/",
-      "startsAt": "2026-12-14",
-      "title": "當月壽星週一至週四晚餐：4人同行1人免費／2人1人半價（至12/30）",
       "types": [
         "吃到飽"
       ],
@@ -9607,31 +8913,6 @@
       "priceKind": "conditional"
     },
     {
-      "branch": "高雄市前鎮區林森四路268號 5F（除夕自取）",
-      "city": "高雄市",
-      "conditions": "2026/12/30前預訂並付款享9折；預訂至2027/2/1或售完，不與其他優惠併用；取貨2027/2/5 12:00或15:00",
-      "cuisine": "中式",
-      "detail": "六道：祥羊賀歲大拼盤、極品排翅佛跳牆、蜜椒風味海大蝦、豐收鮑魚炆圓蹄、鳳脂玉露龍虎斑、櫻花蝦瑤柱糯米飯；贈紅酒一瓶，限量60組",
-      "district": "",
-      "expiresAt": "2026-12-30",
-      "id": "hunt-20261217-1440-01",
-      "minPeople": 6,
-      "origin": "media",
-      "priceNote": "套組價／早鳥折扣，不排預算前三",
-      "pricePerPerson": null,
-      "shop": "高雄日航酒店 桃泉中餐廳",
-      "sourceName": "Picnic Story高雄年菜整理＋Trip.com高雄年夜飯整理雙來源一致",
-      "sourceUrl": "https://picnicstory.tw/kaohsiung-lunar-new-year-dishes-2027/",
-      "startsAt": "2026-11-18",
-      "title": "「瑞羊迎春」外帶年菜6人份10,888元，12/30前預訂付款9折",
-      "types": [
-        "年菜預購",
-        "早鳥優惠"
-      ],
-      "verifiedAt": "2026-12-17",
-      "priceKind": "conditional"
-    },
-    {
       "branch": "高雄市左營區博愛二路767號 漢來巨蛋會館9樓（除夕自取）",
       "city": "高雄市",
       "conditions": "2026/12/31前線上訂購現折1,000元；不接受取消；可加400元指定區域外送；取貨2027/2/5 11:00–12:30／15:30–17:00",
@@ -9724,31 +9005,6 @@
       "sourceUrl": "https://news.nextapple.com/eattravel/20261123/C8B108EB4F66FEFDA675C78D7631F3C4",
       "startsAt": "2026-11-15",
       "title": "「福氣洋羊」年菜6人份13,888元／10人份19,888元，12/31前滿10,000元付清贈蘿蔔糕",
-      "types": [
-        "年菜預購",
-        "早鳥優惠"
-      ],
-      "verifiedAt": "2026-12-17",
-      "priceKind": "conditional"
-    },
-    {
-      "branch": "嘉義市",
-      "city": "嘉義市",
-      "conditions": "2026/12/30前完成預訂及付款享早鳥價；福容家會員另享折扣與回饋",
-      "cuisine": "中式",
-      "detail": "古坑咖啡豬棒腿、布袋港白鰻米糕、鮑魚佛跳牆；小家庭含櫻花蝦白鰻米糕、頂湯極品佛跳牆、蘿蔔糕",
-      "district": "",
-      "expiresAt": "2026-12-30",
-      "id": "hunt-20261217-1510-01",
-      "minPeople": 6,
-      "origin": "media",
-      "priceNote": "套組價／早鳥折扣，不排預算前三",
-      "pricePerPerson": null,
-      "shop": "嘉義福容voco酒店",
-      "sourceName": "理財周刊／台灣好新聞（福容大飯店提供）雙來源一致",
-      "sourceUrl": "https://taiwanhot.net/news/1154425/%E7%A6%8F%E5%AE%B9%E5%B9%B4%E8%8F%9C%E5%AF%A6%E5%8A%9B%E7%8D%B2%E8%82%AF%E5%AE%9A+%E9%87%91%E9%81%B8%E5%B9%B4%E8%8F%9C%E8%A9%95%E9%91%91%E5%8B%87%E5%A5%AA%E7%89%B9%E9%87%91%E8%B3%9E%E7%AD%895%E9%A0%85%E5%A4%A7%E7%8D%8E+",
-      "startsAt": "2026-11-17",
-      "title": "年菜早鳥：6人豐盛團圓宴6,288元、小家庭三道2,688元（12/30前預訂付款）",
       "types": [
         "年菜預購",
         "早鳥優惠"
@@ -11418,30 +10674,6 @@
       "priceKind": "conditional"
     },
     {
-      "branch": "foodpanda外送指定門市",
-      "city": "全台",
-      "conditions": "限foodpanda外送、同品項，外帶自取不適用；數量有限，依平台結帳頁為準",
-      "cuisine": "手搖飲",
-      "detail": "日式焙茶、日焙珍珠奶茶、葡萄柚果粒茶、粉角奶茶（大杯）同品項買一送一。",
-      "district": "",
-      "expiresAt": "2026-12-30",
-      "id": "hunt-20261218-1340-01",
-      "minPeople": 1,
-      "origin": "media",
-      "priceNote": "條件式優惠，不排預算前三",
-      "pricePerPerson": null,
-      "shop": "CoCo都可",
-      "sourceName": "NOWnews＋ETtoday雙來源一致（完整條件）",
-      "sourceUrl": "https://www.nownews.com/news/6898991?utm_source=recommend&utm_medium=RWD&utm_content=6900409",
-      "startsAt": "2026-12-18",
-      "title": "foodpanda指定4款大杯飲品同品項買一送一（至12/30）",
-      "types": [
-        "買一送一"
-      ],
-      "verifiedAt": "2026-12-18",
-      "priceKind": "conditional"
-    },
-    {
       "branch": "台北遠東SOGO忠孝館B2／天母店B1、新光三越台南西門店B2、高雄漢神巨蛋B1",
       "city": "台北市／台南市／高雄市",
       "conditions": "限活動期間新加入myTWG會員；每人限購1組；預購制，取貨預計2027年1月中旬至2月，確切日期依官方公告；限指定4門市",
@@ -11791,31 +11023,6 @@
       "priceKind": "conditional"
     },
     {
-      "branch": "中和威力店、新莊中平店",
-      "city": "新北市",
-      "conditions": "中和威力店2026/12/22–12/28、新莊中平店12/24–12/30，各連續7天生鮭魚2+1貫優惠價60元，數量有限售完為止；僅限該兩店",
-      "cuisine": "日式",
-      "detail": "壽司郎新北DIGIRO雙店開幕：生鮭魚2+1貫60元，中和威力店至12/28、新莊中平店12/24–12/30。",
-      "district": "中和區／新莊區",
-      "expiresAt": "2026-12-30",
-      "id": "hunt-20261222-0840-02",
-      "minPeople": 1,
-      "origin": "media",
-      "priceNote": "單盤特價60元，非整餐價格，不列預算前三",
-      "pricePerPerson": null,
-      "shop": "壽司郎",
-      "sourceName": "壹蘋新聞網（業者提供）＋ETtoday圖／壽司郎提供雙來源確認完整條件（來源標準第2、3腿）",
-      "sourceUrl": "https://news.nextapple.com/lifestyle/20261222/6FA955013E21954904873C03F93B89E1",
-      "startsAt": "2026-12-22",
-      "title": "雙店開幕：生鮭魚2+1貫60元（中和威力至12/28、新莊中平12/24–12/30）",
-      "types": [
-        "期間限定",
-        "新店開幕"
-      ],
-      "verifiedAt": "2026-12-22",
-      "priceKind": "conditional"
-    },
-    {
       "branch": "全台漢堡王門市（機場店除外）",
       "city": "全台",
       "conditions": "機場店除外，供應時段及存貨依門市。升級、加購與外送另計。",
@@ -11929,30 +11136,6 @@
       "sourceUrl": "https://udn.com/news/story/124378/9952920",
       "startsAt": "2026-12-21",
       "title": "APP隨買隨取聖誕跨年慶買2送3：喬名精品迦納可可5杯110元、沖繩黑糖奶茶5杯100元（至2027/1/1）",
-      "types": [
-        "期間限定"
-      ],
-      "verifiedAt": "2026-12-22",
-      "priceKind": "conditional"
-    },
-    {
-      "branch": "全台一般實體門市（竹科台積、21TOGO、外送平台不適用）",
-      "city": "全台",
-      "conditions": "即日起至2026/12/30，21熟客券指定12款品項買一送一55元起，須於門市出示熟客券；12/24、12/25不適用，竹科台積、21TOGO及外送平台不適用",
-      "cuisine": "速食",
-      "detail": "21風味館熟客券：指定12款餐點買一送一55元起，至12/30（12/24–25不適用）。",
-      "district": "",
-      "expiresAt": "2026-12-30",
-      "id": "hunt-20261222-1340-01",
-      "minPeople": 1,
-      "origin": "media",
-      "priceNote": "買一送一55元起",
-      "pricePerPerson": null,
-      "shop": "21風味館",
-      "sourceName": "WalkerLand窩客島＋食尚玩家雙來源（來源標準第3腿，兩獨立來源確認同一優惠與限制）",
-      "sourceUrl": "https://www.walkerland.com.tw/subject/view/426057",
-      "startsAt": "2026-07-01",
-      "title": "21熟客券：指定12款餐點買一送一55元起（至12/30，12/24–25不適用）",
       "types": [
         "期間限定"
       ],
@@ -12620,31 +11803,6 @@
       "priceKind": "conditional"
     },
     {
-      "branch": "台中大墩店、大里店、崇德洲際店、中科玉門店、台南海安店、高雄自由店（共6店，鳳山店不適用）",
-      "city": "全台",
-      "conditions": "8週年慶延長至2026/12/30；平日單點自助吧每人349元，週一至週四取消90分鐘限時（極肉盛典不適用）；成人點1客排餐可免費攜帶1名身高140公分以下孩童享自助吧（極肉盛典不適用）；消費排餐並打卡送外帶手搖飲1杯、加購飲品5折；不得與其他優惠併用",
-      "cuisine": "西式",
-      "detail": "牛室炙燒牛排8週年慶延長：6店平日自助吧349元、週一至週四不限時，點排餐孩童（140公分以下）自助吧免費，至2026/12/30。",
-      "district": "",
-      "expiresAt": "2026-12-30",
-      "id": "hunt-20261226-1710-01",
-      "minPeople": 1,
-      "origin": "media",
-      "priceNote": "平日自助吧349元，服務費是否另計來源未載明，不列預算前三",
-      "pricePerPerson": null,
-      "shop": "牛室炙燒牛排",
-      "sourceName": "NOWnews今日新聞（資訊來源牛室炙燒牛排臉書）＋食尚玩家／聯合新聞網雙獨立來源確認完整條件（來源標準第3腿）",
-      "sourceUrl": "https://www.nownews.com/news/6903770",
-      "startsAt": "2026-12-26",
-      "title": "8週年慶延長：6店平日自助吧349元、點排餐140公分以下孩童免費（至12/30）",
-      "types": [
-        "吃到飽",
-        "週年慶"
-      ],
-      "verifiedAt": "2026-12-26",
-      "priceKind": "conditional"
-    },
-    {
       "branch": "高雄鳳山店（高雄市鳳山區青年路二段477號）",
       "city": "高雄市",
       "conditions": "6週年感謝季延長至2026/12/31；不分平假日單點自助吧每人299元，平日午餐最長4小時、晚餐3.5小時；排餐特價379元起（牛室特製牛排379元、蒜味炸牛排389元、頂級菲力499元、經典豬排359元、黃金雞腿排399元）；身高100公分以下免費、101–140公分199元",
@@ -12716,31 +11874,6 @@
       "sourceUrl": "https://www.ruthschris.com.tw/zh-TW/online-booking",
       "startsAt": "2026-12-18",
       "expiresAt": "2027-01-03",
-      "verifiedAt": "2026-12-27",
-      "priceKind": "conditional"
-    },
-    {
-      "branch": "南西店（新光三越台北南西三館 7F）",
-      "city": "台北市",
-      "conditions": "限南西店內用。Instagram 或 Facebook 擇一追蹤並按讚官方粉絲專頁。每人限領一份，送完為止。",
-      "cuisine": "日式",
-      "detail": "南西店 12/24–12/30 開幕活動，符合店內用餐及社群條件可領和牛牛雜煮一份。",
-      "district": "中山區",
-      "expiresAt": "2026-12-30",
-      "id": "hunt-20261227-1440-01",
-      "minPeople": 1,
-      "origin": "official",
-      "priceNote": "限內用與社群條件的贈品。單人餐費未確認。",
-      "pricePerPerson": null,
-      "shop": "牛舌佑介",
-      "sourceName": "牛舌佑介南西店開幕公告",
-      "sourceUrl": "https://www.gyutanyusuke.com.tw/en/news-detail/705",
-      "startsAt": "2026-12-24",
-      "title": "牛舌佑介南西店開幕贈和牛牛雜煮",
-      "types": [
-        "日式",
-        "開幕優惠"
-      ],
       "verifiedAt": "2026-12-27",
       "priceKind": "conditional"
     },
@@ -13330,31 +12463,6 @@
       "priceKind": "conditional"
     },
     {
-      "id": "hunt-20261229-1910-01",
-      "shop": "南港老爺行旅",
-      "branch": "南港老爺行旅（臺北市南港區經貿二路196號）",
-      "city": "台北市",
-      "district": "南港區",
-      "cuisine": "台式",
-      "title": "鯧魚海鮮米粉鍋八人份｜早鳥整鍋 NT$1,680",
-      "detail": "南港老爺行旅推出真空冷凍鯧魚海鮮米粉鍋，約八人份，原價整組 NT$1,880。",
-      "conditions": "依官網文字，2026/12/30 前預訂且付清才適用早鳥。一般價販售至 2027/1/3。2027/2/1–2/3 每日 10:00–17:00 至飯店自取，無配送。",
-      "startsAt": "2026-12-21",
-      "expiresAt": "2026-12-30",
-      "minPeople": 8,
-      "pricePerPerson": null,
-      "priceNote": "早鳥整鍋 NT$1,680，原價 NT$1,880",
-      "types": [
-        "年菜",
-        "外帶"
-      ],
-      "origin": "official",
-      "sourceName": "南港老爺行旅官網",
-      "sourceUrl": "https://www.hotelroyal.com.tw/zh-tw/nangang/Promotions/6100",
-      "verifiedAt": "2026-12-29",
-      "priceKind": "conditional"
-    },
-    {
       "id": "hunt-20261229-1840-01",
       "shop": "全家便利商店",
       "branch": "供應指定飲品的實體門市，售完為止",
@@ -13631,7 +12739,7 @@
       "priceKind": "conditional"
     }
   ],
-  "generatedAt": "2026-12-30T20:45:00+08:00",
+  "generatedAt": "2026-12-31T00:00:00+08:00",
   "note": "真實優惠池：首批23筆（2026-12-12核實）＋第二批35筆（2026-12-12來源擴充獵集，逐筆核對官方/銀行/百貨活動頁）。pricePerPerson為每人參考價（單品/寄杯價於priceNote註明，非一餐總價）；null表示價格需確認，不列入預算篩選前三名。cuisine為料理類別欄位（2026-12-12新增，既有23筆一併補標）。範例資料不混入本池。 第三批8筆（2026-12-12 11:30獵集：拿坡里速食3、三商巧福台式2、85度C下午茶1、清心手搖2，逐筆核對品牌官方活動頁）。 第四批12筆（2026-12-12 12:00獵集：韓式2、手搖4、速食4、台式1、嘉義燒肉1；市民卡/官方訂位/新聞稿來源為官方，餘為媒體轉載品牌公告已如實標示sourceName）。 第五批12筆（2026-12-12 12:30獵集：手搖5、速食2、台式3、日式1、台南燒肉1；媒體轉載品牌公告，sourceName如實標示；韓式本輪無可新領取且到期明確者，未入池）。 第六批11筆（2026-12-12 13:00獵集：韓式1、速食1、西式2、吃到飽1、鍋物1、手搖5；媒體轉載品牌公告，sourceName如實標示；福勝亭激安週與池內重複未入池）。 第七批14筆（2026-12-12 13:30獵集：韓式2、台式3、鍋物3、中式2、吃到飽3、速食1；雙北以外高雄/苗栗/宜蘭/桃園/嘉義/花蓮多筆；官方市民卡/OpenTable餐廳頁為official，餘媒體轉載品牌公告如實標示）。 第八批25筆（2026-12-12 14:30獵集：韓式3、手搖5、速食4、台式3、鍋物4、高雄5筆；媒體轉載品牌公告如實標示）。 15:00獵集新增20筆（台式7、韓式4、手搖2、燒肉2、速食2等，新竹市8筆補雙北以外），池175筆。 16:00獵集新增20筆（手搖2、速食3、韓式1、吃到飽/鍋物補宜蘭/嘉義/花蓮/台東/南投/新竹/高雄等雙北以外，媒體轉載品牌公告如實標示sourceName），池215筆。 16:30獵集新增20筆（台式/速食/手搖各3、吃到飽4、高雄5筆雙北以外11筆，媒體轉載品牌公告如實標示sourceName），池235筆。 17:00獵集新增20筆（速食/韓式各4、宜蘭/澎湖各3、彰化2，媒體轉載品牌公告如實標示sourceName），池255筆。 17:30獵集新增20筆（基隆3、屏東3、桃園3、苗栗2、南投2、台中2、雲林/台東各1、全台3；韓式/台式/手搖各1、速食2，媒體轉載如實標示sourceName，桃園市民卡為official），池275筆。 18:00獵集新增3筆（肯德基雙12代碼50566/50478、必勝客雙12三款大比薩199，皆雙來源確認），池278筆。 18:30獵集新增3筆（12mini酸白菜鍋8折、陶板屋/王品牛排壽星9折，雙來源），池281筆。 19:00獵集新增6筆（GODIVA買3送3、麥當勞歡樂送中薯買一送一、京站免費珍奶、聚員林壽星、青花驕壽星贈冰淇淋、新光三越會員月手搖飲；官方1筆、雙來源5筆），池287筆。 19:30獵集新增2筆（大戶屋日式、IKIGAI燒肉飛天小女警聯名加購，雙來源），池289筆。 2026-12-13 12:00獵集新增8筆（手搖3桃園市民卡、早餐1、西式1、鍋物3），池325筆。 2026-12-14 08:30獵集新增4筆（摩斯跨店取、達美樂澎湃餐、早點出發、利利號；品牌提供媒體／雙來源／合作發券，皆有到期日）。 2026-12-14 09:00獵集新增8筆（北村豆腐家韓式、涮乃葉雲林/基隆/屏東、基隆山藥大餐、摩斯和牛堡、夯石頭燒肉、G•BURGER；官方／品牌提供媒體，皆有到期日，資格限定已註明）。 2026-12-14 09:30獵集新增5筆（夏慕尼聖誕雙人宴、饗食天堂嘉義壽星、爭鮮金門壽星、聚頭份壽星、欣葉壽星扭蛋；品牌提供媒體／雙來源，皆有到期日）。澎湖福朋喜來登2筆因來源頁非餐廳專頁列待查未入池。 2026-12-14 10:00獵集新增3筆（鹿兒島燒肉板橋聖誕雙人套餐、品田牧場台東秀泰壽星88折、聚台東秀泰壽星88折；店家專頁／雙來源，皆有到期日）。bb.q聖誕星夜餐、台東桂田喜來登壽星75折、爭鮮台東壽星因單一來源或到期日不明列待查未入池。 2026-12-14 10:30獵集新增4筆（星巴克第二杯半價、燒肉Aniki桃園壽星、萊爾富特大第2杯10元、全家Let's Café第二杯8折；雙來源一致，皆有到期日，折扣／贈菜型不列預算前三）。22:02火鍋壽星到期日兩說（3/30 vs 3/31）且有來源稱2026官網未公告，列待查未入池。 2026-12-14 11:00獵集新增2筆（台北花園饗聚廚房壽星我最大、士林萬麗士林廚房當月壽星4人同行；雙來源一致，皆至12/31，資格限定已註明）。萬客什鍋6選1、涓豆腐會員生日韓式炸雞、季緣生日買一送一、勞瑞斯600元券、煙波台南食東西壽星因到期日不明列待查未入池。 2026-12-14 11:30獵集新增8筆（福勝亭日式2、夏慕尼宜蘭西式、涮之華高雄吃到飽、樂檸速食桃園市民卡2、燒肉眾嘉義壽星、金色三麥壽星；官方／品牌提供媒體／雙來源，皆有到期日）。先喝道／城市漢堡／紅茶幫／小仁泉僅彙整、Popeyes到期日未公布、涓豆腐到期日不明列待查未入池。 2026-12-14 12:00獵集新增1筆（台北遠東香格里拉壽星同桌當天8折／當月85折；雙來源一致，至12/30，資格限定已註明）。高雄承億賀鴨郎港點吃到飽加開假日、肉多多團體贈品因到期日不明／說法衝突列待查未入池；韓式／手搖／速食熱門檔期本輪查核皆已在池內。 2026-12-14 12:30獵集新增2筆（先喝道Uber Eats糯烏龍／花開茉綠茶買一送一12/16–20手搖、城市漢堡Uber Eats薯條／奶茶買一送一至12/20速食；好康情報誌刊官方圖文完整條件）。紅茶幫12月限定指定品項未明、台南大員皇冠元素餐廳安平區85折到期日不明列待查未入池。 2026-12-14 13:00獵集新增4筆（肯德基399分享桶送蛋撻12/15–1/4速食、7-ELEVEN愛分享買12送6至12/20咖啡、不可思議咖啡第2杯7折至1/5、台中福華覓舍鴨腿買一送一至12/30西式；媒體刊品牌提供完整條件／雙來源）。聚食釜野生巨虎蝦買一送一缺到期日、鴨覓週年慶12/17起待第二來源列待查未入池。 2026-12-14 13:30獵集新增0筆：韓式／手搖／速食／台式熱門檔期查核皆已在池內（肯德基紙包雞買一送一、肉多多8人訂位、台中福華江南村／豪吧、全家Fami!ce晚間29元等）；樂天小香港港味吃到飽688元+1成（至1/29）僅工商時報單一來源且未明示品牌提供、炒湘湘加98元甜品吃到飽缺到期日、OKmart OKmall莊園咖啡買10送10（至12/31）缺第二來源、健康幣超商兌換缺到期日，列待查未入池。 2026-12-14 14:00獵集新增1筆：OKmart OKmall指定咖啡買10送10（至12/31，ETtoday＋KiraKacha雙來源一致，上輪待查轉正）；全家小杯美式搭2顆茶葉蛋39元、萊爾富APP大杯美式買30送30缺到期日／完整條件，千葉越式主題、石二鍋菜盤升級券僅單一彙整來源，列待查未入池。韓式／手搖／速食／台式熱門檔期查核多已在池內。 2026-12-14 15:30獵集新增0筆：韓式（北村豆腐家／涓豆腐市民卡檔期）、手搖（手作功夫茶蕎香第2杯半價、發發買6送1、鮮茶道可可2杯109、丘森可可夜曲、翰林熊貓珍奶40元）、速食（漢堡王年終券、21熟客券、達美樂買大送大）、台式（椒頌、膳馨年菜）查核皆已在池內；茶六當月壽星9折僅單一彙整來源且到期日未明，列待查未入池。優惠獵集持續、未停。 2026-12-14 16:00獵集新增2筆（Grill Ukai西餐聖誕晚間套餐贈甜點派對、高雄洲際WA-RA聖誕雙人套餐，皆高雄、官方／品牌提供媒體，含服務費實付價已註明不列預算前三）。TEA TOP第一味聖誕倒數計畫僅今周刊單一彙整且每日品項未完整公布，列待查未入池；韓式／手搖／速食／台式熱門檔期查核皆已在池內。 2026-12-14 17:30獵集新增0筆：手搖雙12檔期（CoCo珍奶39元、清心福全台南金華開運袋、得正你訂滿額折、八曜金Gold杯、可不可Uber Eats買一送一、萬波草莓LINE券、發發買6送1、青山第二杯半價）、韓式Bonchon永和中正開幕買1送1、拿坡里月月慶、肉多多8人贈品查核皆已在池內；CoCo都可12/16奶茶三兄弟買一送一兩杯70元僅udn女子漾單一來源、TEA TOP聖誕倒數缺第二來源，列待查未入池。優惠獵集持續、未停。 2026-12-14 18:30獵集新增0筆：速食聖誕檔（麥當勞APP中薯買一送一至12/20、肯德基分享桶399送蛋撻、必勝客花圈比薩、摩斯歲末歡聚、漢堡王華堡日）、手搖（珍煮丹香蕉可可奶送復刻紅茶拿鐵、萬波草莓季LINE券）、台式（三商巧福119元、台中福華31週年）查核皆已在池內；SUMELLA黑糖雲頂系列12/16–22每杯現折10元僅食尚玩家單一來源、CoCo都可12/16奶茶三兄弟買一送一兩杯70元僅udn女子漾單一來源、TEA TOP聖誕倒數缺第二來源，列待查未入池。優惠獵集持續、未停。 2026-12-14 19:00獵集新增1筆（麥當勞APP中薯／薯餅／蛋捲冰淇淋買一送一至12/20速食，多來源一致）；SUMELLA、CoCo奶茶三兄弟、TEA TOP仍缺第二來源列待查未入池。優惠獵集持續、未停。 2026-12-14 19:30獵集新增1筆：名代宇奈とと台北旗艦店開幕鰻魚丼99元（12/18–20每日限20名）＋主餐贈189元兌換券至12/24，多來源一致，限量不列預算前三。享鴨平日套餐送280元料理僅食尚玩家單一來源列待查；SUMELLA／CoCo奶茶三兄弟／TEA TOP仍缺第二來源。韓式Bonchon、手搖發發買6送1／青山第2杯半價、速食與台式熱門檔期查核皆已在池內。優惠獵集持續、未停。 2026-12-15 09:00獵集新增6筆（Mr.WISH手搖2、聚食釜鍋物、Divino西式、台中福華覓舍西式、高雄萬豪皇饕西式；品牌提供媒體／官方／雙來源，皆有到期日）。CoCo奶茶三兄弟、可不可白玉紅豆第2杯6折僅單一媒體未明示品牌提供，列待查未入池。 2026-12-15 15:00獵集新增1筆（千葉火鍋越式主題吃到飽，雙來源，至12/31）；bb.q聖誕星夜餐僅單一彙整來源列待查。 2026-12-15 19:40獵集新增4筆（可不可手搖2、SUMELLA手搖1、UG TEA手搖1），池480→484。 2026-12-16 11:10獵集新增1筆（萊爾富限時殺5日農心安城湯麵/辛炒麵買1送1至12/20韓式，ETtoday業者提供圖+上報雙來源），池490→491。 2026-12-16 11:40獵集新增1筆（漢堡王雞食行樂10塊雞塊套餐159元至2027/1/25速食，三立圖／漢堡王提供完整條件），池491→492。 2026-12-16 13:40獵集新增2筆（茶湯會手搖2：草莓第二杯75折至2027/1/3、平日雞蛋糕搭配折10元至2027/1/15，自由品牌提供完整條件），池494→496；肯德基炸翻星期三3筆券效期更正至12/18。 2026-12-16 15:40獵集新增2筆（全家Fami!ce霜淇淋2支55元至12/22、萊爾富台茶18／黃金蕎麥歐蕾任2杯80元至2027/1/5），池509→511。 2026-12-16 16:10獵集新增2筆（7-ELEVEN超值五六日韓式泡麵至12/20、CAMA新會員入會禮至12/31），池511→513。 2026-12-16 16:40獵集新增3筆（Mr.WISH UberEats買一送一至12/20、聖誕紅綠配雙杯75折12/22–25、跨年買一送一12/30–1/1），池513→516。 2026-12-16 17:10獵集新增2筆（湊湊早鳥訂位9折至12/19預訂、呷哺鍋物點餐贈企鵝丸至12/31），池516→518。 2026-12-16 17:40獵集新增1筆（麥當勞街口支付週四五滿200回饋至12/31，速食，雙來源完整條件），池518→519。 2026-12-16 18:10獵集新增0筆（必勝客花圈、摩斯歲末、肯德基分享桶、王品4品牌、漢堡王巧克力派、大苑子抽草莓、珍煮丹香蕉可可逐筆對池皆已入池），池維持519。 2026-12-16 18:40獵集新增0筆（本村炸雞永和、拿坡里月月慶、麥當勞APP券、漢堡王雞食行樂、三商炸雞、德克士、福華逐筆對池皆已入池），池維持519。 2026-12-16 19:10獵集新增3筆（星巴克第2杯半價至12/17、春三朝午姓名送牛排至2027/1/12台中、老井和牛包飯5折加購至12/31台中），池519→522。 2026-12-17 08:10獵集新增1筆（達美樂Keychron披薩指鍵陀螺套餐949元起至2027/1/11，速食），池524→525。 2026-12-17 08:40獵集新增1筆（和逸飯店高雄中山館Cozzi THE Roof聖誕爐烤半雞獨享餐899元起12/21–12/27，西式，經濟日報飯店提供完整條件），池525→526。 2026-12-17 09:10獵集新增5筆（和牛涮立鍋卡至2027/1/31鍋物、高雄福華HOVII聖誕蛋糕DIY 12/25下午茶、Smile One跨年場12/31鍋物、Ukai懷石／鐵板燒聖誕套餐贈甜點派對12/24–27日式），池526→531。 2026-12-17 09:40獵集新增5筆（高雄洲際WA-RA大晦日/金色時刻跨年、SEEDS跨年自助、湛露冬季套餐官方原文；再睡5分鐘靜岡濃抹茶雙杯折20手搖飲），池531→536。 2026-12-17 10:40獵集新增1筆（五桐號冬季草莓系列3款99元至2027/3月底，手搖飲，NOWnews＋ETtoday雙來源），池537→538；麻古拾捌啡凡買兩款送Cu Cu杯、CAFE!N威利聯名滿299送透卡皆缺到期日（送完為止），列待查未入池。韓式Bonchon永和、拿坡里月月慶、摩斯歲末、肯德基分享桶查核皆已在池內。 2026-12-17 11:10獵集新增3筆（和逸高雄／台南尾牙春酒、藏壽司松葉蟹禮盒早鳥），池538→541。 2026-12-17 11:40獵集新增1筆（福勝亭聖誕截圖雙人定食360元至12/27，日式，NOWnews引品牌FB＋PTT轉載品牌貼文雙來源），池541→542。 2026-12-17 12:10獵集新增2筆（全家年菜預購任選折扣至2027/2/10、雙月年菜組早鳥至12/31，台式，聯合品牌提供完整條件），池542→544。湊湊大巨蛋節慶套餐67折起缺套餐到期日，列待查未入池。 2026-12-17 12:40獵集新增2筆（老井聖誕甜點、老井紅包袋贈品，燒肉，食尚玩家品牌提供完整條件），池544→546。 2026-12-17 13:10獵集新增0筆（CoCo珍奶39元、老賴桃桃烏龍、茶湯會88折/草莓75折、大苑子抽草莓、肯德基分享桶/紙包雞、漢堡王雞食行樂/華堡日、三商炸雞、膳馨/台北福華年菜、名代宇奈とと開幕、星巴克金星買一送一、全家咖啡第2杯10元、肉多多8人贈禮、頂呱呱午茶、石二鍋寶可夢逐筆對池皆已入池），池維持546。 2026-12-17 13:40獵集新增2筆（這一鍋年菜、台北萬豪年菜早鳥），池546→548。 2026-12-17 14:10獵集新增3筆（薺元小館年菜早鳥9折至12/31、凱華樓年菜早鳥至2027/1/15、高雄萬豪京享蔬食年菜早鳥至2027/1/24，皆品牌提供／官方原文完整條件），池548→551。高雄晶綺盛宴年菜早鳥僅單一彙整來源，列待查未入池。 2026-12-17 14:40獵集新增5筆（高雄日航桃泉、漢來巨蛋／福園、鈺善閣高雄、福容桃園年菜早鳥，雙來源／業者提供完整條件，皆有到期日），池551→556。 2026-12-17 19:40獵集新增5筆（饗賓五品牌2027外帶年菜：饗食天堂、果然匯、真珠台式、開飯川、饗泰多，旺得富＋妞新聞雙來源），池600→605。龍來現代炒館年菜僅單一部落格來源，列待查未入池。 2026-12-18 08:10獵集新增8筆（MAGiC TOUCH台茂改裝開幕、雞湯大叔桃園4店蔬菜吧／遠百店開幕、石二鍋竹北莊敬贈白蝦、聚高雄台南贈魚下巴、夏慕尼宜蘭新月贈龍蝦券、八曜和茶內湖江南滿額贈、高雄洲際集點遊戲，官方原文／品牌提供完整條件），池605→613。 2026-12-18 09:10獵集新增6筆（本村炸雞永和韓式買1送1、聚竹北莊敬88折、和牛涮南港贈A5、西堤南港第二客5折、千葉火鍋打卡贈雪糕／黑卡贈10支，業者提供完整條件），池620→626。 2026-12-18 09:40獵集新增2筆（帕莎蒂娜高醫岡山店移址開幕全店88折、滿250贈迷你酒釀桂圓麵包，烘焙，高雄岡山，完整條件），池626→628。本家長壽村PRIME開幕8折僅單一彙整來源、泰滾mini崇德店開幕贈品缺到期日，列待查未入池。 2026-12-18 10:10獵集新增1筆（台中金典酒店金園中餐廳呷福飽港點吃到飽4人同行1人免費至2027/1/31，吃到飽，NOWnews品牌提供完整條件＋官網頁），池628→629。達美樂顧客感謝周適用分店不明、SKM豆腐村聖誕豆宴／Mrs.Fields餅乾自由配缺到期日、先喝道草莓雪乳2杯99僅單一彙整來源，列待查未入池。 2026-12-18 10:40獵集新增4筆（王品尾牙：莆田滿1200贈金絲麥片蝦／平日套餐9折、享鴨平日套餐9折、丰禾台式滿1500贈魚下巴，工商時報王品提供完整條件），池629→633。薄多義松露野菇燉飯買一送一僅單一彙整來源，列待查未入池。 2026-12-18 11:10獵集新增3筆（鉅星匯尾牙桌席8800起、85度C平安夜生甜甜圈買三送一、萊爾富特濃咖啡第二杯5元，工商時報業者提供完整條件），池633→636。藏壽司南科滿1200贈杯墊到期日不明，列待查未入池。 2026-12-18 11:40獵集新增3筆（麗緻坊年節早鳥滿額贈／會員9折、台北國賓國賓珍寶年菜早鳥9折、Buttermilk平安夜自助晚餐，中式／吃到飽，品牌提供完整條件），池636→639。紅茶幫12月指定飲品買一送一／買二送一缺指定品項明細，列待查未入池。 2026-12-18 12:10獵集新增3筆（菊花盛開壽星肉蛋糕、7-ELEVEN超值五六日飲品、全家特濃咖啡第二杯10元，NOWnews業者提供完整條件），池639→642。春囍打邊爐對生肖送蝦、湊湊節慶套餐67折到期日不明，列待查未入池。 2026-12-18 12:40獵集新增1筆（Ten Thousand Coffee每日買一送一至12/20，咖啡），池642→643。薄多義松露野菇燉飯外帶買一送一僅單一彙整、摩斯外送滿499免運年份未確認，列待查未入池。 2026-12-18 13:10獵集新增1筆（高雄福華江南春包廂8折，中式），池643→644。丼兵衛壽喜燒僅單一彙整、茶六壽星9折缺到期日、麻古拾捌啡凡贈杯缺到期日，列待查未入池。 2026-12-18 13:40獵集新增1筆（CoCo都可foodpanda手搖飲買一送一至12/30，雙來源），池644→645。先喝道UberEats到期日兩說（12/20 vs 12/29）僅彙整來源，列待查未入池。 2026-12-18 14:10獵集新增1筆（TWG Tea茶香馬卡龍買一送一，下午茶），池646筆。 2026-12-18 15:10獵集新增0筆（韓式／台式／手搖候選皆已入池：宇奈とと、涓豆腐年菜與紅白雙雞、星巴克金星與耶誕購物派對）；屋馬壽星優惠到期日依官方公告未明，列待查未入池。池維持646。 2026-12-18 16:10獵集新增1筆（21風味館聖誕烤雞分享組，雙來源確認，pricePerPerson=null）。 2026-12-18 16:40獵集新增0筆（速食／手搖／台式候選皆已入池：華堡日、三商炸雞、拿坡里月月慶、摩斯歲末、肯德基分享桶、必勝客花圈、CoCo/八曜/萬波/發發/青山）；摩斯外送滿499免運年份兩說（2025/2026）列待查未入池。池維持647。 2026-12-18 17:10獵集新增3筆（聚平日210分鐘、肉之間IG打卡送安格斯黑牛、熊一IG打卡升級九孔鮑魚吃到飽，雙來源／品牌圖片來源完整條件，pricePerPerson=null），池647→650。鮨灯一第二位半價、梵瓏滿1500抽獎僅單一彙整來源，列待查未入池。 2026-12-18 17:40獵集新增0筆（原燒多人套餐送20隻白蝦／酒精買一送一僅食尚玩家彙整、缺第二來源，列待查未入池；双十八木／一沐日／思茶／馬辣／青花驕／王品牛排候選皆已入池），池維持650。 2026-12-18 18:40獵集新增1筆（楊嘉明烘焙所×北回木瓜牛奶通化旗艦店食尚APP會員滿200送木瓜牛奶，下午茶，兌換至2027/1/20，pricePerPerson=null），池650→651。福勝亭定食買一送一彙整與池內聖誕截圖雙人組合360元疑同檔、條件不一致，列待查未入池。 2026-12-18 19:10獵集新增0筆（韓式/台式/速食/手搖候選皆已入池），池維持651。肯德基外送滿800送蛋撻禮盒僅單店社群貼文、缺品牌原文，列待查未入池。 2026-12-18 19:40獵集新增1筆（台北君悅外帶年菜年節禮盒早鳥88折至2027/1/18，中式，工商時報台北君悅提供完整條件，pricePerPerson=null），池651→652。Scrum Bricks體驗營缺場地地址列活動待查。 2026-12-19 08:10獵集新增6筆（MAGiC TOUCH台茂第二/三波5折日式、貓將華泰打卡贈飲今日到期/新會員加購贈券日式、川湯春天宜蘭縣民晚餐吃到飽、新板希爾頓青雅六人年菜台式，pricePerPerson=null），池652→658。達美樂/紅茶幫/薄多義待查延續；這一小鍋缺到期日、bb.q缺官方原文、雞湯大叔市民卡88折缺第二來源，列待查未入池。 2026-12-19 08:40獵集新增0筆（韓式／台式／速食／手搖候選皆已入池：本村炸雞、膳馨年菜、椒頌、老井、原燒、馬辣大蛤）；春囍打邊爐對生肖送肉盤／30隻蝦缺到期日、五鮮級社頭店開四鍋送A5和牛僅單一部落格缺品牌原文／第二來源，列待查未入池。池維持658。 2026-12-19 09:10獵集新增0筆（韓式／台式／速食／手搖候選皆已入池：本村炸雞、福勝亭聖誕截圖、王品強鍋季、漢堡王雞食行樂、德克士剝皮辣椒），池維持658。千葉火鍋冬至湯圓缺價格／優惠條件、金大尉民雄399吃到飽僅單一社群影片缺到期日與品牌原文，列待查未入池。 2026-12-19 09:40獵集新增0筆（韓式／台式／速食／手搖候選皆已入池：晨間廚房、茂昌草本茶、蔗一條豬、或者咖啡、新橋燒肉屋、福勝亭、CoCo珍奶39元），池維持658。食尚玩家紅茶老爹／天湧茶優惠券領取已截止（僅兌換至12/30）、新領取資格不明，列待查未入池。 2026-12-19 10:10獵集新增0筆（韓式／手搖／台式候選未找到具明確到期日與完整條件之官方原文）；頂呱呱「聖誕歡聚餐」399元（12/21–25、全台街邊門市憑券）僅鏡週刊轉載三立、圖／業者提供，優惠券取得方式未載，列待查未入池。池維持658。 2026-12-19 10:40獵集新增0筆（韓式／台式／速食／手搖候選皆已入池：本村炸雞、拿坡里、漢堡王華堡日、德克士、摩斯歲末歡聚、原燒聖誕打卡、阪前、得正、八曜、清心福全），池維持658。春三朝午姓名同音送牛排僅單一彙整、缺品牌原文／第二來源，列待查未入池。 2026-12-19 11:10獵集新增0筆（速食／韓式／手搖候選皆已入池：肯德基分享桶、必勝客花圈比薩、達美樂買大送大、三商炸雞、本村炸雞、繼光香香雞聯名、CoCo、青山、發發、萬波），池維持658。涓豆腐生日會員送韓式炸雞僅單一彙整、缺到期日與品牌原文，列待查未入池。 2026-12-19 11:40獵集新增0筆（韓式／台式／速食／手搖候選皆已入池：本村炸雞、清原紅豆白玉湯85折、老賴桃桃烏龍、茂昌仙草琥珀紅、全家5天5好康），池維持658。薄多義松露野菇燉飯買一送一至12/29僅好康情報誌單一彙整、缺品牌原文／第二來源，列待查未入池。 2026-12-19 12:10獵集新增0筆（本村永和、拿坡里、双十八木、福勝亭聖誕、台中福華、肉多多/狂一鍋8人贈皆已入池），池維持658。先喝道外送指定飲品買一送一僅單一彙整、缺品牌原文/第二來源，列待查未入池；薄多義松露野菇仍僅單一彙整延續待查。 2026-12-19 12:40獵集新增0筆（漢堡王華堡日/雞食行樂、德克士剝皮辣椒、肯德基分享桶、涓豆腐/帕泰家年菜與紅白雙雞、可不可/青山/丘森手搖、食尚晨間/清原/老賴/茂昌皆已入池），池維持658，待查維持99筆。 2026-12-19 13:10獵集新增0筆（茶湯會/大苑子/萬波/發發/達美樂/三商炸雞/摩斯候選皆已入池），池維持658，待查100筆（+1麻古Cu Cu杯缺到期日/第二來源）。 2026-12-19 13:40獵集新增0筆（韓式/台式/速食/手搖候選皆已入池：三商巧福汕頭牛肉麵159元、双十八木、萊爾富卡布奇諾買一送一、一沐日虎航、Mr.WISH紅綠配/跨年、可不可白玉紅豆第2杯6折），池維持658，待查維持100筆（紅茶幫12月限定僅單一彙整引FB、指定飲品明細未載，待查延續不重複計）。 2026-12-19 14:10獵集新增1筆（必勝客聖誕花圈嫩雞芝心比薩單點5折429元至12/28，NOWnews業者提供＋自由品牌提供雙來源，pricePerPerson=null），池658→659，待查維持100筆。 2026-12-19 14:40獵集新增1筆（老先覺／潮味決／麵匡匡三品牌聯合週年慶滿額贈百元抵用券，工商時報集團提供＋中華日報雙來源，pricePerPerson=null），池659→660，待查維持100筆。 2026-12-19 15:10獵集新增0筆（韓式/台式/速食/手搖候選皆已入池），池維持660，待查維持100筆。 2026-12-19 15:40獵集新增2筆（功夫茶草莓系列折10元至2027/1/31、莓莓冰茶買一送一至2027/1/1，品牌提供，pricePerPerson=null），池660→662，待查維持100筆。 2026-12-19 16:10獵集新增1筆（美威鮭魚OCARD會員任一主餐贈焦糖豆乳布蕾至2027/1/1，品牌提供，pricePerPerson=null），池662→663，待查101筆。 2026-12-19 17:10獵集新增0筆（韓式/台式/速食/手搖候選皆已入池），池維持663，待查102筆（+先喝道Uber Eats買一送一到期日衝突12/20 vs 12/29待品牌原文確認）。 2026-12-19 17:40獵集新增0筆（韓式/台式/速食/手搖候選皆已入池），池維持663，待查103筆（+TEA TOP第一味聖誕倒數每日優惠至12/24僅單一彙整、每日品項明細未載，缺品牌原文/第二來源）。 2026-12-19 18:40獵集新增1筆（頂呱呱聖誕歡聚9塊炸雞桶399元12/21–25送85折券，品牌業者提供＋中時雙來源，pricePerPerson=null），池663→664，待查105筆（+達克炸雞板橋湳雅499元炸雞吃到飽90分鐘僅寫12月限定、確切到期日未載，缺到期日未入池）。 2026-12-19 19:10獵集新增0筆（韓式/台式/速食/手搖候選皆已入池：椒頌台菜、春三朝午、涓豆腐年菜/紅白雙雞、UG紅心朱槿、蔗一條豬、或者咖啡），池維持664，待查106筆（+德州鮮切牛排12/31肋眼買一送一僅食尚玩家單一來源、示意圖來源開展集團未明示品牌提供完整條件，缺品牌原文/第二來源未入池）。 2026-12-19 19:40獵集新增0筆（漢堡王華堡日/雞食行樂、肯德基分享桶、德克士剝皮辣椒、青花驕驕奢派對、湊湊早鳥、Mr.WISH、可不可皆已入池），池維持664，待查106筆。 2026-12-20 08:10獵集新增0筆（速食／韓式／手搖候選皆已入池：麥當勞APP買一送一、肯德基分享桶、必勝客花圈、摩斯、達美樂、漢堡王、CoCo珍奶39元、名代宇奈とと、享鴨），池維持664，未過期583（12/19到期11筆自然排除），待查維持106筆。 2026-12-20 08:40獵集新增0筆（速食/韓式/手搖候選皆已入池：肯德基分享桶、必勝客花圈、摩斯聖誕雙人餐359元代碼122523、達美樂買大送大、漢堡王、涓豆腐年菜/紅白雙雞、茶湯會兩杯88折、八曜內湖江南買一送一），池維持664，未過期583，待查維持106筆。 2026-12-20 09:10獵集新增0筆（速食/韓式/台式/手搖候選皆已入池：漢堡王雞食行樂、麥當勞明太子鮭魚、德克士剝皮辣椒、涓豆腐年菜/紅白雙雞、台北福華/膳馨年菜、八曜內湖、茶湯會），池維持664，未過期583，待查107筆（+春囍打邊爐生肖對對碰：高雄文濱/台南店滿2000打卡送肉盤或魷魚，12月彙整未載到期日、舊報導載至11/30，缺品牌原文確認檔期未入池）。 2026-12-20 09:40獵集新增1筆（二月牌沙茶爐食尚玩家會員券：新莊中華店消費新年雙人套餐2,688元贈海鮮盤，12/21–2027/1/10領券、兌換至2027/1/25，品牌合作完整條件，cuisine=鍋物，pricePerPerson=null），池664→665，未過期584，待查維持107筆（速食/韓式/台式/手搖候選皆已入池）。 2026-12-20 10:10獵集新增0筆（阪前鐵板燒、原燒打卡、享鴨平日套餐、名代宇奈とと、楊嘉明/晨間廚房/清原/老賴/茂昌/蔗一條豬/或者咖啡皆已入池），池維持665，未過期584，待查維持107筆。 2026-12-20 10:40獵集新增0筆（福勝亭聖誕雙人定食、肉之間打卡、馬辣XXL大蛤、Mr.WISH買一送一、萬波草莓折10、CoCo珍奶39、得正你訂皆已入池），池維持665，未過期584，待查維持107筆。 2026-12-20 11:10獵集新增0筆（德克士剝皮辣椒、三商炸雞、漢堡王雞食行樂、達美樂買大送大、摩斯歲末歡聚皆已入池），池維持665，未過期584，待查維持107筆。 2026-12-20 11:40獵集新增0筆（速食/韓式/台式/手搖候選皆已入池：麥當勞APP、三商炸雞、八曜金Gold杯、清心福全開運袋、涓豆腐年菜/紅白雙雞），池維持665，未過期584，待查維持107筆。 2026-12-20 12:40獵集新增0筆（速食/韓式/台式/手搖候選皆已入池；八曜台中龍井東海12/20買一送一與高雄苓雅文橫12/21–23開幕優惠僅NOWnews單一來源、未明示品牌提供，缺品牌原文/第二來源未入池），池維持665，未過期584，待查維持108筆。 2026-12-20 13:10獵集新增0筆（21風味館聖誕烤雞/熟客券、拿坡里月月慶、本村永和中正、肉多多/狂一鍋、食尚週末13大皆已入池；八曜內湖江南/龍井東海12/20與高雄苓雅文橫12/21–23僅NOWnews單一來源、未明示品牌提供，缺品牌原文/第二來源未入池），池維持665，未過期584，待查維持108筆。 2026-12-20 13:40獵集新增1筆（CoCo都可12/23百香雙響炮買一送一），池665→666，未過期585，待查維持108筆。 2026-12-20 14:10獵集新增0筆（速食/手搖候選皆已入池；薄多義松露野菇燉飯買一送一僅彙整站、缺品牌原文/第二來源列待查），池維持666，未過期585，待查108→109筆。 2026-12-20 14:40獵集新增0筆（肯德基分享桶/達美樂/摩斯/漢堡王/必勝客候選皆已入池），池維持666，未過期585，待查維持109筆。 2026-12-20 15:40獵集新增0筆（頂呱呱/茶湯會/CoCo線上85元/再睡5分鐘/青山候選皆已入池；八曜三店僅NOWnews單一來源缺品牌原文/第二來源），池維持666，未過期585，待查維持109筆。 2026-12-20 16:10獵集新增0筆（CoCo/Mr.WISH/可不可/再睡5分鐘/高雄福華候選皆已入池；八曜龍井東海與高雄苓雅文橫僅NOWnews單一來源缺品牌原文/第二來源），池維持666，未過期585，待查維持109筆。 2026-12-20 16:40獵集新增0筆（速食/韓式/台式/手搖候選皆已入池：肯德基分享桶、達美樂、漢堡王雞食行樂、摩斯、涓豆腐年菜/紅白雙雞、CoCo/可不可/青山/丘森；八曜龍井東海與高雄苓雅文橫僅NOWnews單一來源缺品牌原文/第二來源），池維持666，未過期585，待查維持109筆。 2026-12-20 17:10獵集新增0筆（八曜龍井東海與高雄苓雅文橫僅NOWnews單一來源缺品牌原文/第二來源；星巴克/萊爾富/全家/7-ELEVEN/湊湊候選皆已入池），池維持666，未過期585，待查維持109筆。 2026-12-20 17:40獵集新增0筆（速食/韓式/台式/手搖候選皆已入池：華堡日、雞食行樂、肯德基分享桶、必勝客花圈、摩斯歲末歡聚、達美樂買大送大、明太子鮭魚、德克士剝皮辣椒；八曜龍井東海與高雄苓雅文橫僅NOWnews單一來源缺品牌原文/第二來源），池維持666，未過期585，待查維持109筆。 2026-12-20 18:10獵集新增0筆（名代宇奈とと鰻魚丼99元/阪前姓名75折/原燒打卡送海陸/享鴨平日送料理/21熟客券/萬波草莓折10元候選皆已入池），池維持666，未過期585，待查維持109筆。 2026-12-20 18:40獵集新增0筆（食尚12月優惠22家/八曜三店候選皆已入池或待查已計；八曜龍井東海與高雄苓雅文橫僅NOWnews單一來源缺品牌原文/第二來源），池維持666，未過期585，待查維持109筆。 2026-12-20 19:10獵集新增0筆（速食/韓式/台式/手搖候選皆已入池：肯德基分享桶、達美樂買大送大、必勝客花圈、摩斯歲末歡聚、漢堡王雞食行樂、食尚12月優惠22家；八曜龍井東海與高雄苓雅文橫僅NOWnews單一來源缺品牌原文/第二來源），池維持666，未過期585，待查維持109筆。 2026-12-20 19:40獵集新增0筆（TEA TOP第一味聖誕倒數僅今周刊媒體整理、缺品牌原文與逐日完整條件；薄多義松露野菇燉飯買一送一僅好康情報誌彙整、缺品牌原文/第二來源，兩筆列待查；福勝亭聖誕截圖等候選皆已入池），池維持666，未過期585，待查109→111筆。 2026-12-21 08:10獵集新增0筆（食尚12月22家、速食年末、CoCo/再睡5分鐘候選皆已入池；八曜高雄苓雅文橫12/21-22滿百送袋、12/23買一送一仍僅NOWnews單一來源缺品牌原文/第二來源，待查已計；双十八木黑糖粉粿花梨紅系列買一送一12/21-31僅優惠券彙整站、缺品牌原文/第二來源，列待查），池維持666，未過期（>=2026-12-21）544，待查111→112筆。 2026-12-21 08:40獵集新增1筆（台北萬豪Mark's Teppanyaki三國和牛宴午間套餐買一送一至2027/1/31，工商時報圖／台北萬豪酒店提供、完整條件，來源標準第2腿），池666→667，未過期（>=2026-12-21）545，待查112→113筆（+1薄多義松露野菇燉飯外帶買一送一至12/29僅優惠彙整站、缺品牌原文/第二來源與價格）。 2026-12-21 09:10獵集新增1筆（星巴克指定大杯可可碎片星冰樂送比利時巧克力棉花糖餅乾至12/28，NOWnews＋緯來雙來源引官網，來源標準第3腿），池667→668，未過期（>=2026-12-21）546，待查維持113筆（八曜高雄苓雅文橫12/23買一送一仍僅NOWnews單一來源、缺品牌原文/第二來源，已計待查）。 2026-12-21 09:40獵集新增1筆（三商炸雞8塊滋汁腿排塊桶179元、喇嘴無骨雞塊69元至12/23，聯合新聞網圖／三商餐飲提供完整條件，來源標準第2腿），池668→669，未過期（>=2026-12-21）547，待查維持113筆（八曜高雄苓雅文橫12/23買一送一仍僅NOWnews單一來源、缺品牌原文/第二來源，已計待查）。 2026-12-21 10:40獵集新增1筆（星巴克OPENPOINT 115點兌換大杯蛋白雲朵美式至12/28，食尚玩家+省錢PM雙來源引官方公告，來源標準第3腿，點數型不列預算前三），池670→671，未過期（>=2026-12-21）549，待查維持114筆（八曜高雄苓雅文橫12/23買一送一仍僅NOWnews單一來源、缺品牌原文/第二來源，已計待查）。 2026-12-21 11:40獵集新增2筆（石二鍋冬至12/22–23內用套餐送5顆芝麻小湯圓，NOWnews＋工商時報圖／王品集團提供雙來源；肉多多嘉義仁愛店12/26試營運個人套餐買一送一限量70組，NOWnews圖／肉多多提供，贈送套餐10%服務費及湯底另付不列預算前三），池672→674，未過期（>=2026-12-21）552，待查維持114筆（八曜高雄苓雅文橫12/23買一送一仍僅NOWnews單一來源、缺品牌原文/第二來源，已計待查）。 2026-12-21 12:40獵集新增0筆、修正1筆（先喝道Uber Eats糯烏龍/花開茉綠茶買一送一到期12/20→12/29，WalkerLand圖片提供各家業者+好康情報誌+Calling三來源，來源標準第2、3腿），池維持674，未過期（>=2026-12-21）553，待查維持115筆（八曜高雄苓雅文橫12/23買一送一仍僅NOWnews單一來源、缺品牌原文/第二來源，已計待查）。 2026-12-21 14:10獵集新增0筆（21風味館熟客券、福勝亭聖誕截圖、星巴克/CoCo等候選皆已入池；八曜高雄苓雅文橫12/23買一送一仍僅NOWnews單一來源、缺品牌原文/第二來源，已計待查），池維持674，未過期（>=2026-12-21）553，待查維持115筆。 2026-12-21 15:40獵集新增0筆（CoCo每週一二咖啡買一送一、達美樂/漢堡王/得正/鮮茶道/丘森/特好喝/21風味館等候選皆已入池；八曜高雄苓雅文橫12/23買一送一仍僅NOWnews單一來源、缺品牌原文/第二來源，已計待查），池維持675，未過期（>=2026-12-21）554，待查維持115筆。 2026-12-21 16:10獵集新增1筆（7-ELEVEN冬至桂冠/健司湯圓買2送1至12/22，聯合新聞網圖/7-ELEVEN提供+食尚玩家雙來源，台式），池675→676，未過期（>=2026-12-21）555，待查維持115筆（八曜高雄苓雅文橫12/23買一送一仍僅NOWnews單一來源、缺品牌原文/第二來源）。 2026-12-21 16:40獵集新增1筆（萊爾富全系列湯圓2件8折3件75折至12/23，ETtoday圖/業者提供+WalkerLand圖片提供萊爾富+食尚玩家，台式），池676→677，未過期（>=2026-12-21）556，待查維持115筆（八曜高雄苓雅文橫12/23買一送一仍僅NOWnews單一來源、缺品牌原文/第二來源）。 2026-12-21 17:10獵集新增1筆（OKmart桂冠經典湯圓任2件8折至12/22，ETtoday圖/業者提供+聯合新聞網圖/OKmart提供，台式），池677→678，未過期（>=2026-12-21）557，待查維持115筆（八曜高雄苓雅文橫12/23買一送一仍僅NOWnews單一來源、缺品牌原文/第二來源）。 2026-12-21 18:10獵集新增1筆（全家桂冠湯圓系列任選第2件5折至12/22，ETtoday圖/業者提供+NOWnews圖/全家提供，台式），池679→680，未過期（>=2026-12-21）559，待查維持115筆（八曜高雄苓雅文橫12/23買一送一仍僅NOWnews單一來源、缺品牌原文/第二來源）。 2026-12-21 19:10獵集新增1筆（愛買冬至桂冠經典湯圓任選2盒92元至12/22，經濟日報圖／愛買量販提供+ETtoday+食尚玩家多來源，台式），池681→682，未過期（>=2026-12-21）561，待查維持115筆（八曜高雄苓雅文橫12/23買一送一仍僅NOWnews單一來源、缺品牌原文/第二來源）。 2026-12-21 19:40獵集新增1筆（萬家福冬至湯圓桂冠經典49元/義美42元/新口味2件118元至12/22，經濟日報+民報+上報+NOWnews多來源，台式），池682→683，未過期（>=2026-12-21）562，待查115→116筆（+1聖德科斯台灣好漁湯圓任2件9折至2027/1/5僅民報單一來源、缺品牌原文/第二來源；八曜高雄苓雅文橫仍僅NOWnews單一來源）。 2026-12-22 08:40獵集新增2筆（星巴克耶誕快樂分享日12/22大杯以上買一送一，三立翻攝官網+桃園電子報圖/星巴克提供，咖啡；壽司郎中和威力/新莊中平雙店生鮭魚2+1貫60元至12/30，壹蘋業者提供+ETtoday圖/壽司郎提供，日式），池684→686，未過期（>=2026-12-22）561，待查維持117筆（先喝道英式水果茶、八曜高雄苓雅文橫、聖德科斯台灣好漁湯圓仍缺品牌原文/第二來源）。 2026-12-22 09:10獵集新增1筆（漢堡王BBQ犇牛堡3層套餐204元、5層253元至2027/2/15，食尚玩家+中華日報雙來源，速食），池686→687，未過期（>=2026-12-22）562，待查維持117筆（薄多義松露野菇燉飯、先喝道英式水果茶、八曜高雄苓雅文橫、聖德科斯仍缺品牌原文/第二來源，已計待查不重複計）。 2026-12-22 09:40獵集新增2筆（7-ELEVEN CITY冬至日6杯組合至12/24，民視+民報+聯合多來源，咖啡；OKmart極淬好咖日12/23大杯極淬莊園美式/拿鐵買2送2，中時圖/OKmart提供+民視雙來源，咖啡），池687→689，未過期（>=2026-12-22）564，待查維持117筆（先喝道英式水果茶、八曜高雄苓雅文橫、聖德科斯台灣好漁湯圓、薄多義松露野菇仍缺品牌原文/第二來源）。 2026-12-22 10:10獵集新增1筆（萊爾富Hi Café大杯卡布奇諾買1送1至2027/1/5，ETtoday圖/業者提供+NOWnews雙來源，咖啡），池689→690，未過期（>=2026-12-22）565，待查維持117筆（先喝道英式水果茶、八曜高雄苓雅文橫、聖德科斯台灣好漁湯圓、薄多義松露野菇仍缺品牌原文/第二來源）。 2026-12-22 11:10獵集新增1筆（双十八木L杯黑糖粉粿花梨紅茶／拿鐵買一送一至12/31，台灣優惠券大全圖文來源双十八木+好康情報誌雙來源，手搖飲），池691→692，未過期（>=2026-12-22）567，待查維持118筆（養鍋生日主鍋66折到期日不明；先喝道、八曜高雄苓雅文橫、聖德科斯、薄多義仍缺品牌原文/第二來源）。 2026-12-22 11:40獵集新增1筆（湊湊火鍋台北大巨蛋店節慶套餐67折起雙人2,999元起至2027/1/3，WalkerLand圖片提供湊湊火鍋，鍋物），池692→693，未過期（>=2026-12-22）568，待查維持118筆（養鍋到期日不明；先喝道、八曜高雄苓雅文橫、聖德科斯、薄多義仍缺品牌原文/第二來源）。 2026-12-22 12:10獵集新增1筆（迷客夏聖誕1+1太妃伯爵布朗拿鐵(L)+指定醇濃鮮奶茶(M)組合價99元12/23–12/25，官方原文，手搖飲），池693→694，未過期（>=2026-12-22）569，待查118→119筆（+1大苑子刺波輕檸大杯2杯119元12/23–12/25僅聯合新聞網單一來源、未見品牌提供標示，缺品牌原文/第二來源；養鍋到期日不明；先喝道、八曜高雄苓雅文橫、聖德科斯、薄多義仍缺品牌原文/第二來源）。 2026-12-22 12:40獵集新增1筆（美廉社APP隨買隨取聖誕跨年慶買2送3：喬名精品迦納可可5杯110元、沖繩黑糖奶茶5杯100元至2027/1/1，聯合圖/美廉社提供，咖啡），池694→695，未過期（>=2026-12-22）570，待查119→120筆（+1五桐號Uber Eats老鹽梅子/鐵觀音奶茶買一送一至12/29僅NOWnews單一來源、未見品牌提供標示，缺品牌原文/第二來源；大苑子、養鍋到期日不明；先喝道、八曜高雄苓雅文橫、聖德科斯、薄多義仍缺品牌原文/第二來源）。 2026-12-22 14:40獵集新增1筆（大苑子聖誕歡聚刺波輕檸大杯2杯119元12/23–12/25，自由電子報品牌提供＋聯合新聞網雙來源，手搖飲，待查轉可上線），池697→698，未過期（>=2026-12-22）573，待查121→120筆（大苑子已解決；五桐號、先喝道、八曜高雄苓雅文橫、聖德科斯、薄多義缺品牌原文/第二來源，養鍋與SUBWAY高師大到期日不明）。 2026-12-22 15:10獵集新增0筆（本輪查可不可白玉紅豆、頂呱呱9塊桶、85度C平安夜、福勝亭雙人360、石二鍋湯圓、摩斯紅心芭樂皆已在池），池698，未過期（>=2026-12-22）573，待查維持120筆（五桐號、先喝道、八曜高雄苓雅文橫、聖德科斯、薄多義缺品牌原文/第二來源，養鍋與SUBWAY高師大到期日不明）。 2026-12-22 15:40獵集新增0筆（本輪查必勝客聖誕花圈、Divino雙人85折、功夫茶莓莓冰茶買一送一、三商炸雞、名代宇奈とと、原燒、CoCo皆已在池），池698，未過期（>=2026-12-22）573，待查維持120筆（五桐號、先喝道、八曜高雄苓雅文橫、聖德科斯、薄多義缺品牌原文/第二來源，養鍋與SUBWAY高師大到期日不明）。 2026-12-22 16:10獵集新增0筆（本輪查麥當勞聖誕券、肯德基399、達美樂590、大苑子柳丁綠、漢堡王BBQ犇牛堡皆已在池；路易莎黑卡11點前咖啡第2杯5折到期日僅載至2027年2月、確切日期不明，列待查不入池），池698，未過期（>=2026-12-22）573，待查120→121筆（五桐號、先喝道、八曜高雄苓雅文橫、聖德科斯、薄多義缺品牌原文/第二來源，養鍋、SUBWAY高師大、路易莎到期日不明）。 2026-12-22 16:40獵集新增0筆（本輪查漢堡王巧克力派、摩斯耶誕雙人餐359、迷客夏聖誕1+1、星巴克耶誕分享日、CoCo百香雙響炮皆已在池），池698，未過期（>=2026-12-22）573，待查維持121筆（五桐號、先喝道、八曜高雄苓雅文橫、聖德科斯、薄多義缺品牌原文/第二來源，養鍋、SUBWAY高師大、路易莎到期日不明）。 2026-12-22 17:40獵集新增0筆（本輪查萊爾富卡布奇諾買一送一、85度C平安夜第二杯30元、再睡5分鐘濃抹茶、功夫茶莓莓、星巴克耶誕分享日、老井和牛5折、青花驕驕奢派對、和逸高雄爐烤半雞皆已在池），池698，未過期（>=2026-12-22）573，待查維持121筆（五桐號、先喝道、八曜高雄苓雅文橫、聖德科斯、薄多義缺品牌原文/第二來源，養鍋、SUBWAY高師大、路易莎到期日不明）。 2026-12-22 18:10獵集新增1筆（萊爾富玉米濃湯單杯29元、2杯55元至2027/1/5，蕃新聞圖/萊爾富提供+WalkerLand+中華日報多來源，下午茶；櫻桃牛奶果昔69元已含既有果C果昔均一價不重複），池698→699，未過期（>=2026-12-22）574，待查維持121筆（五桐號、先喝道、八曜高雄苓雅文橫、聖德科斯、薄多義缺品牌原文/第二來源，養鍋、SUBWAY高師大、路易莎到期日不明）。 2026-12-22 18:40獵集新增2筆（鉑麗安美墨聖誕、朵頤歲末雙人），池701，未過期（>=2026-12-22）576，待查維持121筆（五桐號、先喝道、八曜高雄苓雅文橫、聖德科斯、薄多義缺品牌原文/第二來源，養鍋、SUBWAY高師大、路易莎到期日不明；君悅彩日本料理冬季旬味僅NOWnews單一來源列候選觀察）。 2026-12-22 19:10獵集新增0筆（麥當勞APP聖誕券、必勝客花圈、台北萬豪三國和牛宴、香鷄城一個人的聖誕大餐、CoCo/功夫茶/大苑子/迷客夏手搖候選皆已在池；SUBWAY高師大僅公告期間至2027/1/31、優惠到期日仍未明示，待查延續），池701，未過期（>=2026-12-22）576，待查121→122筆（+1台北美福晴山日本料理冬季套餐雪藏珍味每位4,980元+10%工商時報圖/台北美福提供、到期日未載，缺到期日未入池；五桐號、先喝道、八曜高雄苓雅文橫、聖德科斯、薄多義缺品牌原文/第二來源，養鍋、SUBWAY高師大、路易莎到期日不明）。 2026-12-22 19:40獵集新增1筆（先喝道英式水果茶12/23買一送一，WalkerLand＋好康情報誌雙來源，原待查解決，手搖飲），池701→702，未過期（>=2026-12-22）577，待查維持122筆（-1先喝道解決、+1紅茶幫12月限定指定飲品買一送一/買二送一至12/31僅台灣優惠券大全聚合來源、指定品項明細未明，缺品牌原文/第二來源；五桐號、八曜高雄苓雅文橫、聖德科斯、薄多義缺品牌原文/第二來源，養鍋、SUBWAY高師大、路易莎、台北美福晴山到期日不明）。 2026-12-23 08:10獵集新增1筆（高雄洲際WA-RA冬の割烹每人2,880元+10%週四至週六晚餐至2027/2/28，官方公告＋誌新聞雙來源，日式），池702→703，未過期（>=2026-12-23）550，待查122→124筆（+1 HAWKER熱帶聖誕套餐僅媒體且官方頁未載、+1 SEEDS城市共桌四人同行一人免費到期日不明；五桐號、八曜高雄苓雅文橫、聖德科斯、薄多義缺品牌原文/第二來源，養鍋、SUBWAY高師大、路易莎、台北美福晴山到期日不明；本輪查肉多多嘉義、可不可白玉紅豆、丘森第二杯半價、洲際SEEDS/WA-RA聖誕皆已在池）。 2026-12-23 08:40獵集新增1筆（台北老爺Le Café寶島新台味雙人同行下午茶平日雙人1,888元含稅服至2027/3/31，媒體明示品牌提供＋雙來源，台式），池703→704，未過期（>=2026-12-23）551，待查124→125筆（+1石二鍋台酒飄香麻油鍋內用加價59元缺到期日；五桐號、八曜高雄苓雅文橫、聖德科斯、薄多義缺品牌原文/第二來源，養鍋、SUBWAY高師大、路易莎、台北美福晴山到期日不明；本輪查功夫茶莓莓、CoCo百香雙響炮、迷客夏太妃伯爵、85度C平安夜、可不可白玉紅豆、21風味館、三商巧福汕頭牛肉麵、涓豆腐年菜/紅白雙雞皆已在池）。 2026-12-23 09:10獵集新增1筆（點點心Signature台中新光店開幕12/25–12/27會員單筆滿1,000元贈200元優惠券，聯合圖／點點心提供＋工商／三立多來源，中式），池704→705，未過期（>=2026-12-23）552，待查維持125筆（五桐號、八曜高雄苓雅文橫、聖德科斯、薄多義缺品牌原文／第二來源，養鍋、SUBWAY高師大、路易莎、台北美福晴山、石二鍋台酒麻油鍋到期日不明；本輪查漢堡王年終券、石二鍋湯圓、85度C、三商炸雞、頂呱呱、福勝亭、晨間廚房、清原、老賴茶棧、大股熟成皆已在池）。 2026-12-23 09:40獵集新增1筆（必勝客聖誕超級大餐1,588元PK APP獨家至12/28，三立圖／必勝客提供＋食尚玩家／TVBS多來源，速食），池705→706，未過期（>=2026-12-23）553，待查維持125筆（五桐號、八曜高雄苓雅文橫、聖德科斯、薄多義缺品牌原文／第二來源，養鍋、SUBWAY高師大、路易莎、台北美福晴山、石二鍋台酒麻油鍋到期日不明；本輪查CoCo百香雙響炮、功夫茶莓莓、迷客夏太妃伯爵、大苑子刺波輕檸、麥當勞大薯、漢堡王雞食行樂、摩斯貝果、達美樂我樂我樂皆已在池）。 2026-12-23 10:10獵集新增1筆（石二鍋感謝魚豆腐送百頁魚豆腐兌換券至12/31，上報圖／石二鍋提供＋聯合／NOWnews多來源，鍋物），池706→707，未過期（>=2026-12-23）554，待查維持125筆（五桐號、八曜高雄苓雅文橫、聖德科斯、薄多義缺品牌原文／第二來源，養鍋、SUBWAY高師大、路易莎、台北美福晴山、石二鍋台酒麻油鍋到期日不明；本輪查CoCo百香雙響炮、功夫茶莓莓、迷客夏、大苑子、漢堡王雞食行樂、三商炸雞、肯德基分享桶、頂呱呱9塊桶、海底撈、肉多多8人贈、聚食釜歲末蟹逅皆已在池）。 2026-12-23 10:40獵集新增1筆（CoCo都可12月好友禮指定飲品任選2杯85元至12/31，聯合圖／CoCo都可提供＋NOWnews／工商／東森多來源，手搖飲），池707→708，未過期（>=2026-12-23）555，待查維持125筆（五桐號Uber Eats老鹽梅子／鐵觀音奶茶買一送一至12/29僅NOWnews單一來源、八曜高雄苓雅文橫、聖德科斯、薄多義缺品牌原文／第二來源，養鍋、SUBWAY高師大、路易莎、台北美福晴山、石二鍋台酒麻油鍋到期日不明；本輪查CoCo百香雙響炮／珍奶39元、功夫茶莓莓、迷客夏、大苑子、漢堡王、必勝客、石二鍋感謝魚豆腐皆已在池）。 2026-12-23 11:10獵集新增1筆（水灣餐廳碧潭店向65+致敬65歲以上平日65折至2027/2/3，聯合圖／水灣碧潭店提供＋自由／中華／ETtoday多來源，西式），池708→709，未過期（>=2026-12-23）556，待查維持125筆（五桐號Uber Eats買一送一僅NOWnews單一來源、八曜高雄苓雅文橫、聖德科斯、薄多義缺品牌原文／第二來源，養鍋、SUBWAY高師大、路易莎、台北美福晴山、石二鍋台酒麻油鍋到期日不明；ColdStone魔法奶油啤酒買一送一至12/23僅好康情報誌聚合來源列候選觀察、未入待查正式計數；本輪查必勝客花圈、達美樂、麥當勞、肯德基、頂呱呱、漢堡王、三商炸雞、摩斯貝果皆已在池）。 2026-12-23 12:10獵集新增1筆（炙肉高手四週年平日午餐蒙古烤肉吃到飽299元至2026年底，聯合圖／京川飲食集團提供完整條件，吃到飽，服務費未明示pricePerPerson=null），池710→711，未過期（>=2026-12-23）558，待查維持125筆（五桐號、八曜高雄苓雅文橫、聖德科斯、薄多義缺品牌原文／第二來源，養鍋、SUBWAY高師大、路易莎、台北美福晴山、石二鍋台酒麻油鍋到期日不明；本輪查炙敘牛排、涮之華、漢堡王年終券、可不可白玉紅豆、阪前、椒頌皆已在池）。 2026-12-23 12:40獵集新增1筆（客美多咖啡忠孝頂好店開幕咖啡券1,000元兌9杯、購買至12/25券無使用期限，三立圖／客美多提供，咖啡），池711→712，未過期（>=2026-12-23）559，待查維持125筆（五桐號、八曜高雄苓雅文橫、聖德科斯、薄多義缺品牌原文／第二來源，養鍋、SUBWAY高師大、路易莎、台北美福晴山、石二鍋台酒麻油鍋到期日不明；本輪查肉多多嘉義、晨間廚房、清原、茂昌、得正、21風味館、福勝亭、肯德基399、摩斯聖誕雙人、頂呱呱、青山、台北萬豪三國和牛、涓豆腐紅白雙雞皆已在池）。 2026-12-23 13:10獵集新增1筆（大茗本位製茶堂《帕比順順》聯名滿299元送紅包袋2027/1/1–1/31，三立圖／大茗提供，手搖飲），池712→713，未過期（>=2026-12-23）560，待查維持125筆（五桐號、八曜高雄苓雅文橫、聖德科斯、薄多義缺品牌原文／第二來源，養鍋、SUBWAY高師大、路易莎、台北美福晴山、石二鍋台酒麻油鍋到期日不明；本輪查必勝客聖誕花圈、達美樂樂無邊、漢堡王雞食行樂、三商炸雞、大苑子刺波、青山芭樂釋迦、85度C平安夜、麥當勞聖誕券皆已在池）。 2026-12-23 13:40獵集新增1筆（7-ELEVEN饗喫鍋火鍋BAR台南永康點套餐贈肉品至2027/1/19，聯合圖／7-ELEVEN提供，火鍋），池713→714，未過期（>=2026-12-23）561，待查維持125筆（五桐號、八曜高雄苓雅文橫、聖德科斯、薄多義缺品牌原文／第二來源，養鍋、SUBWAY高師大、路易莎、台北美福晴山、石二鍋台酒麻油鍋到期日不明；本輪查香鷄城聖誕大餐、台北萬豪三國和牛、頂呱呱9塊桶、21風味館買一送一、原燒打卡、肉多多嘉義皆已在池）。\n2026-12-23 15:10 獵集新增0筆（查核候選皆已在池或條件不完整列待查），優惠池716筆。 2026-12-23 16:10獵集新增0筆，池維持716，未過期（>=2026-12-23）563，待查維持128筆（五桐號、八曜高雄苓雅文橫、聖德科斯、薄多義、顏太煮、紅茶幫、天仁釀茶所缺品牌原文／第二來源或指定品項，養鍋、SUBWAY高師大、路易莎、台北美福晴山、石二鍋台酒麻油鍋到期日不明；本輪查CoCo百香雙響炮、迷客夏聖誕1+1、大苑子刺波輕檸、功夫茶莓莓冰茶、青山芭樂釋迦、可不可白玉紅豆、85度C平安夜、肉多多嘉義、漢堡王雞食行樂、福勝亭聖誕皆已在池）。 2026-12-23 16:40獵集新增0筆，池維持716，未過期（>=2026-12-23）563，待查維持128筆（五桐號、八曜高雄苓雅文橫、聖德科斯、薄多義、顏太煮、紅茶幫、天仁釀茶所缺品牌原文／第二來源或指定品項，養鍋、SUBWAY高師大、路易莎、台北美福晴山、石二鍋台酒麻油鍋到期日不明；本輪查CoCo百香雙響炮、迷客夏聖誕1+1、大苑子刺波輕檸、功夫茶莓莓冰茶、麥當勞聖誕歡聚、肯德基分享桶、頂呱呱9塊桶、摩斯歲末、達美樂買大送大、萊爾富卡布奇諾皆已在池）。 2026-12-23 17:10獵集新增1筆（顏太煮水梨春茶買1送初春烏龍茶2杯69元至12/27，風傳媒＋ETtoday雙來源，原待查解決，手搖飲），池716→717，未過期（>=2026-12-23）564，待查128→127筆（顏太煮已解決；五桐號、八曜高雄苓雅文橫、聖德科斯、薄多義、紅茶幫、天仁釀茶所缺品牌原文／第二來源或指定品項，養鍋、SUBWAY高師大、路易莎、台北美福晴山、石二鍋台酒麻油鍋到期日不明）。 2026-12-23 17:40獵集新增0筆，池維持717，未過期（>=2026-12-23）564，待查127→128筆（+牛室炙燒牛排週年慶延長至12/30／鳳山299元僅食尚玩家單一來源、圖片非品牌提供，缺品牌原文／第二來源；五桐號、八曜高雄苓雅文橫、聖德科斯、薄多義、紅茶幫、天仁釀茶所缺品牌原文／第二來源或指定品項，養鍋、SUBWAY高師大、路易莎、台北美福晴山、石二鍋台酒麻油鍋到期日不明；本輪查炙敘牛排、王品牛排、麥當勞、肯德基、達美樂、CoCo、可不可、85度C皆已在池）。 2026-12-23 18:10獵集新增2筆（黑毛屋南西店開幕贈文蛤至12/26，經濟日報圖／乾杯集團提供第2腿，日式；大心新泰式麵食台中港店平日贈雞米花至2027/1/29，MITSUI官方第1腿，泰式），池717→719，未過期（>=2026-12-23）566，待查維持128筆（五桐號、八曜高雄苓雅文橫、聖德科斯、薄多義、紅茶幫、天仁釀茶所、牛室炙燒缺品牌原文／第二來源或指定品項，養鍋、SUBWAY高師大、路易莎、台北美福晴山、石二鍋台酒麻油鍋到期日不明）。 2026-12-23 19:10獵集新增1筆（摩斯聖誕雙人餐359元代碼122523至12/27，ETtoday＋NOWnews雙來源，速食），池維持719，未過期（>=2026-12-23）566，待查維持128筆（五桐號、八曜高雄苓雅文橫、聖德科斯、薄多義、紅茶幫、天仁釀茶所、牛室炙燒缺品牌原文／第二來源或指定品項，養鍋、SUBWAY高師大、路易莎、台北美福晴山、石二鍋台酒麻油鍋到期日不明；本輪查萬豪三國和牛、阪前、春三朝午、椒頌、小蒙牛、和牛涮、豐FOOD、屋馬、麥當勞、肯德基、頂呱呱、漢堡王、三商炸雞皆已在池）。 2026-12-23 19:40獵集新增0筆，池維持719，未過期（>=2026-12-23）566，待查維持128筆（五桐號、八曜高雄苓雅文橫、聖德科斯、薄多義、紅茶幫、天仁釀茶所、牛室炙燒缺品牌原文／第二來源或指定品項，養鍋、SUBWAY高師大、路易莎、台北美福晴山、石二鍋台酒麻油鍋到期日不明；本輪查迷客夏聖誕1+1、大苑子刺波輕檸、功夫茶莓莓冰茶、青山第2杯半價、可不可、萊爾富、85度C、名代宇奈とと、21風味館、台北福華年菜、膳馨年菜、金子半之助、王品牛排、陶板屋、麥當勞、肯德基、頂呱呱、摩斯、達美樂、漢堡王、三商炸雞、CoCo皆已在池）。 2026-12-24 08:10獵集新增4筆（COMEBUY你訂第2杯半價2杯83元至12/25、得正foodpanda焙栗糰子輕烏龍2杯100元起至12/27、老賴茶棧會員買草莓奶綠送紅茶兌換至2027/1/31、八曜和茶金Gold杯挑戰免單12/25–2027/1/3，皆食尚玩家品牌提供第2腿、手搖飲），池719→723，未過期（>=2026-12-24）560，待查128→133筆（+TEA TOP阿華田第2杯8折、鶴茶樓大同延三買一送一、UG桃園八德買一送一、萬波草莓送10元券、發發牧場第2杯5折，皆缺品牌原文／第二來源；五桐號、八曜高雄苓雅文橫、聖德科斯、薄多義、紅茶幫、天仁釀茶所、牛室炙燒缺品牌原文／第二來源或指定品項，養鍋、SUBWAY高師大、路易莎、台北美福晴山、石二鍋台酒麻油鍋到期日不明）。 2026-12-24 08:40獵集新增1筆（一沐日任選2杯＋社群分享送聖誕紙袋至12/25，食尚玩家品牌提供第2腿、手搖飲），池723→724，未過期（>=2026-12-24）561，待查133→135筆（+夏道茶燒仙草買1送1、香雞城聖誕大餐完食免費僅好康情報誌單一整理、缺品牌原文／第二來源；五桐號、八曜高雄苓雅文橫、聖德科斯、薄多義、紅茶幫、天仁釀茶所、牛室炙燒、TEA TOP、鶴茶樓大同延三、UG桃園八德、萬波、發發牧場缺品牌原文／第二來源或指定品項，養鍋、SUBWAY高師大、路易莎、台北美福晴山、石二鍋台酒麻油鍋到期日不明；本輪查星巴克週一買一送一／星沁爽99／OPENPOINT換咖啡、迷客夏聖誕99、CoCo、可不可、COMEBUY、得正、老賴、八曜皆已在池）。 2026-12-24 09:10獵集新增0筆，池維持724，未過期（>=2026-12-24）561，待查135→139筆（+漢堡王年終券缺起始日／券面細節、21風味館買一送一缺第二來源／品項清單、福勝亭雙人定食360元缺截圖取得方式、高雄福華歲末優惠實付價不確定；五桐號、八曜高雄苓雅文橫、聖德科斯、薄多義、紅茶幫、天仁釀茶所、牛室炙燒、TEA TOP、鶴茶樓大同延三、UG桃園八德、萬波、發發牧場、夏道茶、香雞城缺品牌原文／第二來源或指定品項，養鍋、SUBWAY高師大、路易莎、台北美福晴山、石二鍋台酒麻油鍋到期日不明；本輪查涓豆腐紅白雙雞、椒頌身分證肉盤、肉多多嘉義買一送一、CoCo珍奶39／芒果綠茶29、迷客夏聖誕99、肯德基分享桶399、可不可白玉紅豆皆已在池）。 2026-12-24 10:10獵集新增1筆（85度C聖誕咖啡第2杯半價，食尚玩家品牌提供第2腿）；優惠池725筆、待查140。 2026-12-24 10:40獵集新增2筆（Mr.WISH聖誕紅綠配雙杯75折至12/25、跨年指定3款買一送一12/30–2027/1/1，食尚玩家品牌提供第2腿、手搖飲），池725→727，未過期（>=2026-12-24）564，待查維持140筆（缺品牌原文／第二來源、指定品項或到期日不明；本輪查COMEBUY冬瓜凍、客美多咖啡券、CoCo百香雙響、福勝亭、頂呱呱、肯德基、摩斯皆已在池）。 2026-12-24 11:10獵集新增2筆（必勝客個人比薩2個132元代號16028、13吋大比薩2個388元送副食代號16696，皆至2027/1/31，食尚玩家品牌提供第2腿、速食），池727→729，未過期（>=2026-12-24）566，待查維持140筆（缺品牌原文／第二來源、指定品項或到期日不明；本輪查楊嘉明烘焙、晨間廚房、清原、大股熟成、或者咖啡、萊爾富、達美樂、原燒皆已在池）。 2026-12-24 12:10獵集新增0筆，池維持729，未過期（>=2026-12-24）566，待查141→142筆（+SUBWAY高師大聖誕折扣公告未載到期日、缺到期日；本輪查COMEBUY免費加料、CoCo foodpanda買一送一、青山、可不可、迷客夏、頂呱呱、摩斯皆已在池）。 2026-12-24 12:40獵集新增0筆，池維持729，未過期（>=2026-12-24）566，待查142→144筆（+德克士年末狂歡限定4組合至12/31缺品牌原文／第二來源與組合明細、春囍打邊爐對身分證送蝦／肉盤缺到期日與完整門檻；本輪查食尚玩家23家、肉多多嘉義仁愛、千葉、黑毛屋、涮乃葉、双十八木、美廉社、顏太煮、三商買6送6皆已在池或已過期）。 2026-12-24 13:10獵集：新增0筆（食尚玩家本週15大、手搖14家、速食8大皆已在池或待查），池維持729筆、未過期566筆，待查144筆。 2026-12-24 13:40獵集新增2筆（TGI FRIDAYS跨年肋排買一送一12/31信義／松高、德州鮮切牛排12盎司肋眼買一送一12/31七店，皆食尚玩家品牌提供第2腿、美式），池729→731，未過期（>=2026-12-24）568，待查維持144筆（缺品牌原文／第二來源、指定品項或到期日不明；西堤牧羊人派、春三朝午已在池）。 2026-12-24 14:10獵集新增0筆，池維持731，未過期（>=2026-12-24）568，待查144→145筆（+茹絲葵聖誕跨年限定套餐至2027/1/3缺價格與完整條件、不列預算；本輪查食尚玩家本週15大、FRIDAYS／西堤／台北萬豪三國和牛宴／美威鮭魚／功夫茶皆已在池）。 2026-12-24 14:40獵集新增0筆，池維持731，未過期（>=2026-12-24）568，待查145→146筆（+新馬辣IG打卡升級XXL大蛤至12/31缺各品牌指定消費門檻明細、馬辣同優惠已在池；本輪查食尚玩家聖誕週末15大：麥當勞大薯買一送一、福勝亭、肯德基50497、必勝客花圈、達美樂、肉之間、原燒、CoCo、UG八德、TEA TOP皆已在池或待查，肉多多8人訂位、聚食釜皆已在池或待查）。 2026-12-24 15:10獵集新增0筆，池維持731，未過期（>=2026-12-24）568，待查維持146筆（缺品牌原文／第二來源、指定品項或到期日不明；本輪查食尚玩家12月25家／跨年、NOWnews冬至速食手搖、吃到飽17大：茂昌、或者咖啡、新橋、阿忠、福勝亭、達美樂、漢堡王、晨間廚房、清原、承億、李方艾美、六福萬怡、凱撒、添好運、二月牌、Buddy Burger、RT雅特、享來初、大角、京簡康、大股熟成皆已在池）。 2026-12-24 15:40獵集新增2筆（德克士年末狂歡限定4組合149元起至12/31，NOWnews＋TVBS雙來源完整明細、原待查轉正；必勝客聖誕跨年享樂餐799元起外帶買大送大＋2副食12/24–27及12/31–2027/1/3，三立品牌提供＋鏡報雙來源，皆速食、pricePerPerson=null），池731→733，未過期（>=2026-12-24）570，待查146→145筆（德克士已解決；其餘缺品牌原文／第二來源、指定品項或到期日不明；本輪查食尚玩家聖誕週末15大、手搖14家、速食8大皆已在池或待查）。 2026-12-24 16:10獵集新增1筆（五桐號Uber Eats老鹽梅子／鐵觀音奶茶買一送一至12/29，食尚玩家＋NOWnews雙來源第3腿、原待查轉正、手搖飲），池733→734，未過期（>=2026-12-24）571，待查145→144筆（五桐號已解決；其餘缺品牌原文／第二來源、指定品項或到期日不明；本輪查食尚玩家聖誕週末15大／手搖14家、NOWnews速食8大、肉多多嘉義、石二鍋感謝魚豆腐、青山皆已在池或待查）。 2026-12-24 16:40獵集新增1筆（UG樂己八德廣福門市大杯三窨十五茉純茶買一送一12/24–12/26，聯合品牌提供＋食尚玩家雙來源、手搖飲、桃園），池734→735，未過期（>=2026-12-24）572，待查144→146筆（+TEA TOP第一味阿華田可可第2杯8折缺品牌原文／第二來源、原燒宵夜場白蝦20隻缺第二來源；其餘缺品牌原文／第二來源、指定品項或到期日不明）。 2026-12-24 17:10獵集新增2筆（Mr.WISH聖誕紅綠配雙杯75折至12/25、跨年指定3款買一送一12/30–2027/1/1，食尚玩家品牌提供＋風傳媒／ETtoday雙來源、手搖飲），池735→737，未過期（>=2026-12-24）574，待查維持146筆（缺品牌原文／第二來源、指定品項或到期日不明）。 2026-12-24 17:40獵集新增0筆，池維持737，未過期（>=2026-12-24）574，待查146→147筆（+鶴茶樓大同延三店飲品買一送一12/25–27僅食尚玩家單一來源、未明示品牌提供，缺品牌原文／第二來源；本輪查食尚玩家聖誕週末15大／手搖14家、肉多多嘉義、石二鍋、85度C、萊爾富、21風味館皆已在池或待查）。 2026-12-24 18:10獵集新增0筆；池內去重移除5筆（Mr.WISH聖誕紅綠配／跨年買一送一重複 hunt-20261224-1040-01/02、1710-01/02，保留最早 hunt-20261215-0900-01/02 並併入完整條件；必勝客聖誕花圈重複 hunt-20261219-1410-01，保留 hunt-20261213-1630-04），池737→732，未過期（>=2026-12-24）569，待查維持147筆（缺品牌原文／第二來源、指定品項或到期日不明）。 2026-12-24 19:10獵集新增0筆，池維持733，未過期（>=2026-12-24）570，待查147→148筆（+發發牧場你訂蜜桃蘆薈紅萱第2杯5折12/22–24、黑糖粉粿系列85折12/30–2027/1/8，僅食尚玩家單一來源未明示品牌提供，缺品牌原文／第二來源；其餘缺指定品項或到期日不明）。 2026-12-24 19:40獵集新增0筆，池維持733，未過期（>=2026-12-24）570，待查維持148筆（本輪查食尚玩家聖誕手搖14家／週末15大、聯合聖誕20家、WalkerLand買一送一7間、TEA TOP阿華田可可與鶴茶樓大同延三複查仍僅食尚玩家單一來源，缺品牌原文／第二來源；其餘缺指定品項或到期日不明；池內同名同題4組經核為不同分店／縣市，非重複）。 2026-12-25 08:10獵集新增0筆，池維持733，未過期（>=2026-12-25）563，待查148→149筆（+夏道茶燒仙草系列買一送一12/25–26苗栗苑裡／台中龍井／日南／沙鹿店，僅好康情報誌彙整單一來源、未明示品牌提供，缺品牌原文／第二來源；本輪查食尚玩家聖誕週末15大／手搖14家、WalkerLand買一送一7間、八曜金Gold杯延至2027/1/3、TWG馬卡龍皆已在池）。 2026-12-25 08:40獵集新增0筆，池維持733，未過期（>=2026-12-25）563，待查149→151筆（+SUBWAY高師大餐廳買青花椒烤雞腿堡送雙倍起司／買兩份送大杯飲料，高師大保管組公告未載優惠到期日、缺到期日；+味譚韓式烤肉吃到飽大坪林店三人同行88折至12/31，僅Dcard單一來源，缺品牌原文／第二來源；本輪查食尚玩家聖誕週末15大／手搖14家、NOWnews吃到飽17大皆已在池）。 2026-12-25 09:10獵集新增0筆，池維持733，未過期（>=2026-12-25）563，待查151→153筆（+貳樓聖誕跨年雙人套餐1,359元至2027/1/3，食尚玩家單一來源載價格、PLG影片僅確認日期，缺品牌原文／完整條件第二來源；+薄多義外帶松露野菇燉飯買一送一至12/29，僅好康情報誌彙整單一來源，缺品牌原文／第二來源與價格；本輪查食尚玩家聖誕週末15大／手搖14家／跨年11家、NOWnews吃到飽17大、肉多多嘉義、莆田、黑毛屋皆已在池）。 2026-12-25 09:40獵集新增0筆，池維持733，未過期（>=2026-12-25）563，待查維持153筆（原燒宵夜場白蝦20隻複查仍僅食尚玩家單一來源、已計待查；本輪查NOWnews聖誕8大速食／6大手搖、食尚玩家聖誕週末15大：麥當勞、必勝客、達美樂、漢堡王、肯德基、德克士、摩斯、頂呱呱、五桐號、CoCo、迷客夏、青山、翰林、星巴克星沁爽99元、福勝亭、UG八德皆已在池）。 2026-12-25 10:10獵集新增0筆，池維持733，未過期（>=2026-12-25）563，待查維持153筆（NOWnews聖誕8大速食／6大手搖、福勝亭、功夫茶莓莓冰茶、双十八木皆已在池）。 2026-12-25 10:40獵集新增0筆，池維持733，未過期（>=2026-12-25）563，待查維持153筆（本輪查NOWnews聖誕8大速食／6大手搖、食尚玩家聖誕週末15大／12月22家、好康情報誌買一送一特輯：麥當勞、必勝客、達美樂、漢堡王、肯德基、德克士、摩斯、頂呱呱、可不可白玉紅豆、翰林熊貓珍奶、青山芭樂、楊嘉明烘焙、大股熟成燒肉、蔗一條豬皆已在池；SUBWAY高師大複查公告期間至2027/1/31但未明示優惠到期日，維持待查）。 2026-12-25 12:40獵集新增1筆（丘森茶室食尚玩家會員券免費加料，手搖飲，領券12/27起、兌換至2027/1/31），池736筆，未過期（>=2026-12-25）566，待查維持154筆（本輪查NOWnews聖誕8大速食／6大手搖、食尚玩家聖誕週末15大／12月獨家18家：麥當勞、必勝客、達美樂、漢堡王、肯德基、德克士、摩斯、頂呱呱、五桐號、CoCo、可不可、迷客夏、青山、翰林、老賴茶棧、二月牌皆已在池）。 2026-12-25 14:10獵集新增0筆，池維持736，未過期（>=2026-12-25）566，待查維持155筆（本輪查食尚玩家聖誕週末15大、肉多多嘉義買一送一／8人聚餐贈品、肉之間、馬辣XXL皆已在池；韓式優惠搜尋僅香港結果不適用；其餘缺品牌原文／第二來源、指定品項或到期日不明）。 2026-12-25 14:40獵集新增0筆，池維持736，未過期（>=2026-12-25）566，待查維持155筆（本輪查NOWnews冬至8大速食／3大手搖、食尚玩家12月25家／最新優惠：麥當勞、必勝客、肯德基、達美樂、漢堡王、摩斯、頂呱呱、CoCo、可不可、五桐號、晨間廚房、清原、茂昌、或者咖啡、肉多多嘉義皆已在池；池內同名同題4組經核為不同分店／縣市，非重複；其餘缺品牌原文／第二來源、指定品項或到期日不明）。 2026-12-25 17:40獵集新增0筆，池維持736，未過期（>=2026-12-25）566，待查156→157筆（+小北百貨大杯咖啡美式／拿鐵買1送1，僅好康情報誌彙整單一來源且活動日期／到期日不明，缺品牌原文／第二來源與到期日；本輪查NOWnews聖誕8大速食／6大手搖、好康情報誌聖誕懶人包：麥當勞、必勝客、達美樂、漢堡王、肯德基、德克士、摩斯、頂呱呱、五桐號、CoCo、可不可、迷客夏、青山、翰林、福勝亭、三商炸雞、春三朝午、顏太煮皆已在池，香雞城／天仁釀茶所／夏道茶已計待查）。 2026-12-25 19:10獵集新增0筆，池維持736，未過期（>=2026-12-25）566，待查維持159筆（本輪查食尚玩家聖誕手搖14家／12月25家、NOWnews聖誕8大速食／6大手搖、DailyView聖誕速食7大：鶴茶樓、得正、萬波、八曜、TEA TOP、COMEBUY、肉多多嘉義、晨間廚房、清原皆已在池；其餘缺品牌原文／第二來源、指定品項或到期日不明）。 2026-12-26 08:10獵集新增1筆（必勝客食尚玩家會員券外帶2個9吋鬆厚比薩199元兌換至2027/2/28，速食，品牌合作第2腿），池736→737，未過期（>=2026-12-26）待對帳，待查維持159筆（本輪查食尚玩家本週15大／獨家18家、跨年FRIDAYS／德州鮮切／春三朝午皆已在池；其餘缺品牌原文／第二來源、指定品項或到期日不明）。 2026-12-26 09:10獵集新增0筆，池維持737，未過期（>=2026-12-26）542，待查維持159筆（本輪查NOWnews聖誕8大速食／6大手搖、食尚玩家聖誕手搖14家、肉多多嘉義仁愛店買一送一、SUBWAY高師大：皆已在池或已計待查，SUBWAY高師大缺優惠到期日明示；其餘缺品牌原文／第二來源、指定品項或到期日不明）。 2026-12-26 09:40獵集新增0筆，池維持737，未過期（>=2026-12-26）542，待查維持159筆（貳樓聖誕跨年雙人套餐仍缺完整條件第二來源、已計待查；本輪查食尚玩家跨年11家／手搖14家、NOWnews聖誕8大速食／6大手搖、肉多多嘉義、老賴草莓奶綠皆已在池或已計待查；其餘缺品牌原文／第二來源、指定品項或到期日不明）。 2026-12-26 10:10獵集新增1筆（樂天小香港大巨蛋店港味吃到飽成人688元+10%，平日下午時段、至2027/1/29，吃到飽，食尚玩家＋udnSTYLE/WalkerLand雙來源第3腿），池738筆，未過期（>=2026-12-26）543，待查維持159筆（本輪查NOWnews聖誕8大速食／6大手搖、食尚玩家跨年11家／港點4家、肉多多嘉義、SUBWAY高師大：麥當勞、必勝客、達美樂、漢堡王、肯德基、五桐號、CoCo、可不可、青山、翰林、點點心Signature台中、台中金典金園、莆田、西堤皆已在池或已計待查；蘊泉庄549元港點到期日僅寫11–12月、台北福華珍珠坊樂齡到期日不明，缺到期日明示不入池；其餘缺品牌原文／第二來源、指定品項或到期日不明）。 2026-12-26 10:40獵集新增0筆，池維持738，未過期（>=2026-12-26）543，待查維持159筆（本輪查NOWnews聖誕8大速食／6大手搖、食尚玩家獨家18家、肉多多嘉義仁愛店、韓式涓豆腐年菜：麥當勞、必勝客、達美樂、漢堡王、肯德基、CoCo、可不可、青山、翰林、大股熟成燒肉、茂昌草本茶、二月牌、肉多多皆已在池；涓豆腐年菜缺價格／到期日完整條件不入池；其餘缺品牌原文／第二來源、指定品項或到期日不明）。 2026-12-26 12:10獵集新增0筆，池維持738，未過期（>=2026-12-26）543，待查維持159筆（本輪查食尚玩家本週15大／獨家18家、韓式涓豆腐年菜與紅白雙雞、帕泰家年菜：漢堡王BBQ犇牛堡、萊爾富卡布奇諾、肯德基分享桶、達美樂、21風味館、CoCo、原燒、福勝亭、丘森、二月牌、楊嘉明、大股熟成皆已在池；其餘缺品牌原文／第二來源、指定品項或到期日不明）。 2026-12-26 13:10獵集新增0筆，池維持739，未過期（>=2026-12-26）544，待查159→160筆（本輪查udn聖誕美食20家、食尚玩家獨家18家與港點4家、NOWnews聖誕8大速食／6大手搖：CoCo、可不可、功夫茶、青花驕、原燒、丘森、二月牌、必勝客、台中金典、德克士、青山、翰林、鶴茶樓、八曜、TEA TOP、得正、五桐號、漢堡王皆已在池；牛舌佑介開幕贈和牛牛雜煮僅udn單一來源且到期日僅寫首7日，缺完整條件／第二來源列待查；其餘缺品牌原文／第二來源、指定品項或到期日不明）。 2026-12-26 13:40獵集新增0筆，池維持739，未過期（>=2026-12-26）544，待查維持160筆（本輪查食尚玩家12月優惠22家、NOWnews聖誕8大速食／6大手搖：楊嘉明、晨間廚房、清原、茂昌、蔗一條豬、或者咖啡、麥當勞、必勝客、達美樂、漢堡王、肯德基、五桐號、CoCo、可不可、青山、翰林皆已在池；韓式搜尋僅香港優惠不適用；其餘缺品牌原文／第二來源、指定品項或到期日不明）。 2026-12-26 14:10獵集新增0筆，池維持739，未過期（>=2026-12-26）544，待查維持160筆（本輪查udn聖誕美食20家、NOWnews冬至速食手搖、韓式搜尋：三商炸雞、功夫茶、青花驕、原燒、頂呱呱、肉多多嘉義皆已在池或已計待查；本村炸雞買一送一已於12/19結束；其餘缺品牌原文／第二來源、指定品項或到期日不明）。 2026-12-26 14:40獵集新增0筆，池維持739，未過期（>=2026-12-26）544，待查維持160筆（本輪查食尚聖誕手搖14家、NOWnews聖誕速食手搖、udn聖誕美食20家、DailyView速食7家：可不可白玉紅豆、鶴茶樓、老賴、TEA TOP、八曜、五桐號、得正、青山、翰林、德克士、漢堡王、摩斯、肯德基、達美樂、三商炸雞皆已在池；其餘缺品牌原文／第二來源、指定品項或到期日不明）。 2026-12-26 15:10獵集新增0筆，池維持739，未過期（>=2026-12-26）544，待查160→161筆（+UG八德廣福消費送保冷袋至2027/1/6僅食尚單一來源，缺品牌原文／第二來源；本輪查NOWnews聖誕8大速食6大手搖、食尚聖誕手搖14家、udn火鍋5家、涓豆腐年菜、漢堡王雞食行樂、德克士狂歡、椒頌、千葉、莆田享鴨丰禾皆已在池）。 2026-12-26 15:40獵集新增0筆，池維持739，未過期（>=2026-12-26）544，待查161→162筆（+薄多義松露野菇燉飯外帶買一送一至12/29僅好康情報誌單一彙整、缺價格／品牌原文；本輪查udn聖誕20家、NOWnews冬至速食手搖、食尚聖誕手搖、韓式優惠皆已在池或已計待查）。 2026-12-26 16:10獵集新增0筆，池維持739，未過期（>=2026-12-26）544，待查維持162筆（本輪查食尚玩家聖誕週末15大與本週15大：麥當勞、福勝亭、肯德基、必勝客、達美樂、肉之間、馬辣、原燒、CoCo、UG、TEA TOP、大苑子皆已在池；其餘缺品牌原文／第二來源、指定品項或到期日不明）。 2026-12-26 17:10獵集新增2筆（牛室炙燒牛排6店8週年至12/30、鳳山店6週年至12/31，NOWnews＋食尚／udn雙來源第3腿，西式），池741，未過期（>=2026-12-26）546，待查162→163筆（+SUBWAY高師大餐廳買青花椒烤雞腿堡送雙倍起司，高師大保管組公告期間至2027/1/31但未明示優惠到期日，缺到期確認）。 2026-12-26 17:40獵集新增0筆（udn聖誕20家、NOWnews冬至速食手搖皆已在池），池741，未過期（>=2026-12-26）546，待查維持163筆，缺品牌原文／第二來源、指定品項或到期日不明。 2026-12-26 19:30獵集新增0筆（NOWnews聖誕速食手搖、春三朝午、椒頌皆已在池；春囍打邊爐對證號已於11/30到期不入），池741，未過期（>=2026-12-26）546，待查維持163筆，缺品牌原文／第二來源、指定品項或到期日不明。 2026-12-26 19:40獵集新增1筆（五鮮級2.0開4鍋送A5和牛，NOWnews＋風傳媒雙來源第3腿），池742，未過期（>=2026-12-26）547，待查164筆（+涮樂和牛九孔鮑魚到期日說法衝突11/30 vs 12/31，缺品牌原文確認），缺品牌原文／第二來源、指定品項或到期日不明。",
   "version": "2.4.1"
 }
