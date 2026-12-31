@@ -69,6 +69,7 @@ h1 { font-size: 26px; margin: 8px 0 4px; }
   min-height: 92px;
   display: flex; align-items: center; justify-content: center;
 }
+.slot[hidden] { display: none; }
 .results { display: grid; gap: 12px; }
 .deal {
   background: var(--card);
