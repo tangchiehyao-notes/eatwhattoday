@@ -1,3 +1,4 @@
+import { startPwaUpdates } from './pwa-update.mjs?v=243';
 import {
   taipeiToday, activeDeals, filterDeals, drawTop, rankTop, reasonsFor, allCuisines, allCities, hasComparablePrice, cuisinesFor,
 } from './pool.mjs';
@@ -9,6 +10,10 @@ const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({
 }[c]));
 
 let officialDeals = [];
+let dataTimestamp = '';
+let pendingData;
+let touchX = null;
+const swipedIds = new Set();
 let merchantDeals = loadMerchant();
 
 function loadMerchant() {
@@ -59,6 +64,8 @@ function refreshPoolCount() {
   const today = taipeiToday();
   const n = activeDeals(pool(), today).length;
   $('poolCount').textContent = `今日可用優惠 ${n} 筆`;
+  $('poolCount').dataset.updatedAt = dataTimestamp;
+  $('poolCount').title = dataTimestamp ? '資料更新 ' + new Date(dataTimestamp).toLocaleString('zh-TW', { timeZone: 'Asia/Taipei', hour12: false }) : '';
 }
 
 // ---------- A 抽籤機 ----------
@@ -110,6 +117,7 @@ async function onDraw() {
     : `符合預算 ${candidates.length} 筆。`;
   drawing = false;
   $('drawBtn').disabled = false;
+  applyPendingDeals();
 }
 
 // ---------- B 條件挑選 ----------
@@ -133,6 +141,7 @@ function onFilter() {
 let swipeQueue = [];
 let favorites = [];
 function resetSwipe() {
+  swipedIds.clear();
   const city = $('swipeCity').value;
   const budget = $('swipeBudget').value === '' ? null : Number($('swipeBudget').value);
   const { priced, unpriced } = filterDeals(pool(), { city, budget });
@@ -164,6 +173,7 @@ function swipeNext(like) {
   const cur = swipeQueue[0];
   if (!cur || (like && favorites.length >= 3)) return;
   swipeQueue.shift();
+  swipedIds.add(cur.id);
   if (like) favorites.push(cur);
   renderSwipe();
 }
@@ -248,14 +258,58 @@ function syncView() {
   window.scrollTo({ top: 0 });
 }
 
+async function fetchDeals({ manual = false } = {}) {
+  const response = await fetch('deals.json', { cache: manual ? 'reload' : 'no-cache' });
+  if (!response.ok || (manual && response.headers.get('X-PWA-Cache') === 'stale')) throw new Error('Deals unavailable');
+  const data = await response.json();
+  if (!Number.isFinite(Date.parse(data.generatedAt)) || !Array.isArray(data.deals) || !data.deals.length ||
+       !data.deals.every(row => row && typeof row.id === 'string' && typeof row.shop === 'string' && typeof row.expiresAt === 'string')) {
+    throw new Error('Invalid deals');
+  }
+  return data;
+}
+
+async function refreshDeals(options) {
+  pendingData = await fetchDeals(options);
+  const timestamp = pendingData.generatedAt;
+  const changed = timestamp !== dataTimestamp;
+  applyPendingDeals();
+  return { changed, timestamp, deferred: changed && Boolean(pendingData) };
+}
+
+function applyPendingDeals() {
+  if (!pendingData || drawing || touchX !== null) return;
+  const {deals, generatedAt} = pendingData;
+  pendingData = undefined;
+  if (dataTimestamp !== generatedAt) {
+    officialDeals = deals;
+    dataTimestamp = generatedAt;
+    const cities = allCities(pool());
+    const cuisines = allCuisines(pool());
+    for (const [id, choices] of [['drawCity',cities],['filterCity',cities],['swipeCity',cities],['filterType',cuisines]]) {
+      const control = $(id);
+      const value = control.value;
+      fillSelect(control,choices,'全部');
+      if (choices.includes(value)) control.value = value;
+    }
+  }
+  refreshPoolCount();
+  onFilter();
+  const budget = $('swipeBudget').value === '' ? null : Number($('swipeBudget').value);
+  const {priced, unpriced} = filterDeals(pool(), {city:$('swipeCity').value,budget});
+  const latest = new Map((budget === null ? [...priced,...unpriced] : priced).map(row=>[row.id,row]));
+  swipeQueue = [...new Set([...swipeQueue.map(row=>row.id),...latest.keys()])]
+    .filter(id=>!swipedIds.has(id)&&latest.has(id)).map(id=>latest.get(id));
+  renderSwipe();
+}
+
 // ---------- 初始化 ----------
 async function init() {
   try {
-    const res = await fetch('deals.json', { cache: 'no-cache' });
-    const data = await res.json();
-    officialDeals = data.deals || [];
+    const data = await fetchDeals();
+    officialDeals = data.deals;
+    dataTimestamp = data.generatedAt;
   } catch {
-    officialDeals = [];
     $('poolCount').textContent = '優惠載入失敗，請重新整理';
   }
   const cities = allCities(pool());
@@ -278,7 +332,6 @@ async function init() {
   $('swipeSkip').addEventListener('click', () => swipeNext(false));
   $('swipeLike').addEventListener('click', () => swipeNext(true));
   // 觸控滑動（右滑收藏、左滑跳過）
-  let touchX = null;
   $('swipeArea').addEventListener('touchstart', (e) => { touchX = e.touches[0].clientX; }, { passive: true });
   $('swipeArea').addEventListener('touchend', (e) => {
     if (touchX == null) return;
@@ -286,15 +339,15 @@ async function init() {
     touchX = null;
     if (dx > 60) swipeNext(true);
     else if (dx < -60) swipeNext(false);
+    applyPendingDeals();
   }, { passive: true });
+  $('swipeArea').addEventListener('touchcancel', () => { touchX = null; applyPendingDeals(); }, { passive: true });
   $('merchantForm').addEventListener('input', renderMerchant);
   $('merchantForm').addEventListener('submit', onMerchantSubmit);
 
   window.addEventListener('hashchange', syncView);
 
-  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
-    navigator.serviceWorker.register('sw.js').catch(() => {});
-  }
+  startPwaUpdates({ refreshData: refreshDeals });
 }
 
 syncView();

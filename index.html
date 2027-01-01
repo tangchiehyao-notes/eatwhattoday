@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-Hant" data-build="243">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -11,13 +11,15 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="今日吃什麼">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=243">
 </head>
 <body>
 <header class="topbar">
   <div class="brand"><span class="brand-mark" aria-hidden="true">🍜</span> 今日吃什麼</div>
   <div class="pool-count" id="poolCount">載入優惠中…</div>
-</header>
+<div class="data-refresh"><button id="dataRefreshButton" type="button">資料更新</button><small id="dataRefreshStatus" role="status"></small></div></header>
+<aside id="pwaUpdate" hidden><span role="status">有新版可用。</span> <button id="pwaUpdateButton" type="button">點此更新</button></aside>
+
 
 <main>
   <!-- A 抽籤機 -->
@@ -127,6 +129,6 @@
   <a href="#merchant" data-view="view-merchant" class="tab">🏪<span>店家刊登</span></a>
 </nav>
 
-<script type="module" src="app.js"></script>
+<script type="module" src="app.js?v=243"></script>
 </body>
 </html>
