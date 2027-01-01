@@ -1,10 +1,10 @@
 const PREFIX = 'jinri-shell-';
-const CACHE = PREFIX + 'v16-pwa';
+const CACHE = PREFIX + 'v18-swipe-compatible';
 const LEGACY = PREFIX + 'v15-deal-blackout-dates';
 const ENTRY = './';
 const ENTRY_ALIAS = './index.html';
 const DATA = './deals.json';
-const SHELL = ["./pool.mjs", "./icons/apple-touch-icon.png", "./icons/icon-192.png", "./icons/icon-512.png", "./", "./style.css?v=243", "./manifest.webmanifest", "./deals.json", "./app.js?v=243", "./pwa-update.mjs?v=243"];
+const SHELL = ["./pool.mjs", "./icons/apple-touch-icon.png", "./icons/icon-192.png", "./icons/icon-512.png", "./", "./style.css?v=245", "./manifest.webmanifest", "./deals.json", "./app.js?v=245", "./pwa-update.mjs?v=243"];
 
 async function valid(response, path) {
   if (!response.ok) return false;
@@ -34,6 +34,12 @@ self.addEventListener('install', (event) => event.waitUntil((async () => {
   const entries = await Promise.all(SHELL.map(async (path) => {
     const result = await fetch(path, { cache: 'reload' });
     if (result.redirected || !await valid(result, path)) throw new Error('Invalid shell file: ' + path);
+    if (path === ENTRY && !(await result.clone().text()).includes('data-build="245"')) {
+      throw new Error('Waiting for matching frontend HTML');
+    }
+    if (path === './app.js?v=245' && !(await result.clone().text()).startsWith('// Frontend build 245')) {
+      throw new Error('Waiting for matching frontend script');
+    }
     return [path, result];
   }));
   const entry = entries.find(([path]) => path === ENTRY)[1];

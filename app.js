@@ -1,3 +1,4 @@
+// Frontend build 245
 import { startPwaUpdates } from './pwa-update.mjs?v=243';
 import {
   taipeiToday, activeDeals, filterDeals, drawTop, rankTop, reasonsFor, allCuisines, allCities, hasComparablePrice, cuisinesFor,
@@ -139,43 +140,81 @@ function onFilter() {
 
 // ---------- C 滑卡探索 ----------
 let swipeQueue = [];
+const favoriteIds = new Set();
 let favorites = [];
-function resetSwipe() {
-  swipedIds.clear();
+
+function swipeShopKey(deal) {
+  return `${deal.shop}|${deal.branch || ''}`;
+}
+
+function updateSwipe({ shuffle = false } = {}) {
   const city = $('swipeCity').value;
   const budget = $('swipeBudget').value === '' ? null : Number($('swipeBudget').value);
-  const { priced, unpriced } = filterDeals(pool(), { city, budget });
-  const all = budget === null ? [...priced, ...unpriced] : priced;
-  // 洗牌
-  for (let i = all.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [all[i], all[j]] = [all[j], all[i]];
+  const currentPool = pool();
+  const { priced, unpriced } = filterDeals(currentPool, { city, budget });
+  const eligible = new Map(priced.map(deal => [deal.id, deal]));
+  const existingIds = new Set(currentPool.map(deal => deal.id));
+  const selectedShops = new Set();
+  favorites = [];
+  for (const id of favoriteIds) {
+    if (!existingIds.has(id)) favoriteIds.delete(id);
+    const latest = eligible.get(id);
+    if (!latest || favorites.length === 3 || selectedShops.has(swipeShopKey(latest))) continue;
+    favorites.push(latest);
+    selectedShops.add(swipeShopKey(latest));
   }
-  swipeQueue = all.filter((d) => !favorites.some((f) => f.id === d.id));
+
+  const available = new Map((budget === null ? [...priced, ...unpriced] : priced)
+    .filter(deal => !favoriteIds.has(deal.id) && !swipedIds.has(deal.id))
+    .map(deal => [deal.id, deal]));
+  if (shuffle) {
+    swipeQueue = [...available.values()];
+    for (let i = swipeQueue.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [swipeQueue[i], swipeQueue[j]] = [swipeQueue[j], swipeQueue[i]];
+    }
+  } else {
+    const order = new Set([...swipeQueue.map(deal => deal.id), ...available.keys()]);
+    swipeQueue = [...order].filter(id => available.has(id)).map(id => available.get(id));
+  }
   renderSwipe();
 }
-function renderSwipe() {
-  const area = $('swipeArea');
-  const cur = swipeQueue[0];
-  if (!cur) {
-    area.innerHTML = '<div class="empty">這一輪看完了。換個地區或預算，或看看你已收藏的優惠。</div>';
-  } else {
-    area.innerHTML = dealCard(cur);
-  }
-  $('swipeSkip').disabled = !cur;
-  $('swipeLike').disabled = !cur || favorites.length >= 3;
-  $('favCount').textContent = `${favorites.length} / 3`;
-  $('favResults').innerHTML = favorites.length
-    ? favorites.map((d) => dealCard(d)).join('')
-    : '<div class="empty">還沒收藏，看到喜歡的按「收藏」。</div>';
+
+function resetSwipe() {
+  updateSwipe({ shuffle: true });
 }
+
+function swipeRestriction(deal) {
+  if (!deal) return '';
+  if (!hasComparablePrice(deal)) return '此優惠的單人價未確認，無法列入前三。';
+  if (favorites.some(saved => swipeShopKey(saved) === swipeShopKey(deal))) return '這家店已有一個方案在前三。';
+  if (favorites.length >= 3) return '這組條件的前三名已選滿。';
+  return '';
+}
+
+function renderSwipe() {
+  const cur = swipeQueue[0];
+  const restriction = swipeRestriction(cur);
+  $('swipeArea').innerHTML = cur ? dealCard(cur)
+    : '<div class="empty">這一輪看完了。換個地區或預算，或看看你已收藏的優惠。</div>';
+  $('swipeSkip').disabled = !cur;
+  $('swipeLike').disabled = !cur || Boolean(restriction);
+  const hint = $('swipeHint');
+  if (hint) hint.textContent = restriction;
+  $('favCount').textContent = `${favorites.length} / 3`;
+  const hiddenCount = favoriteIds.size - favorites.length;
+  const hiddenHint = hiddenCount ? `<p class="hint">另有 ${hiddenCount} 筆收藏目前無法列入前三，可能已失效、不符合篩選或與其他方案同店。</p>` : '';
+  $('favResults').innerHTML = (favorites.length
+    ? favorites.map(deal => dealCard(deal)).join('')
+    : '<div class="empty">目前沒有符合條件的收藏。</div>') + hiddenHint;
+}
+
 function swipeNext(like) {
   const cur = swipeQueue[0];
-  if (!cur || (like && favorites.length >= 3)) return;
-  swipeQueue.shift();
+  if (!cur || (like && swipeRestriction(cur))) return;
   swipedIds.add(cur.id);
-  if (like) favorites.push(cur);
-  renderSwipe();
+  if (like) favoriteIds.add(cur.id);
+  updateSwipe();
 }
 
 // ---------- 店家自助刊登 ----------
@@ -290,17 +329,15 @@ function applyPendingDeals() {
       const control = $(id);
       const value = control.value;
       fillSelect(control,choices,'全部');
-      if (choices.includes(value)) control.value = value;
+      if (id === 'swipeCity' && value !== '全部' && !choices.includes(value)) {
+        control.add(new Option(value, value));
+      }
+      if (value) control.value = [...control.options].some(option => option.value === value) ? value : '全部';
     }
   }
   refreshPoolCount();
   onFilter();
-  const budget = $('swipeBudget').value === '' ? null : Number($('swipeBudget').value);
-  const {priced, unpriced} = filterDeals(pool(), {city:$('swipeCity').value,budget});
-  const latest = new Map((budget === null ? [...priced,...unpriced] : priced).map(row=>[row.id,row]));
-  swipeQueue = [...new Set([...swipeQueue.map(row=>row.id),...latest.keys()])]
-    .filter(id=>!swipedIds.has(id)&&latest.has(id)).map(id=>latest.get(id));
-  renderSwipe();
+  updateSwipe();
 }
 
 // ---------- 初始化 ----------
