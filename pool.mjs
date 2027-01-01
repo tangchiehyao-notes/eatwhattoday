@@ -14,6 +14,7 @@ const taipeiClock = new Intl.DateTimeFormat('en-GB', {
 
 export function isActive(deal, today, now = new Date()) {
   if (!deal || !deal.expiresAt) return false; // 到期日必填，缺者不入推薦
+  if (Array.isArray(deal.excludedDates) && deal.excludedDates.includes(today)) return false;
   if (deal.startsAt && today < deal.startsAt) return false; // 未開始
   if (deal.startsAt === today && deal.startTime) {
     if (!/^(?:[01][0-9]|2[0-3]):[0-5][0-9]$/.test(deal.startTime)) return false;

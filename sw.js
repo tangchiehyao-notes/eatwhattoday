@@ -1,6 +1,6 @@
 // 今日吃什麼 service worker：靜態外殼快取，deals.json 永遠抓最新（優惠會過期）
 const CACHE_PREFIX = 'jinri-shell-';
-const CACHE = CACHE_PREFIX + 'v14-draw-slot-hidden';
+const CACHE = CACHE_PREFIX + 'v15-deal-blackout-dates';
 const SHELL = [
   './', 'index.html', 'style.css', 'app.js', 'pool.mjs',
   'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png',
